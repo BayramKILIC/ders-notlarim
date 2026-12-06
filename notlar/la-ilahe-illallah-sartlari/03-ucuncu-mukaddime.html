@@ -1,0 +1,1765 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lâ ilâhe illallah'ın Şartları · Üçüncü Mukaddime</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#123a5f;
+    --navy-soft:#1d5183;
+    --ink:#20262e;
+    --ink-soft:#4a5462;
+    --paper:#fbfaf7;
+    --card:#ffffff;
+    --rule:#e2ddd3;
+
+    --green:#1e6b46;
+    --green-bg:#eef7f1;
+    --green-edge:#a8d3bb;
+
+    --amber:#8a5a12;
+    --amber-bg:#fdf5e6;
+    --amber-edge:#e2c184;
+
+    --blue:#1a4f80;
+    --blue-bg:#eef4fa;
+    --blue-edge:#a9c6e2;
+
+    --bordo:#75194c;
+    --bordo-bg:#fbf2f6;
+    --bordo-edge:#e3c3d4;
+
+    --red:#8d2f2f;
+  }
+
+  *{box-sizing:border-box;}
+
+  body{
+    margin:0;
+    padding:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Source Serif 4","Cambria","Georgia",serif;
+    font-size:18px;
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  .sayfa{
+    max-width:820px;
+    margin:0 auto;
+    padding:0 26px 90px;
+  }
+
+  /* ---------- KAPAK ---------- */
+  header.kapak{
+    color:var(--bordo);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:56px 0;
+    margin-bottom:60px;
+  }
+  header.kapak .marka{
+    font-size:.95rem;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    color:#d54220;
+    font-weight:600;
+    line-height:1.7;
+    max-width:26ch;
+  }
+  header.kapak .marka-cizgi{
+    width:120px;
+    height:1px;
+    background:var(--rule);
+    margin:26px auto 34px;
+  }
+  header.kapak h1{
+    font-size:clamp(3.3rem,9.5vw,5.8rem);
+    line-height:1.1;
+    color:var(--bordo);
+    margin:0;
+    font-weight:700;
+    letter-spacing:-.015em;
+    max-width:15ch;
+  }
+  header.kapak .altbaslik{
+    font-size:1.16rem;
+    color:var(--bordo);
+    font-style:italic;
+    margin:34px 0 0;
+    max-width:38ch;
+    line-height:1.7;
+  }
+  header.kapak .kunye{
+    margin-top:0;
+    padding-top:72px;
+    font-size:.94rem;
+    color:var(--bordo);
+    letter-spacing:.09em;
+  }
+  header.kapak .kunye .cizgi{
+    width:56px;
+    height:2px;
+    background:var(--bordo);
+    margin:0 auto 18px;
+  }
+  .besmele{
+    font-family:"Scheherazade New",serif;
+    font-size:2.5rem;
+    color:var(--bordo);
+    direction:rtl;
+    margin:0 0 46px;
+  }
+
+  /* ---------- NÂKID ---------- */
+  section.nakid{margin-bottom:70px;}
+
+  .nakid-baslik{
+    background:var(--navy);
+    color:#fff;
+    border-radius:4px;
+    padding:22px 28px;
+    margin-bottom:34px;
+  }
+  .nakid-baslik .etiket{
+    display:block;
+    font-size:.74rem;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    opacity:.72;
+    margin-bottom:8px;
+  }
+  .nakid-baslik h2{
+    margin:0;
+    font-size:1.42rem;
+    line-height:1.45;
+    font-weight:600;
+  }
+
+  /* ---------- METİN (müellifin sözü) ---------- */
+  .metin{
+    background:var(--bordo-bg);
+    border:1px solid var(--bordo-edge);
+    border-top:5px solid var(--bordo);
+    border-radius:4px;
+    padding:28px 32px 26px;
+    margin:0 0 20px;
+  }
+  .metin .metin-etiket{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:8px 12px;
+    font-size:.78rem;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    font-weight:700;
+    color:var(--bordo);
+    margin-bottom:18px;
+  }
+  .metin .metin-etiket .rozet{
+    background:var(--bordo);
+    color:#fff;
+    padding:3px 11px;
+    border-radius:3px;
+    letter-spacing:.2em;
+  }
+  .metin .ar{
+    font-family:"Scheherazade New",serif;
+    font-size:2rem;
+    line-height:2.1;
+    direction:rtl;
+    text-align:right;
+    color:var(--bordo);
+    margin:0 0 18px;
+  }
+  .metin .tr{
+    margin:0;
+    padding-top:16px;
+    border-top:1px dotted var(--bordo-edge);
+    font-size:1.06rem;
+  }
+
+  /* ---------- ŞERH AYRACI ---------- */
+  .serh-ayrac{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin:54px 0 10px;
+    color:var(--navy);
+  }
+  .serh-ayrac::before,.serh-ayrac::after{
+    content:"";
+    flex:1;
+    height:2px;
+    background:var(--navy-soft);
+    opacity:.35;
+  }
+  .serh-ayrac span{
+    font-size:1.05rem;
+    font-weight:700;
+    letter-spacing:.32em;
+    text-transform:uppercase;
+  }
+
+  h3.altbolum{
+    font-size:1.55rem;
+    line-height:1.4;
+    color:var(--navy);
+    margin:60px 0 20px;
+    padding-bottom:12px;
+    border-bottom:3px solid var(--rule);
+    font-weight:700;
+  }
+  h3.altbolum .no{
+    display:inline-block;
+    min-width:38px;
+    height:38px;
+    line-height:38px;
+    text-align:center;
+    background:var(--navy-soft);
+    color:#fff;
+    border-radius:50%;
+    font-size:1rem;
+    margin-right:13px;
+    vertical-align:3px;
+  }
+
+  p{margin:0 0 17px;}
+
+  h4.kisim{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:1.2rem;
+    color:var(--navy-soft);
+    margin:34px 0 12px;
+    font-weight:700;
+  }
+  h4.kisim .no{
+    flex:0 0 auto;
+    width:28px;
+    height:28px;
+    line-height:25px;
+    text-align:center;
+    border-radius:50%;
+    border:2px solid var(--navy-soft);
+    background:var(--card);
+    font-size:.82rem;
+  }
+  .kisim-govde{
+    border-left:2px solid var(--rule);
+    margin-left:13px;
+    padding-left:27px;
+  }
+
+  .delil{
+    display:grid;
+    grid-template-columns:34px 1fr;
+    gap:0 18px;
+    margin:30px 0;
+    padding-bottom:8px;
+    border-bottom:1px dotted var(--rule);
+  }
+  .delil:last-of-type{border-bottom:none;}
+  .delil > .no{
+    width:34px;
+    height:34px;
+    line-height:34px;
+    text-align:center;
+    border-radius:50%;
+    background:var(--navy);
+    color:#fff;
+    font-size:.88rem;
+    font-weight:700;
+    margin-top:2px;
+  }
+  .delil > .govde > .blok:first-child{margin-top:0;}
+  .delil-etiket{
+    font-size:.8rem;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    font-weight:700;
+    color:var(--navy);
+    margin:6px 0 12px;
+  }
+  .delil > .govde > .delil-etiket + .blok{margin-top:0;}
+
+  .ikaz{
+    background:var(--card);
+    border:1px solid var(--rule);
+    border-left:5px solid var(--red);
+    border-radius:4px;
+    padding:20px 26px 6px;
+    margin:28px 0;
+  }
+  .ikaz .ikaz-etiket{
+    display:block;
+    font-size:.8rem;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    font-weight:700;
+    color:var(--red);
+    margin-bottom:10px;
+  }
+  .ikaz ol.sayili{margin:10px 0 14px;}
+  ol.sayili li p.alt-tanim{margin:10px 0 0;padding-left:14px;border-left:2px solid var(--rule);}
+  ol.sayili li .blok{margin:16px 0 8px;}
+  ul.madde li .blok{margin:14px 0 8px;}
+  ol.sayili > li ul.madde{margin:12px 0 4px;}
+  h4.kisim .baslik-alt{font-weight:400;color:var(--ink);}
+  h4.kisim .lafz-ar{font-family:"Scheherazade New",serif;font-weight:700;font-size:1.08em;line-height:1;color:var(--bordo);margin-left:8px;white-space:nowrap;}
+  .ar-ic{font-family:"Scheherazade New",serif;font-size:1.25em;line-height:1;unicode-bidi:isolate;display:inline-block;white-space:nowrap;}
+  .lafz{margin:22px 0;text-align:center;}
+  .lafz .ar-buyuk{display:block;font-family:"Scheherazade New",serif;font-size:1.7rem;line-height:1.9;color:var(--bordo);}
+  .lafz .lafz-tr{display:block;margin-top:2px;color:var(--ink-soft);}
+  .notkutu{background:var(--card);border:1px solid var(--rule);border-left:5px solid var(--navy-soft);border-radius:3px;padding:22px 24px 6px;margin:32px 0;}
+  .notkutu .not-etiket{display:block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--navy-soft);margin-bottom:12px;}
+  ul.ikili{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:9px 30px;list-style:none;margin:26px 0;padding:0;}
+  ul.ikili li{position:relative;padding-left:18px;line-height:1.7;}
+  ul.ikili li::before{content:"";position:absolute;left:0;top:11px;width:6px;height:6px;background:var(--navy-soft);transform:rotate(45deg);}
+
+  /* ---------- VURGU ---------- */
+  .vurgu{
+    font-size:1.24rem;
+    line-height:1.7;
+    color:var(--navy);
+    font-weight:600;
+    border-left:4px solid var(--navy-soft);
+    padding:6px 0 6px 20px;
+    margin:30px 0;
+  }
+  .vurgu-buyuk{
+    font-size:1.42rem;
+    line-height:1.6;
+    text-align:center;
+    color:var(--navy);
+    font-weight:700;
+    margin:38px 0;
+    padding:26px 22px;
+    background:var(--card);
+    border-top:2px solid var(--navy-soft);
+    border-bottom:2px solid var(--navy-soft);
+  }
+  strong{color:var(--navy);font-weight:700;}
+  .sav{font-family:"Scheherazade New",serif;font-size:1.2em;line-height:1;font-weight:400;}
+
+  /* ---------- ALINTI BLOKLARI ---------- */
+  .blok{
+    border-radius:4px;
+    padding:22px 26px;
+    margin:26px 0;
+    border-left-width:5px;
+    border-left-style:solid;
+  }
+  .blok .ar{
+    font-family:"Scheherazade New",serif;
+    font-size:1.75rem;
+    line-height:2.05;
+    direction:rtl;
+    text-align:right;
+    margin-bottom:14px;
+  }
+  .blok .tr{margin:0 0 12px;}
+  .blok .kaynak{
+    font-size:.9rem;
+    color:var(--ink-soft);
+    font-style:italic;
+    margin:0;
+    padding-top:10px;
+    border-top:1px dotted currentColor;
+  }
+  .kaynak a{color:inherit;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;}
+  .kaynak a:hover{color:var(--navy-soft);}
+  ol.sayili a{color:inherit;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;}
+  ol.sayili a:hover{color:var(--navy-soft);}
+  .blok .soyleyen{
+    display:block;
+    font-size:.79rem;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    font-weight:600;
+    margin-bottom:13px;
+  }
+
+  .ayet{background:var(--green-bg);border-left-color:var(--green-edge);}
+  .ayet .ar,.ayet .soyleyen{color:var(--green);}
+
+  .alim{background:var(--amber-bg);border-left-color:var(--amber-edge);}
+  .alim .ar,.alim .soyleyen{color:var(--amber);}
+
+  .hadis{background:var(--blue-bg);border-left-color:var(--blue-edge);}
+  .hadis .ar,.hadis .soyleyen{color:var(--blue);}
+
+  /* ---------- LİSTELER ---------- */
+  ul.madde{
+    list-style:none;
+    padding:0;
+    margin:20px 0;
+  }
+  ul.madde li{
+    position:relative;
+    padding:7px 0 7px 26px;
+  }
+  ul.madde li::before{
+    content:"◆";
+    position:absolute;
+    left:2px;
+    color:var(--navy-soft);
+    font-size:.68rem;
+    top:12px;
+  }
+
+  ol.sayili{
+    list-style:none;
+    counter-reset:sira;
+    padding:0;
+    margin:22px 0;
+  }
+  ol.sayili > li{
+    counter-increment:sira;
+    position:relative;
+    padding:10px 0 10px 46px;
+    border-bottom:1px dotted var(--rule);
+  }
+  ol.sayili > li:last-child{border-bottom:none;}
+  ol.sayili > li::before{
+    content:counter(sira);
+    position:absolute;
+    left:0;
+    top:13px;
+    width:30px;
+    height:30px;
+    line-height:27px;
+    text-align:center;
+    border-radius:50%;
+    border:2px solid var(--navy-soft);
+    color:var(--navy-soft);
+    background:var(--card);
+    font-size:.84rem;
+    font-weight:700;
+  }
+
+  /* ---------- ÖZET ---------- */
+  .ozet{
+    background:var(--card);
+    border:1px solid var(--rule);
+    border-top:4px solid var(--navy);
+    border-radius:4px;
+    padding:26px 30px;
+    margin-top:34px;
+  }
+  .ozet h4{
+    margin:0 0 16px;
+    color:var(--navy);
+    font-size:1.06rem;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+  }
+  .ozet ul{margin:0;padding-left:22px;}
+  .ozet li{margin-bottom:11px;}
+  .ozet li:last-child{margin-bottom:0;}
+
+  .ayirac{
+    text-align:center;
+    color:var(--rule);
+    letter-spacing:.5em;
+    margin:38px 0;
+    font-size:.8rem;
+  }
+
+  footer{
+    margin-top:70px;
+    padding-top:26px;
+    border-top:3px double var(--rule);
+    text-align:center;
+    color:#d54220;
+    font-size:.9rem;
+  }
+  footer .marka{
+    font-size:1rem;
+    color:#d54220;
+    font-weight:600;
+    letter-spacing:.1em;
+    margin-bottom:6px;
+  }
+
+  @media (max-width:620px){
+    body{font-size:16.5px;}
+    .sayfa{padding:0 16px 60px;}
+    header.kapak h1{font-size:2.8rem;}
+    .besmele{font-size:2rem;}
+    .nakid-baslik h2{font-size:1.16rem;}
+    h3.altbolum{font-size:1.3rem;margin:48px 0 16px;}
+    h3.altbolum .no{min-width:32px;height:32px;line-height:32px;font-size:.9rem;}
+    .metin{padding:22px 18px 20px;}
+    .metin .ar{font-size:1.65rem;line-height:2;}
+    .blok{padding:18px 18px;}
+    .ikaz{padding:18px 18px 4px;}
+    .kisim-govde{margin-left:0;padding-left:14px;}
+    .delil{grid-template-columns:28px 1fr;gap:0 10px;}
+    .delil > .no{width:28px;height:28px;line-height:28px;font-size:.8rem;}
+    .blok .ar{font-size:1.5rem;line-height:1.95;}
+    .vurgu-buyuk{font-size:1.18rem;padding:20px 16px;}
+    .vurgu{font-size:1.1rem;}
+  }
+
+  @media print{
+    @page{margin:18mm 16mm;}
+    body{background:#fff;font-size:11.5pt;}
+    .sayfa{max-width:none;padding:0;}
+    section.nakid{page-break-before:always;}
+    section.nakid:first-of-type{page-break-before:auto;}
+    .ayirac{display:none;}
+    header.kapak{
+      min-height:238mm;
+      page-break-after:always;
+      margin-bottom:0;
+    }
+    header.kapak h1{font-size:54pt;}
+    .besmele{font-size:26pt;}
+    section.nakid{page-break-inside:auto;}
+    .nakid-baslik{page-break-after:avoid;background:var(--navy) !important;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .metin,.blok,.ozet,.vurgu-buyuk{page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    h3.altbolum,.serh-ayrac{page-break-after:avoid;}
+  }
+</style>
+<style>.sayfa > section.nakid:first-of-type{margin-top:32px;}</style>
+</head>
+<body>
+<div class="sayfa">
+
+<!-- ================= ÜÇÜNCÜ MUKADDİME ================= -->
+<section class="nakid">
+
+  <div class="nakid-baslik">
+    <span class="etiket">Üçüncü Mukaddime</span>
+    <h2>Lâ ilâhe illallah'ın şartları ile ilgili meseleler</h2>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">1</span>Şart kelimesinin manası</h3>
+
+  <h4 class="kisim"><span class="no">A</span><span>Lugaten manası <span class="baslik-alt">&mdash; Şart kelimesinin sözlükteki manası</span></span></h4>
+  <div class="kisim-govde">
+    <p>Şart kelimesinin Arapçadaki harekelerine göre iki farklı manası vardır.</p>
+
+    <div class="delil">
+      <div class="no">1</div>
+      <div class="govde">
+        <div class="delil-etiket">Birinci mana &mdash; "Şart" <span class="ar-ic" dir="rtl">(شَرْطٌ)</span></div>
+        <p>Bu kullanımda râ <span class="ar-ic" dir="rtl">(ر)</span> harfi sükûnludur.</p>
+        <div class="blok alim">
+          <span class="soyleyen">İbn Manzûr rahimehullah</span>
+          <p class="ar">الشَّرْطُ: إِلْزَامُ الشَّيْءِ وَالْتِزَامُهُ فِي الْبَيْعِ وَنَحْوِهِ</p>
+          <p class="tr">"Şart, alışveriş ve benzeri işlemlerde bir şeyi gerekli kılmak ve onu yerine getirmeyi üstlenmektir."</p>
+          <p class="kaynak">📚 <a href="https://shamela.ws/book/1687/3712" target="_blank" rel="noopener">İbn Manzûr, Lisânu'l-Arab, 7/329, «شرط» maddesi</a>.</p>
+        </div>
+        <p>Bu kelimenin çoğulu <span class="ar-ic" dir="rtl">(شُرُوطٌ)</span> şurût ve <span class="ar-ic" dir="rtl">(شَرَائِطُ)</span> şerâit şeklindedir.</p>
+        <div class="notkutu"><span class="not-etiket">Örnek</span>
+          <p>Bir kişi evini başka birine kiralarken "Bir yıllık kirayı ödeyeceksin." diye şart koşarsa, bu şartı karşı tarafa gerekli kılmış olur. Buna <strong>ilzâm</strong> <span class="ar-ic" dir="rtl">(إِلْزَامٌ)</span> denir. Kiracının ise bu şartı kabul ederek onu yerine getirmeyi üstlenmesine <strong>iltizâm</strong> <span class="ar-ic" dir="rtl">(الْتِزَامٌ)</span> denir.</p>
+          <p>Aynı şekilde "Lâ ilâhe illallah" diyen kişi, bu kelimenin gereklerine bağlı kalmayı üstlenmiş olur: bu iltizâmdır. Allah Teâlâ'nın bu kelimenin gereklerini yerine getirmeyi kullarına farz kılması ise ilzâmdır.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="delil">
+      <div class="no">2</div>
+      <div class="govde">
+        <div class="delil-etiket">İkinci mana &mdash; "Şarat" <span class="ar-ic" dir="rtl">(شَرَطٌ)</span></div>
+        <p>Bu kullanımda râ <span class="ar-ic" dir="rtl">(ر)</span> harfi fethalıdır. Kelimenin çoğulu <span class="ar-ic" dir="rtl">(أَشْرَاطٌ)</span> eşrât şeklindedir. Bu kelime alamet, işaret ve belirti anlamına gelir.</p>
+        <div class="notkutu"><span class="not-etiket">Örnek</span>
+          <p><span class="ar-ic" dir="rtl">(أَشْرَاطُ السَّاعَةِ)</span> Eşrâtu's-sâa, yani "kıyamet alametleri" demektir.</p>
+        </div>
+        <p class="kaynak">📚 <a href="https://shamela.ws/book/1687/3712" target="_blank" rel="noopener">İbn Manzûr, Lisânu'l-Arab, 7/329, «شرط» maddesi</a>.</p>
+      </div>
+    </div>
+
+    <div class="ozet">
+      <p>Dolayısıyla "Lâ ilâhe illallah'ın şartları" dediğimizde, şart kelimesi <strong>birinci manasıyla</strong>, yani bir şeyi gerekli kılmak ve onu yerine getirmeyi üstlenmek anlamıyla ilişkilidir.</p>
+    </div>
+
+    <p>Suleymân el-İzmîrî rahimehullah, <em>Hâşiyetu'l-İzmîrî alâ Mir'âti'l-Usûl Şerhi Mirkâti'l-Vusûl</em> adlı eserinde şart kelimesinin bu manaları üzerinde durmuştur.</p>
+  </div>
+
+
+  <h4 class="kisim"><span class="no">B</span><span>Istılahen manası <span class="baslik-alt">&mdash; Şart kelimesinin terim manası</span></span></h4>
+  <div class="kisim-govde">
+    <p>Şart kelimesinin ıstılahî kullanımında iki tarif üzerinde duracağız.</p>
+
+    <div class="delil">
+      <div class="no">1</div>
+      <div class="govde">
+        <div class="delil-etiket">Birinci tarif &mdash; genel manadaki şart</div>
+        <p>Âlimler, şart kelimesini genel manada şöyle tarif etmişlerdir:</p>
+        <div class="lafz">
+          <p class="ar-buyuk" dir="rtl">مَا يَتَوَقَّفُ عَلَيْهِ الشَّيْءُ وَيَلْزَمُ لَهُ، سَوَاءٌ أَكَانَ دَاخِلًا فِي مَاهِيَّتِهِ أَوْ خَارِجًا عَنْهَا</p>
+          <p class="lafz-tr">"Bir şeyin varlığının kendisine bağlı olduğu ve onun için gerekli olan şeydir. İster o şeyin mahiyetine dâhil olsun ister mahiyetinin dışında bulunsun."</p>
+        </div>
+        <p>Yani bir şeyin gerçekleşmesi için gerekli olan unsur, ister onun hakikatine dâhil olsun ister dışında bulunsun, bu genel tarifin kapsamına girer.</p>
+        <p>Lâ ilâhe illallah'ın şartlarından bahsederken de şart kelimesi bu genel manada kullanılmaktadır. Bu mana, usûl-i fıkıh âlimlerinin şart için yaptıkları özel tariften daha geniştir.</p>
+        <p>İbn Teymiyye rahimehullah da <em>Der'u Teâruzi'l-Akl ve'n-Nakl</em> adlı eserinde şart kavramının geniş kullanımına işaret etmiştir.</p>
+      </div>
+    </div>
+
+    <div class="delil">
+      <div class="no">2</div>
+      <div class="govde">
+        <div class="delil-etiket">İkinci tarif &mdash; usûl-i fıkıh âlimlerine göre daha özel olan mana</div>
+        <p>Şartın usûl ilmindeki meşhur tarifi şöyledir:</p>
+        <div class="lafz">
+          <p class="ar-buyuk" dir="rtl">الشَّرْطُ: مَا يَلْزَمُ مِنْ عَدَمِهِ الْعَدَمُ، وَلَا يَلْزَمُ مِنْ وُجُودِهِ وُجُودٌ وَلَا عَدَمٌ لِذَاتِهِ، وَيَكُونُ خَارِجًا عَنْ مَاهِيَّةِ الْمَشْرُوطِ</p>
+          <p class="lafz-tr">"Şart, yokluğundan hükmün yokluğu gereken; fakat varlığından, kendi başına hükmün varlığı veya yokluğu gerekmeyen ve kendisine bağlı olan şeyin mahiyetinin dışında bulunan unsurdur."</p>
+        </div>
+        <p>Daha sade bir ifadeyle: şart bulunmazsa ona bağlı olan hüküm de bulunmaz. Ancak şartın bulunması, hükmün mutlaka gerçekleşeceği anlamına gelmez.</p>
+        <div class="notkutu"><span class="not-etiket">Örnek</span>
+          <p>Abdest, namazın sıhhat şartlarından biridir. Abdest olmadan namaz sahih olmaz. Ancak bir kişinin abdestli olması, kıldığı namazın mutlaka sahih olduğu anlamına gelmez; çünkü namazın diğer şartlarından bazıları yerine getirilmemiş olabilir.</p>
+          <p>Aynı şekilde, Lâ ilâhe illallah'ın şartlarından yalnızca birinin gerçekleşmesi, bu kelimenin bütün şartlarının gerçekleştiği anlamına gelmez. Mesela bir kişide ihlâs şartı bulunabilir, ancak diğer şartlar bulunmayabilir. Dolayısıyla tek bir şartın gerçekleşmesi, Lâ ilâhe illallah'ın kesin olarak geçerli olduğu anlamına gelmez.</p>
+        </div>
+        <p>Bu tarifte şart, kendisine bağlı olan şeyin hakikatinin dışında bulunur. Mesela abdest, namazın şartıdır ancak namazın bir parçası değildir.</p>
+      </div>
+    </div>
+
+    <div class="ikaz"><strong>Tenbih:</strong> Lâ ilâhe illallah'ın şartları, sıhhat şartları <span class="ar-ic" dir="rtl">(شُرُوطُ الصِّحَّةِ)</span> olup kemal şartları <span class="ar-ic" dir="rtl">(شُرُوطُ الْكَمَالِ)</span> değildir. Yani bu şartlardan biri bulunmadığında Lâ ilâhe illallah'ın sıhhati gerçekleşmez. Eğer bunlar kemal şartları olsaydı, şartlardan birinin eksik olması kelime-i tevhidin aslını geçersiz kılmaz, yalnızca kemalini eksiltirdi.</div>
+  </div>
+
+
+  <div class="ozet">
+    <h4>Özet</h4>
+    <p>Lâ ilâhe illallah'ın şartları dediğimizde, şart kelimesinden kastettiğimiz mana, <strong>genel olan birinci tariftir</strong>; usûl-i fıkıh âlimlerinin zikrettiği daha özel tarif değildir.</p>
+  </div>
+
+  <p>Bunun delilleri şunlardır:</p>
+
+  <ol class="sayili">
+    <li>Genel tarifte, bir şeyin gerçekleşmesi için gerekli olan unsurun onun mahiyetine dâhil olması veya dışında bulunması arasında fark yoktur. Her iki durumda da o unsurun bulunması zorunludur.</li>
+    <li>Lâ ilâhe illallah'ın şartları, bu kelimenin hakikatinden ayrılmayan, onun gerçekleşmesi için zorunlu olan unsurlardır. Bu bakımdan genel tarifte rükünler gibi değerlendirilebilirler.</li>
+    <li>Bazı âlimler bu hususları ifade ederken farklı terimler kullanmışlardır:
+      <ul class="madde">
+        <li><span class="ar-ic" dir="rtl">(حَقِيقَةُ لَا إِلَهَ إِلَّا اللَّهُ)</span> Lâ ilâhe illallah'ın hakikati.</li>
+        <li><span class="ar-ic" dir="rtl">(أَرْكَانُ لَا إِلَهَ إِلَّا اللَّهُ)</span> Lâ ilâhe illallah'ın rükünleri.</li>
+        <li><span class="ar-ic" dir="rtl">(أَصْلُ الْإِيمَانِ)</span> İmanın aslı.</li>
+        <li><span class="ar-ic" dir="rtl">(فَرْضُ شَهَادَةِ لَا إِلَهَ إِلَّا اللَّهُ)</span> Lâ ilâhe illallah şehadetinin farzı.</li>
+      </ul>
+    </li>
+  </ol>
+
+  <p>Dolayısıyla âlimlerin farklı terimler kullanmaları, bu kelimenin gereklerinin sonradan ortaya çıkarıldığı anlamına gelmez. Önemli olan, kullanılan terimlerden ziyade onların ifade ettiği manaların Kitap ve Sünnet'te sabit olmasıdır.</p>
+
+  <div class="ikaz"><strong>Tenbih:</strong> Bu açıklama önemlidir. Çünkü bazı bidat ehli, Lâ ilâhe illallah'ın şartlarının sonradan uydurulduğunu iddia etmektedir. Hâlbuki âlimlerin bu şartları belirli başlıklar altında toplamaları, onların ifade ettiği manaların sonradan ortaya çıktığı anlamına gelmez.</div>
+
+
+  <h3 class="altbolum"><span class="no">2</span>"Lâ ilâhe illallah'ın şartları" sözünün hakikati ve bundan murat edilen nedir?</h3>
+
+  <p>Lâ ilâhe illallah'ın şartları dediğimizde, bundan murat edilen şey, kişinin İslâm'ının ve amellerinin kabulünün bu şartların gerçekleşmesine bağlı olmasıdır.</p>
+
+  <p>Bu şartlar bulunmadığı takdirde kişinin İslâm'ı, imanı ve ibadetleri kabul edilmez.</p>
+
+  <ul class="madde">
+    <li>Şartlardan bir tanesi bile kökünden ortadan kalkarsa, kişinin İslâm'ı da ortadan kalkar; yani kişi dinden çıkar.</li>
+    <li>Şartlardan biri tamamen ortadan kalkmayıp yalnızca zedelenirse, bu durumda kişinin imanı azalır.</li>
+  </ul>
+
+  <p>Buradan şu hususları anlıyoruz:</p>
+
+  <ol class="sayili">
+    <li>Bu durum, Lâ ilâhe illallah'ın şartlarının ne kadar önemli olduğunu göstermektedir.</li>
+    <li>Bu şartlar, kişinin İslâm'ı veya küfrüyle, cennete veya cehenneme girmesiyle doğrudan alakalıdır.</li>
+    <li>Bu şartlar, imanın hakikatini oluşturan unsurlardandır.</li>
+  </ol>
+
+
+  <h3 class="altbolum"><span class="no">3</span>Bu şartlar tevhidin hangi kısmıyla alakalıdır?</h3>
+
+  <p>Lâ ilâhe illallah'ın şartları, tevhidin üç kısmıyla da alakalıdır. Yani ulûhiyet tevhidi, rubûbiyet tevhidi ve esmâ ve sıfât tevhidi için bu şartların bulunması gerekir.</p>
+
+  <p>İlim, yakîn, ihlâs, sıdk, muhabbet, inkıyad ve diğer şartlar, tevhidin üç kısmı için de gereklidir.</p>
+
+  <p>Ancak bu şartların uygulanışı, tevhidin kısımlarına göre bazı yönlerden farklılık gösterebilir.</p>
+
+  <div class="notkutu"><span class="not-etiket">Örnek</span>
+    <p>İnkıyad şartı <span class="ar-ic" dir="rtl">(الِانْقِيَادُ)</span> tevhidin iki kısmında şöyle ortaya çıkar:</p>
+    <ul class="madde">
+      <li><strong>Rubûbiyet tevhidinde:</strong> Allah'ın yaratma, rızık verme ve kâinatı idare etme hususlarında tek Rab olduğunu kabul edip kalbiyle bu hakikate boyun eğmek şeklinde.</li>
+      <li><strong>Ulûhiyet tevhidinde:</strong> Allah'ın emir ve yasaklarına teslim olmak, yalnızca O'na ibadet etmek ve O'nun hükümlerine boyun eğmek şeklinde.</li>
+    </ul>
+  </div>
+
+  <div class="ikaz"><strong>Tenbih:</strong> "Muhammedun Resûlullah" şehadetinin geçerli olmasının şartlarından biri de "Lâ ilâhe illallah" şehadetinin şartlarının gerçekleşmesidir. Çünkü bu iki şehadet birbirinden ayrılmaz. Lâ ilâhe illallah'ın şartları bulunmadığında, Muhammedun Resûlullah şehadeti de geçerli olmaz.</div>
+
+
+  <h3 class="altbolum"><span class="no">4</span>Lâ ilâhe illallah'ın şartlarını yerine getirmemenin kötü sonuçları ve cezaları</h3>
+
+  <h4 class="kisim"><span class="no">1</span><span>Tevhidin faydalarından mahrum kalmak</span></h4>
+  <div class="kisim-govde">
+    <p>Kişinin diliyle söylediği tevhid, kendisine ne dünyada ne de ahirette hiçbir fayda sağlamaz. Ayrıca hadislerde zikredilen tevhidin faziletlerine de erişemez.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>Yeryüzünde küfrün yayılmasına sebep olmak</span></h4>
+  <div class="kisim-govde">
+    <p>Yeryüzünde küfrün ortaya çıkmasının bütün sebepleri, bu şartların bir kısmının veya tamamının yerine getirilmemesine ya da manalarının kaybolmasına dayanır. Çünkü küfrün bütün sebepleri, bu şartların ihlal edilmesiyle bağlantılıdır.</p>
+    <div class="notkutu"><span class="not-etiket">Örnek</span>
+      <p>Sâlih kimseler hakkında aşırıya gitmek, Allah'ın hükmüyle hükmetmemek ve korunmak amacıyla nazar boncuğu takmak gibi fiiller, bu şartların ihlal edilmesiyle ortaya çıkar.</p>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">3</span><span>İslâm'ın hakikatinden cahil kalmak</span></h4>
+  <div class="kisim-govde">
+    <p>Bu şartları bilmeyen ve kalbine yerleştirmeyen kişi, İslâm'ın hakikatini ve dinin gerçek manasını anlamamış olur.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">4</span><span>İslâm'dan çıkmak</span></h4>
+  <div class="kisim-govde">
+    <p>Kişi, bu şartlardan yalnızca birini bile terk ederse İslâm'dan çıkar.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">5</span><span>Cennete girememek</span></h4>
+  <div class="kisim-govde">
+    <p>Bu şartları yerine getiren kişi, cennete girmeye müstehak olur. Münafıklar da "Lâ ilâhe illallah" demektedir. Ancak bu şartları yerine getirmedikleri için cehennemin en alt tabakasında olacaklardır.</p>
+    <div class="blok ayet">
+      <span class="soyleyen">Allah Teâlâ şöyle buyurmuştur</span>
+      <p class="ar">﴿إِنَّ الْمُنَافِقِينَ فِي الدَّرْكِ الْأَسْفَلِ مِنَ النَّارِ وَلَن تَجِدَ لَهُمْ نَصِيرًا﴾</p>
+      <p class="tr">"Şüphesiz münafıklar ateşin en alt tabakasındadırlar. Onlar için hiçbir yardımcı bulamazsın."</p>
+      <p class="kaynak">📚 Nisâ, 145.</p>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">6</span><span>Ehl-i Sünnet çizgisinden uzaklaşmak</span></h4>
+  <div class="kisim-govde">
+    <p>Bu şartların kemâline ulaşamayan kişi, Ehl-i Sünnet çizgisinden uzaklaşarak bid'at fırkalarına düşebilir. Mürcie ve çeşitli sapkın tarikatlar buna örnektir.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">7</span><span>Sahih iman ile bâtıl imanın birbirinden ayrılması</span></h4>
+  <div class="kisim-govde">
+    <p>Bu şartlar, sahih iman ile bâtıl imanı birbirinden ayıran ölçülerdir. Bu şartları ihlal eden kişi büyük küfre düşer.</p>
+    <p>Yakîn, ihlâs, inkıyad, kabul ve sıdk gibi şartların yokluğu sebebiyle cehalet, şek, nifak ve küfür ortaya çıkar.</p>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">5</span>Lâ ilâhe illallah'ın şartlarına delalet eden genel deliller</h3>
+
+  <div class="delil">
+    <div class="no">1</div>
+    <div class="govde">
+      <div class="delil-etiket">Kur'an'dan delil</div>
+      <div class="blok ayet">
+        <span class="soyleyen">Allah Teâlâ şöyle buyurmuştur</span>
+        <p class="ar">﴿أَحَسِبَ النَّاسُ أَنْ يُتْرَكُوا أَنْ يَقُولُوا آمَنَّا وَهُمْ لَا يُفْتَنُونَ ۝ وَلَقَدْ فَتَنَّا الَّذِينَ مِنْ قَبْلِهِمْ فَلَيَعْلَمَنَّ اللَّهُ الَّذِينَ صَدَقُوا وَلَيَعْلَمَنَّ الْكَاذِبِينَ﴾</p>
+        <p class="tr">"İnsanlar, 'İman ettik' demeleriyle imtihan edilmeden bırakılacaklarını mı sandılar? Andolsun, Biz onlardan öncekileri de imtihan ettik. Allah elbette doğru söyleyenleri de yalancıları da ortaya çıkaracaktır."</p>
+        <p class="kaynak">📚 Ankebût, 2-3.</p>
+      </div>
+      <div class="notkutu"><span class="not-etiket">Delil yönü</span>
+        <p>Allah Teâlâ bu ayetlerde, iman iddiasında bulunanlarla imanlarında sadık olanları birbirinden ayırmaktadır.</p>
+        <p>Yalnızca Lâ ilâhe illallah kelimesini söylemek yeterli değildir. Çünkü imanında sadık olan da yalancı olan da bu kelimeyi söyleyebilir. Ancak bu iki kişi, imanlarının hakikatinde ve yaşantılarında birbirinden ayrılır.</p>
+        <p>İmtihanlar, kişinin iman iddiasında sadık olup olmadığını ortaya çıkarır. Dolayısıyla gerçek iman, yalnızca dil ile söylenen bir sözden ibaret olmayıp onun gereklerinin de yerine getirilmesini gerektirir.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="delil">
+    <div class="no">2</div>
+    <div class="govde">
+      <div class="delil-etiket">Sünnet'ten delil</div>
+      <div class="blok hadis">
+        <span class="soyleyen">Resûlullah <span class="sav">ﷺ</span> buyurdu</span>
+        <p class="ar">أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَقُولُوا لَا إِلَهَ إِلَّا اللَّهُ، فَإِذَا قَالُوهَا عَصَمُوا مِنِّي دِمَاءَهُمْ وَأَمْوَالَهُمْ إِلَّا بِحَقِّهَا، وَحِسَابُهُمْ عَلَى اللَّهِ</p>
+        <p class="tr">"İnsanlarla Lâ ilâhe illallah deyinceye kadar savaşmakla emrolundum. Bunu söylediklerinde, onun hakkı dışında canlarını ve mallarını benden korumuş olurlar. Hesapları ise Allah'a aittir."</p>
+        <p class="kaynak">📚 Tirmizî, 2606 (hasen sahîh). Buhârî (<a href="https://shamela.ws/book/735/4729" target="_blank" rel="noopener">2946</a>) ve Muslim (<a href="https://shamela.ws/book/1727/94" target="_blank" rel="noopener">21</a>) benzer lafzlarla rivayet etmiştir.</p>
+      </div>
+      <div class="notkutu"><span class="not-etiket">Delil yönü</span>
+        <p>Hadiste geçen <span class="ar-ic" dir="rtl">(إِلَّا بِحَقِّهَا)</span> illâ bi-hakkihâ ifadesi, Lâ ilâhe illallah kelimesinin yerine getirilmesi gereken hakları ve gerekleri bulunduğuna delalet etmektedir.</p>
+        <p>Dolayısıyla Lâ ilâhe illallah, yalnızca dil ile söylenen boş bir sözden ibaret değildir. Bu kelimenin haklarının yerine getirilmesi ve gereklerine bağlı kalınması gerekir.</p>
+        <p>Lâ ilâhe illallah'ın şartları da bu kelimenin hakikatinin gerçekleşmesi için gerekli olan hususlardandır.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="delil">
+    <div class="no">3</div>
+    <div class="govde">
+      <div class="delil-etiket">Sünnet'ten delil</div>
+      <p>Beşîr bin Hasâsiyye radıyallahu anh şöyle rivayet etmiştir:</p>
+      <div class="blok hadis">
+        <span class="soyleyen">Beşîr bin Hasâsiyye radıyallahu anh</span>
+        <p class="ar">أَتَيْتُ النَّبِيَّ ﷺ لِأُبَايِعَهُ، قَالَ: فَاشْتَرَطَ عَلَيَّ شَهَادَةَ أَنْ لَا إِلَهَ إِلَّا اللهُ، وَأَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ، وَأَنْ أُقِيمَ الصَّلَاةَ، وَأَنْ أُؤَدِّيَ الزَّكَاةَ، وَأَنْ أَحُجَّ حَجَّةَ الْإِسْلَامِ، وَأَنْ أَصُومَ شَهْرَ رَمَضَانَ، وَأَنْ أُجَاهِدَ فِي سَبِيلِ اللهِ</p>
+        <p class="tr">"Resûlullah'a <span class="sav">ﷺ</span> biat etmek için geldim. Bana şu şartları koştu: Allah'tan başka ibadete layık hiçbir ilah olmadığına ve Muhammed'in O'nun kulu ve Resûlü olduğuna şehadet etmek, namazı kılmak, zekâtı vermek, İslâm haccını yapmak, Ramazan ayında oruç tutmak ve Allah yolunda cihad etmek."</p>
+      </div>
+      <div class="blok hadis">
+        <span class="soyleyen">Hadisin devamı</span>
+        <p class="ar">فَقُلْتُ: يَا رَسُولَ اللهِ، أَمَّا اثْنَتَانِ، فَوَاللهِ مَا أُطِيقُهُمَا: الْجِهَادُ وَالصَّدَقَةُ، فَإِنَّهُمْ زَعَمُوا أَنَّهُ مَنْ وَلَّى الدُّبُرَ، فَقَدْ بَاءَ بِغَضَبٍ مِنَ اللهِ، فَأَخَافُ إِنْ حَضَرْتُ تِلْكَ جَشِعَتْ نَفْسِي، وَكَرِهَتِ الْمَوْتَ، وَالصَّدَقَةُ فَوَاللهِ مَا لِي إِلَّا غُنَيْمَةٌ وَعَشْرُ ذَوْدٍ، هُنَّ رِسْلُ أَهْلِي وَحَمُولَتُهُمْ. قَالَ: فَقَبَضَ رَسُولُ اللهِ ﷺ يَدَهُ، ثُمَّ حَرَّكَ يَدَهُ، ثُمَّ قَالَ: «فَلَا جِهَادَ وَلَا صَدَقَةَ، فَبِمَ تَدْخُلُ الْجَنَّةَ إِذًا؟» قَالَ: قُلْتُ: يَا رَسُولَ اللهِ، أَنَا أُبَايِعُكَ. قَالَ: فَبَايَعْتُهُ عَلَيْهِنَّ كُلِّهِنَّ</p>
+        <p class="tr">"Ben de şöyle dedim: 'Ey Allah'ın Resûlü! Vallahi bunlardan ikisine güç yetiremiyorum: Cihad ve sadaka. Çünkü insanlar, savaşta arkasını dönüp kaçanın Allah'ın gazabına uğrayacağını söylüyorlar. Ben de savaşa katıldığımda nefsimin korkuya kapılıp ölümden hoşlanmamasından endişe ediyorum. Sadakaya gelince, vallahi benim küçük bir koyun sürüm ve ailemin süt ve taşıma ihtiyaçlarını karşılayan on devemden başka malım yoktur.' Bunun üzerine Resûlullah <span class="sav">ﷺ</span> elini geri çekti, sonra elini hareket ettirerek şöyle buyurdu: 'Cihad da yok, sadaka da yoksa o hâlde cennete nasıl gireceksin?' Ben de: 'Ey Allah'ın Resûlü! Sana biat ediyorum.' dedim ve bu şartların tamamı üzerine ona biat ettim."</p>
+        <p class="kaynak">📚 <a href="https://shamela.ws/book/25794/18133" target="_blank" rel="noopener">Ahmed bin Hanbel, el-Musned, 21952 (36/284)</a>. Şuayb el-Arnaût, râvilerinin sıka olduğunu belirtmiştir. Hâkim de hadisin senedini sahih kabul etmiştir.</p>
+      </div>
+      <div class="notkutu"><span class="not-etiket">Delil yönü</span>
+        <p>Hadiste geçen <span class="ar-ic" dir="rtl">(فَاشْتَرَطَ عَلَيَّ)</span> feşterata aleyye, yani "Bana şart koştu." ifadesi burada delildir.</p>
+        <p>Resûlullah <span class="sav">ﷺ</span>, Beşîr bin Hasâsiyye radıyallahu anh'a biat ederken yerine getirmesi gereken şartları bildirmiştir. Bu şartlar arasında Lâ ilâhe illallah ve Muhammedun Resûlullah şehadeti de bulunmaktadır.</p>
+        <ul class="madde">
+          <li>Bu rivayet, İslâm'ın yalnızca dil ile söylenen bir sözden ibaret olmadığını, kişinin dinin gereklerini kabul etmesi ve onlara teslim olması gerektiğini göstermektedir.</li>
+          <li>Bu hadiste genel olarak inkıyad, kabul, sıdk ve ihlâs gibi şartlara işaret edilmektedir.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <div class="delil">
+    <div class="no">4</div>
+    <div class="govde">
+      <div class="delil-etiket">Aklî delil</div>
+      <p>Delili zikretmeden önce bilinmesi gereken bazı hususlar vardır:</p>
+      <ul class="madde">
+        <li>Akıl, tek başına teşrî (hüküm koyma) kaynağı değildir. Şer'î hükümler akıldan alınmaz. Ancak kişi, Kitap ve Sünnet'i anlamak için aklını kullanır.
+          <div class="blok ayet">
+            <span class="soyleyen">Allah Teâlâ şöyle buyurmuştur</span>
+            <p class="ar">﴿إِنَّ فِي ذَٰلِكَ لَآيَةً لِقَوْمٍ يَعْقِلُونَ﴾</p>
+            <p class="tr">"Şüphesiz bunda aklını kullanan bir topluluk için bir delil vardır."</p>
+            <p class="kaynak">📚 Nahl, 67.</p>
+          </div>
+        </li>
+        <li>Akıl, şeriatta gelen sahih bir delille çelişmez. Eğer bir çelişki görülüyorsa ya delil sahih değildir ya da akıl, temiz fıtrattan sapmış ve doğru düşünemeyen bir akıldır.</li>
+      </ul>
+      <p>Eğer Lâ ilâhe illallah yalnızca dil ile söylenen bir sözden ibaret olsaydı:</p>
+      <ol class="sayili">
+        <li>Mekke müşrikleri neden bu kelimeyi söylemekten kaçındılar?</li>
+        <li>Herakleios neden bu kelimeyi kabul etmedi?</li>
+        <li>Ehl-i kitaptan bazıları neden bu şehadeti söylemekten kaçındılar?</li>
+        <li>Mürcie fırkası neden ortaya çıktı?</li>
+      </ol>
+      <div class="ozet">
+        <p>Bütün bunlar, Lâ ilâhe illallah'ın yalnızca dil ile söylenen bir sözden ibaret olmadığına, onun bir hakikati ve gerekleri bulunduğuna dair aklî delillerdir.</p>
+      </div>
+    </div>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">6</span>Lâ ilâhe illallah'ın her bir şartına delalet eden özel deliller</h3>
+
+  <h4 class="kisim"><span class="no">1</span><span>İlim <span class="lafz-ar" dir="rtl">الْعِلْمُ</span></span></h4>
+  <div class="kisim-govde">
+    <div class="blok ayet">
+      <span class="soyleyen">Allah Teâlâ şöyle buyurmuştur</span>
+      <p class="ar">﴿فَاعْلَمْ أَنَّهُ لَا إِلَٰهَ إِلَّا اللَّهُ وَاسْتَغْفِرْ لِذَنْبِكَ وَلِلْمُؤْمِنِينَ وَالْمُؤْمِنَاتِ﴾</p>
+      <p class="tr">"Bil ki Allah'tan başka ibadete layık hiçbir ilah yoktur. Kendi günahın ve mümin erkeklerle mümin kadınlar için bağışlanma dile."</p>
+      <p class="kaynak">📚 Muhammed, 19.</p>
+    </div>
+    <div class="blok hadis">
+      <span class="soyleyen">Resûlullah <span class="sav">ﷺ</span> buyurdu</span>
+      <p class="ar">مَنْ مَاتَ وَهُوَ يَعْلَمُ أَنَّهُ لَا إِلَهَ إِلَّا اللَّهُ دَخَلَ الْجَنَّةَ</p>
+      <p class="tr">"Kim Allah'tan başka ibadete layık hiçbir ilah olmadığını bilerek ölürse cennete girer."</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/1727/103" target="_blank" rel="noopener">Muslim, 26</a>.</p>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>Yakîn <span class="lafz-ar" dir="rtl">الْيَقِينُ</span></span></h4>
+  <div class="kisim-govde">
+    <div class="blok ayet">
+      <span class="soyleyen">Allah Teâlâ şöyle buyurmuştur</span>
+      <p class="ar">﴿إِنَّمَا الْمُؤْمِنُونَ الَّذِينَ آمَنُوا بِاللَّهِ وَرَسُولِهِ ثُمَّ لَمْ يَرْتَابُوا وَجَاهَدُوا بِأَمْوَالِهِمْ وَأَنْفُسِهِمْ فِي سَبِيلِ اللَّهِ أُولَٰئِكَ هُمُ الصَّادِقُونَ﴾</p>
+      <p class="tr">"Müminler ancak Allah'a ve Resûlü'ne iman eden, sonra da şüpheye düşmeyen, Allah yolunda mallarıyla ve canlarıyla cihad eden kimselerdir. İşte sadık olanlar bunlardır."</p>
+      <p class="kaynak">📚 Hucurât, 15.</p>
+    </div>
+    <div class="blok hadis">
+      <span class="soyleyen">Resûlullah <span class="sav">ﷺ</span>, Ebû Hureyre radıyallahu anh'a buyurdu</span>
+      <p class="ar">اذْهَبْ بِنَعْلَيَّ هَاتَيْنِ، فَمَنْ لَقِيتَ مِنْ وَرَاءِ هَذَا الْحَائِطِ يَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ مُسْتَيْقِنًا بِهَا قَلْبُهُ فَبَشِّرْهُ بِالْجَنَّةِ</p>
+      <p class="tr">"Benim şu iki ayakkabımı al ve bu bahçenin dışında karşılaştığın kimselerden, kalbiyle kesin olarak inanarak Lâ ilâhe illallah'a şehadet eden herkesi cennetle müjdele."</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/1727/113" target="_blank" rel="noopener">Muslim, 31</a>.</p>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">3</span><span>İhlâs <span class="lafz-ar" dir="rtl">الْإِخْلَاصُ</span></span></h4>
+  <div class="kisim-govde">
+    <div class="blok ayet">
+      <span class="soyleyen">Allah Teâlâ şöyle buyurmuştur</span>
+      <p class="ar">﴿قُلْ إِنِّي أُمِرْتُ أَنْ أَعْبُدَ اللَّهَ مُخْلِصًا لَهُ الدِّينَ﴾</p>
+      <p class="tr">"De ki: Şüphesiz ben, dini yalnızca Allah'a has kılarak O'na ibadet etmekle emrolundum."</p>
+      <p class="kaynak">📚 Zümer, 11.</p>
+    </div>
+    <div class="blok hadis">
+      <span class="soyleyen">Resûlullah <span class="sav">ﷺ</span> buyurdu</span>
+      <p class="ar">أَسْعَدُ النَّاسِ بِشَفَاعَتِي يَوْمَ الْقِيَامَةِ مَنْ قَالَ لَا إِلَهَ إِلَّا اللَّهُ خَالِصًا مِنْ قَلْبِهِ أَوْ نَفْسِهِ</p>
+      <p class="tr">"Kıyamet günü şefaatime en çok nail olacak kişi, Lâ ilâhe illallah'ı kalbinden veya nefsinden ihlâsla söyleyen kimsedir."</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/735/188" target="_blank" rel="noopener">Buhârî, 99</a>.</p>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">4</span><span>Sıdk <span class="lafz-ar" dir="rtl">الصِّدْقُ</span></span></h4>
+  <div class="kisim-govde">
+    <div class="blok ayet">
+      <span class="soyleyen">Allah Teâlâ şöyle buyurmuştur</span>
+      <p class="ar">﴿وَالَّذِي جَاءَ بِالصِّدْقِ وَصَدَّقَ بِهِ أُولَٰئِكَ هُمُ الْمُتَّقُونَ﴾</p>
+      <p class="tr">"Doğruyu getiren ve onu tasdik edenler, işte onlar takva sahipleridir."</p>
+      <p class="kaynak">📚 Zümer, 33.</p>
+    </div>
+    <div class="blok hadis">
+      <span class="soyleyen">Resûlullah <span class="sav">ﷺ</span> buyurdu</span>
+      <p class="ar">مَا مِنْ أَحَدٍ يَشْهَدُ أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ صِدْقًا مِنْ قَلْبِهِ إِلَّا حَرَّمَهُ اللَّهُ عَلَى النَّارِ</p>
+      <p class="tr">"Kim kalbinden sıdk ile Allah'tan başka ibadete layık hiçbir ilah olmadığına ve Muhammed'in Allah'ın Resûlü olduğuna şehadet ederse, Allah onu ateşe haram kılar."</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/735/233" target="_blank" rel="noopener">Buhârî, 128</a>.</p>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">5</span><span>Muhabbet <span class="lafz-ar" dir="rtl">الْمَحَبَّةُ</span></span></h4>
+  <div class="kisim-govde">
+    <div class="blok ayet">
+      <span class="soyleyen">Allah Teâlâ şöyle buyurmuştur</span>
+      <p class="ar">﴿يَا أَيُّهَا الَّذِينَ آمَنُوا مَنْ يَرْتَدَّ مِنْكُمْ عَنْ دِينِهِ فَسَوْفَ يَأْتِي اللَّهُ بِقَوْمٍ يُحِبُّهُمْ وَيُحِبُّونَهُ أَذِلَّةٍ عَلَى الْمُؤْمِنِينَ أَعِزَّةٍ عَلَى الْكَافِرِينَ يُجَاهِدُونَ فِي سَبِيلِ اللَّهِ وَلَا يَخَافُونَ لَوْمَةَ لَائِمٍ ذَٰلِكَ فَضْلُ اللَّهِ يُؤْتِيهِ مَنْ يَشَاءُ وَاللَّهُ وَاسِعٌ عَلِيمٌ﴾</p>
+      <p class="tr">"Ey iman edenler! Sizden kim dininden dönerse, Allah onların yerine kendisinin sevdiği ve kendisini seven, müminlere karşı alçak gönüllü, kâfirlere karşı izzetli, Allah yolunda cihad eden ve hiçbir kınayıcının kınamasından korkmayan bir topluluk getirir. Bu, Allah'ın dilediğine verdiği lütfudur. Allah'ın lütfu geniştir ve O, her şeyi bilendir."</p>
+      <p class="kaynak">📚 Mâide, 54.</p>
+    </div>
+    <div class="blok hadis">
+      <span class="soyleyen">Resûlullah <span class="sav">ﷺ</span> buyurdu</span>
+      <p class="ar">فَوَالَّذِي نَفْسِي بِيَدِهِ لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى أَكُونَ أَحَبَّ إِلَيْهِ مِنْ وَالِدِهِ وَوَلَدِهِ</p>
+      <p class="tr">"Nefsim elinde olan Allah'a yemin olsun ki ben, sizden birinize babasından ve çocuğundan daha sevimli olmadıkça o kişi iman etmiş olmaz."</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/735/35" target="_blank" rel="noopener">Buhârî, 14</a>.</p>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">6</span><span>Kabul <span class="lafz-ar" dir="rtl">الْقَبُولُ</span></span></h4>
+  <div class="kisim-govde">
+    <div class="blok ayet">
+      <span class="soyleyen">Allah Teâlâ şöyle buyurmuştur</span>
+      <p class="ar">﴿فَإِنَّهُمْ يَوْمَئِذٍ فِي الْعَذَابِ مُشْتَرِكُونَ ۝ إِنَّا كَذَٰلِكَ نَفْعَلُ بِالْمُجْرِمِينَ ۝ إِنَّهُمْ كَانُوا إِذَا قِيلَ لَهُمْ لَا إِلَٰهَ إِلَّا اللَّهُ يَسْتَكْبِرُونَ ۝ وَيَقُولُونَ أَئِنَّا لَتَارِكُو آلِهَتِنَا لِشَاعِرٍ مَجْنُونٍ ۝ بَلْ جَاءَ بِالْحَقِّ وَصَدَّقَ الْمُرْسَلِينَ﴾</p>
+      <p class="tr">"O gün onlar azapta ortak olacaklardır. Şüphesiz Biz suçlulara böyle yaparız. Onlara 'Allah'tan başka ibadete layık hiçbir ilah yoktur.' denildiğinde kibirlenirlerdi. Ve 'Biz deli bir şair için ilahlarımızı mı terk edeceğiz?' derlerdi. Hayır! O, hakkı getirmiş ve peygamberleri tasdik etmiştir."</p>
+      <p class="kaynak">📚 Sâffât, 33-37.</p>
+    </div>
+    <div class="blok hadis">
+      <span class="soyleyen">Resûlullah <span class="sav">ﷺ</span> buyurdu</span>
+      <p class="ar">أُمِرْتُ أَنْ أُقَاتِلَ النَّاسَ حَتَّى يَشْهَدُوا أَنْ لَا إِلَهَ إِلَّا اللَّهُ وَيُؤْمِنُوا بِي وَبِمَا جِئْتُ بِهِ، فَإِذَا فَعَلُوا ذَلِكَ عَصَمُوا مِنِّي دِمَاءَهُمْ وَأَمْوَالَهُمْ إِلَّا بِحَقِّهَا، وَحِسَابُهُمْ عَلَى اللَّهِ</p>
+      <p class="tr">"İnsanlarla, Allah'tan başka ibadete layık hiçbir ilah olmadığına şehadet edinceye, bana ve benim getirdiğim şeylere iman edinceye kadar savaşmakla emrolundum. Bunları yaptıklarında, onun hakkı dışında canlarını ve mallarını benden korumuş olurlar. Hesapları ise Allah'a aittir."</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/1727/94" target="_blank" rel="noopener">Muslim, 21</a>.</p>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">7</span><span>İnkıyad <span class="lafz-ar" dir="rtl">الِانْقِيَادُ</span></span></h4>
+  <div class="kisim-govde">
+    <div class="blok ayet">
+      <span class="soyleyen">Allah Teâlâ şöyle buyurmuştur</span>
+      <p class="ar">﴿آمَنَ الرَّسُولُ بِمَا أُنْزِلَ إِلَيْهِ مِنْ رَبِّهِ وَالْمُؤْمِنُونَ كُلٌّ آمَنَ بِاللَّهِ وَمَلَائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ لَا نُفَرِّقُ بَيْنَ أَحَدٍ مِنْ رُسُلِهِ وَقَالُوا سَمِعْنَا وَأَطَعْنَا غُفْرَانَكَ رَبَّنَا وَإِلَيْكَ الْمَصِيرُ﴾</p>
+      <p class="tr">"Resûl, Rabbinden kendisine indirilene iman etti. Müminler de iman ettiler. Hepsi Allah'a, meleklerine, kitaplarına ve peygamberlerine iman ettiler. 'O'nun peygamberlerinden hiçbirini diğerinden ayırmayız.' dediler. Ve şöyle söylediler: 'İşittik ve itaat ettik. Rabbimiz! Senden bağışlanma dileriz. Dönüş yalnızca Sana'dır.'"</p>
+      <p class="kaynak">📚 Bakara, 285.</p>
+    </div>
+    <div class="blok hadis">
+      <span class="soyleyen">Resûlullah <span class="sav">ﷺ</span> buyurdu</span>
+      <p class="ar">كُلُّ أُمَّتِي يَدْخُلُونَ الْجَنَّةَ إِلَّا مَنْ أَبَى، قَالُوا: يَا رَسُولَ اللَّهِ، وَمَنْ يَأْبَى؟ قَالَ: مَنْ أَطَاعَنِي دَخَلَ الْجَنَّةَ، وَمَنْ عَصَانِي فَقَدْ أَبَى</p>
+      <p class="tr">"Ümmetimin tamamı, yüz çevirenler dışında cennete girecektir. Sahâbîler, 'Ey Allah'ın Resûlü! Kim yüz çevirir?' diye sordular. Resûlullah <span class="sav">ﷺ</span> şöyle buyurdu: 'Bana itaat eden cennete girer. Bana isyan eden ise yüz çevirmiş olur.'"</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/735/10931" target="_blank" rel="noopener">Buhârî, 7280</a>.</p>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">8</span><span>Küfr bi't-Tâğût <span class="lafz-ar" dir="rtl">الْكُفْرُ بِالطَّاغُوتِ</span></span></h4>
+  <div class="kisim-govde">
+    <div class="blok ayet">
+      <span class="soyleyen">Allah Teâlâ şöyle buyurmuştur</span>
+      <p class="ar">﴿فَمَنْ يَكْفُرْ بِالطَّاغُوتِ وَيُؤْمِنْ بِاللَّهِ فَقَدِ اسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقَىٰ لَا انْفِصَامَ لَهَا وَاللَّهُ سَمِيعٌ عَلِيمٌ﴾</p>
+      <p class="tr">"Kim tâğûtu inkâr edip Allah'a iman ederse, kopması mümkün olmayan sapasağlam bir kulpa tutunmuş olur. Allah her şeyi işitendir, bilendir."</p>
+      <p class="kaynak">📚 Bakara, 256.</p>
+    </div>
+    <div class="blok hadis">
+      <span class="soyleyen">Resûlullah <span class="sav">ﷺ</span> buyurdu</span>
+      <p class="ar">مَنْ قَالَ لَا إِلَهَ إِلَّا اللَّهُ وَكَفَرَ بِمَا يُعْبَدُ مِنْ دُونِ اللَّهِ حَرُمَ مَالُهُ وَدَمُهُ وَحِسَابُهُ عَلَى اللَّهِ</p>
+      <p class="tr">"Kim Lâ ilâhe illallah der ve Allah'tan başka ibadet edilenleri inkâr ederse, onun malı ve canı dokunulmaz olur. Hesabı ise Allah'a aittir."</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/1727/97" target="_blank" rel="noopener">Muslim, 23</a>.</p>
+    </div>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">7</span>Selef âlimleri Lâ ilâhe illallah'ın şartlarını "şart" olarak zikretmişler midir?</h3>
+
+  <p>Selef âlimleri, Lâ ilâhe illallah'ın şartlarını farklı ifadelerle zikretmişlerdir. Bazen şartlar <span class="ar-ic" dir="rtl">(شُرُوطٌ)</span>, bazen haklar <span class="ar-ic" dir="rtl">(حُقُوقٌ)</span>, bazen farzlar <span class="ar-ic" dir="rtl">(فُرُوضٌ)</span>, bazen de imanın aslı <span class="ar-ic" dir="rtl">(أَصْلُ الْإِيمَانِ)</span> gibi tabirler kullanmışlardır.</p>
+  <p>Dolayısıyla bu şartların manaları, selef âlimlerinin sözlerinde ve eserlerinde bulunmaktadır.</p>
+
+  <div class="delil">
+    <div class="no">1</div>
+    <div class="govde">
+      <div class="delil-etiket">Hasan el-Basrî rahimehullah'ın sözü</div>
+      <p>Hasan el-Basrî rahimehullah, şair Ferezdak'ın hanımının cenazesinde bulunuyordu. Ferezdak hanımını defnederken Hasan el-Basrî ona şöyle sordu:</p>
+      <div class="blok alim">
+        <span class="soyleyen">Hasan el-Basrî rahimehullah</span>
+        <p class="ar">وَقَالَ الْحَسَنُ لِلْفَرَزْدَقِ وَهُوَ يَدْفِنُ امْرَأَتَهُ: مَا أَعْدَدْتَ لِهَذَا الْيَوْمِ؟ قَالَ: شَهَادَةَ أَنْ لَا إِلَهَ إِلَّا اللَّهُ مُنْذُ سَبْعِينَ سَنَةً. قَالَ الْحَسَنُ: نِعْمَ الْعُدَّةُ، لَكِنَّ لِـ(لَا إِلَهَ إِلَّا اللَّهُ) شُرُوطًا، فَإِيَّاكَ وَقَذْفَ الْمُحْصَنَةِ</p>
+        <p class="tr">"Hasan el-Basrî, hanımını defnetmekte olan Ferezdak'a: 'Bugün için ne hazırladın?' dedi. Ferezdak: 'Yetmiş yıldır şehadet ettiğim Lâ ilâhe illallah kelimesini.' diye cevap verdi. Bunun üzerine Hasan el-Basrî şöyle dedi: 'Bu ne güzel bir hazırlıktır! Ancak Lâ ilâhe illallah'ın şartları vardır. Sakın iffetli kadınlara zina iftirasında bulunma!'"</p>
+        <p class="kaynak">📚 <a href="https://shamela.ws/book/6490/12" target="_blank" rel="noopener">İbn Receb, Kelimetu'l-İhlâs ve Tahkîku Ma'nâhâ, s. 14</a>.</p>
+      </div>
+      <p>Diğer bir rivayette Hasan el-Basrî rahimehullah'ın Ferezdak'a şöyle dediği nakledilmiştir:</p>
+      <div class="blok alim">
+        <span class="soyleyen">Hasan el-Basrî rahimehullah</span>
+        <p class="ar">هَذَا الْعَمُودُ، فَأَيْنَ الطُّنُبُ؟</p>
+        <p class="tr">"Bu, çadırın direğidir. Peki, onu sabitleyen ip nerede?"</p>
+        <p class="kaynak">📚 <a href="https://shamela.ws/book/10668/1980" target="_blank" rel="noopener">Zemahşerî, Rebî'u'l-Ebrâr, 5/151</a>.</p>
+      </div>
+      <p>Hasan el-Basrî, Lâ ilâhe illallah'ı çadırın direğine benzetmiştir. Çadırın ayakta kalabilmesi için direğin yanında onu sabitleyen iplere ve kazıklara da ihtiyaç vardır.</p>
+      <div class="notkutu"><span class="not-etiket">Delil yönü</span>
+        <p>Hasan el-Basrî rahimehullah, tâbiînin büyük âlimlerindendir. O, bu sözünde Lâ ilâhe illallah'ın şartları bulunduğunu açıkça ifade etmiştir.</p>
+        <p>Bu da kelime-i tevhidin şartlarından bahsetmenin yalnızca sonraki dönem âlimlerine ait olmadığını, selef döneminde de bulunduğunu göstermektedir.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="delil">
+    <div class="no">2</div>
+    <div class="govde">
+      <div class="delil-etiket">Hasan el-Basrî rahimehullah'ın başka bir sözü</div>
+      <p>Hasan el-Basrî rahimehullah'a: "Bazı insanlar, kim Lâ ilâhe illallah derse cennete girer, diyorlar." denildi. Bunun üzerine şöyle dedi:</p>
+      <div class="blok alim">
+        <span class="soyleyen">Hasan el-Basrî rahimehullah</span>
+        <p class="ar">مَنْ قَالَ: لَا إِلَهَ إِلَّا اللَّهُ، فَأَدَّى حَقَّهَا وَفَرْضَهَا دَخَلَ الْجَنَّةَ</p>
+        <p class="tr">"Kim Lâ ilâhe illallah der ve onun hakkını ve farzını yerine getirirse cennete girer."</p>
+        <p class="kaynak">📚 <a href="https://shamela.ws/book/6490/12" target="_blank" rel="noopener">İbn Receb, Kelimetu'l-İhlâs ve Tahkîku Ma'nâhâ, s. 14</a>.</p>
+      </div>
+      <div class="notkutu"><span class="not-etiket">Delil yönü</span>
+        <p>Hasan el-Basrî rahimehullah, bu sözünde Lâ ilâhe illallah'ın hakları ve farzları bulunduğunu ifade etmiştir.</p>
+        <p>Dolayısıyla selef âlimleri, kelime-i tevhidin yalnızca dil ile söylenmesinin yeterli olmadığını, onun haklarının ve gereklerinin de bulunduğunu açıklamışlardır.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="delil">
+    <div class="no">3</div>
+    <div class="govde">
+      <div class="delil-etiket">Vehb bin Munebbih rahimehullah'ın sözü</div>
+      <p>Vehb bin Munebbih rahimehullah'a: "Lâ ilâhe illallah cennetin anahtarı değil midir?" diye soruldu. Bunun üzerine şöyle cevap verdi:</p>
+      <div class="blok alim">
+        <span class="soyleyen">Vehb bin Munebbih rahimehullah</span>
+        <p class="ar">وَقِيلَ لِوَهْبِ بْنِ مُنَبِّهٍ: أَلَيْسَ لَا إِلَهَ إِلَّا اللَّهُ مِفْتَاحُ الْجَنَّةِ؟ قَالَ: بَلَى، وَلَكِنْ لَيْسَ مِفْتَاحٌ إِلَّا لَهُ أَسْنَانٌ، فَإِنْ جِئْتَ بِمِفْتَاحٍ لَهُ أَسْنَانٌ فُتِحَ لَكَ، وَإِلَّا لَمْ يُفْتَحْ لَكَ</p>
+        <p class="tr">"Vehb bin Munebbih'e: 'Lâ ilâhe illallah cennetin anahtarı değil midir?' denildi. Şöyle dedi: 'Elbette öyledir! Ancak her anahtarın dişleri vardır. Eğer dişleri olan bir anahtar getirirsen kapı sana açılır. Aksi hâlde açılmaz.'"</p>
+        <p class="kaynak">📚 <a href="https://shamela.ws/book/735/2016" target="_blank" rel="noopener">Buhârî, Sahîh, Kitâbu'l-Cenâiz, "Men kâne âhiru kelâmihî Lâ ilâhe illallah" bâbı (muallak olarak)</a>; <a href="https://shamela.ws/book/6490/12" target="_blank" rel="noopener">İbn Receb, Kelimetu'l-İhlâs ve Tahkîku Ma'nâhâ, s. 14</a>.</p>
+      </div>
+      <div class="notkutu"><span class="not-etiket">Delil yönü</span>
+        <p>Vehb bin Munebbih rahimehullah, Lâ ilâhe illallah'ı cennetin anahtarına, onun şartlarını ise anahtarın dişlerine benzetmiştir.</p>
+        <p>Nasıl ki dişleri olmayan bir anahtar kapıyı açamazsa, Lâ ilâhe illallah da şartları yerine getirilmeden kişiye fayda sağlamaz.</p>
+        <p>Bu söz, selef âlimlerinin Lâ ilâhe illallah'ın şartları bulunduğunu kabul ettiklerini göstermektedir.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="delil">
+    <div class="no">4</div>
+    <div class="govde">
+      <div class="delil-etiket">İbn Batta rahimehullah'ın sözü</div>
+      <p>İbn Batta rahimehullah, Bakara suresinin 177. ayetini zikrettikten sonra şöyle demiştir:</p>
+      <div class="blok alim">
+        <span class="soyleyen">İbn Batta rahimehullah</span>
+        <p class="ar">فَانْتَظَمَتْ هَذِهِ الْآيَةُ أَوْصَافَ الْإِيمَانِ وَشَرَائِطَهُ مِنَ الْقَوْلِ وَالْعَمَلِ وَالْإِخْلَاصِ</p>
+        <p class="tr">"Bu ayet, söz, amel ve ihlâstan oluşan imanın vasıflarını ve şartlarını bir araya getirmiştir."</p>
+        <p class="kaynak">📚 <a href="https://shamela.ws/book/8206/1116" target="_blank" rel="noopener">İbn Batta, el-İbânetu'l-Kubrâ, 2/765</a>.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="delil">
+    <div class="no">5</div>
+    <div class="govde">
+      <div class="delil-etiket">Ebû Muhammed el-Aynî'nin naklettiği söz</div>
+      <p>Ebû Muhammed el-Aynî rahimehullah, <em>Umdetu'l-Kârî</em> adlı eserinde İbnu'l-Munîr'in şu sözünü nakletmiştir:</p>
+      <div class="blok alim">
+        <span class="soyleyen">İbnu'l-Munîr rahimehullah</span>
+        <p class="ar">أَرَادَ أَنَّ الْعِلْمَ شَرْطٌ فِي صِحَّةِ الْقَوْلِ وَالْعَمَلِ، فَلَا يُعْتَبَرَانِ إِلَّا بِهِ</p>
+        <p class="tr">"İlim, söz ve amelin sahih olmasının şartıdır. İlim olmadan söz ve amel geçerli sayılmaz."</p>
+        <p class="kaynak">📚 <a href="https://shamela.ws/book/5756/363" target="_blank" rel="noopener">el-Aynî, Umdetu'l-Kârî, 2/39</a> ("el-İlmu kable'l-kavli ve'l-amel" bâbının şerhi); <a href="https://shamela.ws/book/1673/646" target="_blank" rel="noopener">İbn Hacer, Fethu'l-Bârî, 1/160</a>.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="delil">
+    <div class="no">6</div>
+    <div class="govde">
+      <div class="delil-etiket">Muhammed Sultân el-Ma'sûmî rahimehullah'ın sözü</div>
+      <div class="blok alim">
+        <span class="soyleyen">Muhammed Sultân el-Ma'sûmî rahimehullah</span>
+        <p class="ar">لَا إِلَهَ إِلَّا اللَّهُ هِيَ كَلِمَةُ الْإِخْلَاصِ الْمُنَافِيَةُ لِلشِّرْكِ، وَكَلِمَةُ التَّقْوَى الَّتِي تَقِي قَائِلَهَا مِنَ الشِّرْكِ بِاللَّهِ؛ وَلَكِنْ لَا تَنْفَعُ قَائِلَهَا عِنْدَ اللَّهِ، وَفِي دَارِ الْآخِرَةِ إِلَّا بِشُرُوطٍ:<br>
+        الْأَوَّلُ: الْعِلْمُ بِمَعْنَاهَا: نَفْيًا وَإِثْبَاتًا.<br>
+        وَالثَّانِي: الْيَقِينُ، وَهُوَ كَمَالُ الْعِلْمِ بِهَا، الْمُنَافِي لِلشَّكِّ.<br>
+        وَالثَّالِثُ: الْإِخْلَاصُ الْمُنَافِي لِلشِّرْكِ</p>
+        <p class="tr">"Lâ ilâhe illallah, şirke zıt olan ihlâs kelimesidir. Aynı zamanda söyleyen kişiyi Allah'a şirk koşmaktan koruyan takva kelimesidir. Ancak bu kelime, bazı şartlar yerine getirilmedikçe onu söyleyen kişiye Allah katında ve ahiret yurdunda fayda sağlamaz:<br>
+        Birinci şart: Kelimenin nefy ve isbat bakımından manasını bilmek.<br>
+        İkinci şart: Şekke zıt olan yakîn, yani bu kelime hakkındaki bilginin kesin olması.<br>
+        Üçüncü şart: Şirke zıt olan ihlâs."</p>
+        <p class="kaynak">📚 Muhammed Sultân el-Ma'sûmî el-Hucendî, Miftâhu'l-Cenne Lâ İlâhe İllallah, s. 59; <a href="https://shamela.ws/book/8594/148" target="_blank" rel="noopener">Şemsuddîn el-Afgânî, Cuhûdu Ulemâi'l-Hanefiyye fî İbtâli Akâidi'l-Kubûriyye, 1/165</a>.</p>
+      </div>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">A</span><span>Müteahhir âlimlerden Lâ ilâhe illallah'ın şartları hakkında bazı nakiller</span></h4>
+
+  <div class="delil">
+    <div class="no">1</div>
+    <div class="govde">
+      <div class="delil-etiket">Abdurrahman bin Hasan rahimehullah'ın sözü</div>
+      <p>Abdurrahman bin Hasan rahimehullah, <em>Fethu'l-Mecîd</em> adlı eserinde şöyle demiştir:</p>
+      <div class="blok alim">
+        <span class="soyleyen">Abdurrahman bin Hasan rahimehullah</span>
+        <p class="ar">لَا بُدَّ فِي شَهَادَةِ أَنْ لَا إِلَهَ إِلَّا اللَّهُ مِنْ سَبْعَةِ شُرُوطٍ لَا تَنْفَعُ قَائِلَهَا إِلَّا بِاجْتِمَاعِهَا:<br>
+        أَحَدُهَا: الْعِلْمُ الْمُنَافِي لِلْجَهْلِ.<br>
+        الثَّانِي: الْيَقِينُ الْمُنَافِي لِلشَّكِّ.<br>
+        الثَّالِثُ: الْقَبُولُ الْمُنَافِي لِلرَّدِّ.<br>
+        الرَّابِعُ: الِانْقِيَادُ الْمُنَافِي لِلتَّرْكِ.<br>
+        الْخَامِسُ: الْإِخْلَاصُ الْمُنَافِي لِلشِّرْكِ.<br>
+        السَّادِسُ: الصِّدْقُ الْمُنَافِي لِلْكَذِبِ.<br>
+        السَّابِعُ: الْمَحَبَّةُ الْمُنَافِيَةُ لِضِدِّهَا</p>
+        <p class="tr">"Lâ ilâhe illallah şehadetinin mutlaka yedi şartı vardır. Bu şartların tamamı bir arada bulunmadıkça, bu kelime onu söyleyen kişiye fayda sağlamaz:<br>
+        Birincisi: Cehalete zıt olan ilim.<br>
+        İkincisi: Şekke zıt olan yakîn.<br>
+        Üçüncüsü: Redde zıt olan kabul.<br>
+        Dördüncüsü: Terke zıt olan inkıyad.<br>
+        Beşincisi: Şirke zıt olan ihlâs.<br>
+        Altıncısı: Yalana zıt olan sıdk.<br>
+        Yedincisi: Zıddına aykırı olan muhabbet."</p>
+        <p class="kaynak">📚 <a href="https://shamela.ws/book/2386/83" target="_blank" rel="noopener">Abdurrahman bin Hasan, Fethu'l-Mecîd Şerhu Kitâbi't-Tevhîd, s. 83</a>.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="delil">
+    <div class="no">2</div>
+    <div class="govde">
+      <div class="delil-etiket">Hâfız el-Hakemî rahimehullah'ın sözü</div>
+      <p>Hâfız el-Hakemî rahimehullah, <em>Sullemu'l-Vusûl</em> adlı manzumesinde Lâ ilâhe illallah'ın şartları hakkında şöyle demiştir:</p>
+      <div class="blok alim">
+        <span class="soyleyen">Hâfız el-Hakemî rahimehullah</span>
+        <p class="ar">وَبِشُرُوطٍ سَبْعَةٍ قَدْ قُيِّدَتْ &nbsp;...&nbsp; وَفِي نُصُوصِ الْوَحْيِ حَقًّا وَرَدَتْ<br>
+        فَإِنَّهُ لَمْ يَنْتَفِعْ قَائِلُهَا &nbsp;...&nbsp; بِالنُّطْقِ إِلَّا حَيْثُ يَسْتَكْمِلُهَا</p>
+        <p class="tr">"Bu kelime yedi şartla kayıtlanmıştır. Bu şartlar vahyin naslarında açıkça zikredilmiştir.<br>
+        Onu söyleyen kişi, bu şartları tamamlamadıkça yalnızca dil ile söylemekten fayda elde edemez."</p>
+        <p class="kaynak">📚 Hâfız el-Hakemî, Sullemu'l-Vusûl, 92-95. beyitler; <a href="https://shamela.ws/book/20854/407" target="_blank" rel="noopener">Meâricu'l-Kabûl, 2/418</a>.</p>
+      </div>
+      <p>Ardından ilim, yakîn, kabul, inkıyad, sıdk, ihlâs ve muhabbet olmak üzere yedi şartı zikretmiştir.</p>
+    </div>
+  </div>
+
+  <div class="delil">
+    <div class="no">3</div>
+    <div class="govde">
+      <div class="delil-etiket">Muhammed Sultân el-Ma'sûmî rahimehullah'ın sözü</div>
+      <p>Muhammed Sultân el-Ma'sûmî rahimehullah, <em>Miftâhu'l-Cenne Lâ İlâhe İllallah</em> adlı eserinde şöyle demiştir:</p>
+      <div class="blok alim">
+        <span class="soyleyen">Muhammed Sultân el-Ma'sûmî rahimehullah</span>
+        <p class="ar">الْحَمْدُ لِلَّهِ الَّذِي جَعَلَ مِفْتَاحَ الْجَنَّةِ لَا إِلَهَ إِلَّا اللَّهُ، وَشَرَطَ فِي مَادَّتِهَا الْإِخْلَاصَ وَالْيَقِينَ</p>
+        <p class="tr">"Cennetin anahtarını Lâ ilâhe illallah kılan ve bu kelimenin hakikatinde ihlâs ile yakîni şart koşan Allah'a hamdolsun."</p>
+        <p class="kaynak">📚 Muhammed Sultân el-Ma'sûmî, Miftâhu'l-Cenne Lâ İlâhe İllallah, Mukaddime.</p>
+      </div>
+      <p>Muhammed Sultân el-Ma'sûmî, bu sözünde Lâ ilâhe illallah'ın fayda sağlaması için ihlâs ve yakîn gibi şartların bulunması gerektiğini ifade etmiştir.</p>
+    </div>
+  </div>
+
+  <div class="delil">
+    <div class="no">4</div>
+    <div class="govde">
+      <div class="delil-etiket">İbn Receb el-Hanbelî rahimehullah'ın sözü</div>
+      <p>İbn Receb rahimehullah, Lâ ilâhe illallah'ın yedi şartını tek tek sıralamamış olsa da bu kelimenin şartlarının bulunduğunu açıkça ifade etmiştir. Şöyle demiştir:</p>
+      <div class="blok alim">
+        <span class="soyleyen">İbn Receb rahimehullah</span>
+        <p class="ar">وَلَكِنَّ الْمُقْتَضِيَ لَا يَعْمَلُ عَمَلَهُ إِلَّا بِاسْتِجْمَاعِ شُرُوطِهِ وَانْتِفَاءِ مَوَانِعِهِ</p>
+        <p class="tr">"Ancak bir sebep, şartları tamamlanmadıkça ve engelleri ortadan kalkmadıkça sonucunu meydana getirmez."</p>
+        <p class="kaynak">📚 <a href="https://shamela.ws/book/6490/11" target="_blank" rel="noopener">İbn Receb, Kelimetu'l-İhlâs ve Tahkîku Ma'nâhâ, s. 13</a>.</p>
+      </div>
+      <p>İbn Receb rahimehullah, Lâ ilâhe illallah'ın cennete girmeye ve cehennemden kurtulmaya vesile olduğunu, ancak bu sonucun gerçekleşmesi için şartlarının tamamlanması ve engellerinin ortadan kalkması gerektiğini açıklamıştır.</p>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">B</span><span>Tevhidin ve ibadetin rükünlerini zikreden âlimlerden bazı nakiller</span></h4>
+
+  <div class="delil">
+    <div class="no">1</div>
+    <div class="govde">
+      <div class="delil-etiket">İbn Kayyim rahimehullah'ın sözü</div>
+      <p>İbn Kayyim rahimehullah, <em>en-Nûniyye</em> adlı manzumesinde şöyle demiştir:</p>
+      <div class="blok alim">
+        <span class="soyleyen">İbn Kayyim rahimehullah</span>
+        <p class="ar">وَالصِّدْقُ وَالْإِخْلَاصُ رُكْنَا ذَلِكَ التَّـ &nbsp;...&nbsp; ـوْحِيدِ كَالرُّكْنَيْنِ لِلْبُنْيَانِ</p>
+        <p class="tr">"Sıdk ve ihlâs, tevhidin iki rüknüdür. Tıpkı bir binayı ayakta tutan iki temel unsur gibi."</p>
+        <p class="kaynak">📚 <a href="https://shamela.ws/book/16422/185" target="_blank" rel="noopener">İbn Kayyim, el-Kâfiyetu'ş-Şâfiye (en-Nûniyye), 3474. beyit (Âtââtu'l-İlm neşri)</a>.</p>
+      </div>
+      <p>İbn Kayyim rahimehullah, <em>Medâricu's-Sâlikîn</em> adlı eserinde de şöyle demiştir:</p>
+      <div class="blok alim">
+        <span class="soyleyen">İbn Kayyim rahimehullah</span>
+        <p class="ar">فَحَقِيقَةُ الْإِخْلَاصِ: تَوْحِيدُ الْمَطْلُوبِ. وَحَقِيقَةُ الصِّدْقِ: تَوْحِيدُ الطَّلَبِ وَالْإِرَادَةِ. وَلَا يُثْمِرَانِ إِلَّا بِالِاسْتِسْلَامِ الْمَحْضِ لِلْمُتَابَعَةِ.<br>
+        فَهَذِهِ الْأَرْكَانُ الثَّلَاثَةُ: هِيَ أَرْكَانُ السَّيْرِ</p>
+        <p class="tr">"İhlâsın hakikati, yönelinen ve istenilen şeyin yalnızca Allah olmasıdır. Sıdkın hakikati ise talep ve iradenin bir olmasıdır. Bu ikisi, ancak tam bir teslimiyetle Resûlullah'a tâbi olmakla meyve verir.<br>
+        İşte bu üç rükün, Allah'a doğru ilerleyişin temel rükünleridir."</p>
+        <p class="kaynak">📚 <a href="https://shamela.ws/book/8370/591" target="_blank" rel="noopener">İbn Kayyim, Medâricu's-Sâlikîn, 2/97 (İhlâs menzilesi)</a>.</p>
+      </div>
+    </div>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">8</span>İslâm'da bütün ibadetler; rükünler, şartlar ve onları iptal eden hususlar üzerine bina edilmiştir</h3>
+
+  <p>İslâm'da her ibadetin kendine ait şartları, rükünleri ve onu iptal eden hususları (nâkıdları) vardır. Örneğin namazın şartlarından biri abdestli olmak, rükünlerinden biri rükû yapmak, namazı iptal eden hususlardan biri ise bilerek konuşmaktır.</p>
+
+  <p>Bu durum abdest, hac ve zekât gibi diğer ibadetler için de geçerlidir. Mademki bütün bu ibadetlerin yerine getirilmesi belirli şartlara ve rükünlere bağlıdır ve onları geçersiz kılan hususlar vardır, öyleyse aynı durumun Lâ ilâhe illallah için de geçerli olması evleviyetle gereklidir.</p>
+
+  <p>Bu sebeple Mürcie fırkası, Lâ ilâhe illallah'ın rükünlerini, şartlarını ve nâkıdlarını ortadan kaldırarak onu yalnızca dille söylenen bir söz hâline getirmiştir. Bu yaklaşım, diğer ibadetlerin de şartlarını, rükünlerini ve onları iptal eden hususları yok saymak gibidir. Nitekim bu, namazın şartlarından biri olan abdesti inkâr edip "Abdest, namazın şartlarından değildir." demekten farksızdır.</p>
+
+
+  <h3 class="altbolum"><span class="no">9</span>Lâ ilâhe illallah'ın şartlarından olmadığı hâlde şart olarak zikredilen bazı hususlar</h3>
+
+  <p>Şart olarak zikredilen bu hususlar, aslında ya Lâ ilâhe illallah'ın rükünlerinden, ya içerdiği hususlardan, ya gerektirdiği şeylerden ya da şartlarının kapsamına giren cüz'î ibadetlerdendir.</p>
+
+  <h4 class="kisim"><span class="no">1</span><span>Şehadeti dil ile söylemek (nutk)</span></h4>
+  <div class="kisim-govde">
+    <p>Bu, Lâ ilâhe illallah'ın şartlarından değildir. Bunun birkaç sebebi vardır:</p>
+    <ul class="madde">
+      <li>Biz burada Lâ ilâhe illallah'ın şartlarını ele alıyoruz. Yani bu sözü söyleyen kişinin, söyledikten sonra yerine getirmesi gereken şartlardan bahsediyoruz. Örneğin İslâm'a girmek isteyen bir kâfirin önce şehadeti söylemesi gerekir. İşte bu aşamadan sonra Lâ ilâhe illallah'ın şartları başlar.</li>
+      <li>Lâ ilâhe illallah'ı dil ile söylemek, bu kelimenin rükünlerindendir, şartlarından değildir. Çünkü rükün ile şart birbirinden farklıdır.</li>
+      <li>Delillere baktığımızda, sözün aslı ile sözün sıfatı arasında bir ayrım yapıldığını görürüz. Sözü söylemek ayrı bir şey, o söz için belirlenmiş şartları yerine getirmek ayrı bir şeydir. Nitekim Resûlullah <span class="sav">ﷺ</span> şöyle buyurmuştur: <span class="ar-ic" dir="rtl" style="white-space:normal">«مَنْ قَالَ لَا إِلَهَ إِلَّا اللَّهُ خَالِصًا مِنْ قَلْبِهِ»</span>. Eğer nutk etmek tek başına şart olsaydı, Resûlullah <span class="sav">ﷺ</span> bunu bu şekilde ifade etmezdi.</li>
+    </ul>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>Lâ ilâhe illallah'ın şartları üzere ölmek ve irtidat etmemek</span></h4>
+  <div class="kisim-govde">
+    <p>Bunlar da şartlardan değildir.</p>
+    <ul class="madde">
+      <li>Lâ ilâhe illallah üzere ölmek, uhrevî hükümleri elde etmeyi sağlar. Biz ise burada dünyevî hükümlerden bahsediyoruz.</li>
+      <li>İrtidat etmek ise bir şart değil, nâkıddır.</li>
+    </ul>
+  </div>
+
+  <h4 class="kisim"><span class="no">3</span><span>Bu kelimeden razı olmak</span></h4>
+  <div class="kisim-govde">
+    <p>Bu, Lâ ilâhe illallah'ın şartlarından değildir. Çünkü razı olmak, kabul ve inkıyâd şartlarının içerisinde bulunan bir husustur. Bu yüzden ayrı bir şart olarak tekrar zikredilmesine gerek yoktur.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">4</span><span>Tevekkül, havf, recâ, sabır ve Allah'ın indirdiğiyle hükmetmek</span></h4>
+  <div class="kisim-govde">
+    <ul class="madde">
+      <li>Bunlar ayrı birer şart değil, iman ve İslâm'ın içerdiği ameller ve ibadet çeşitleridir. Örneğin inkıyâd şartı, tevekkülü, havfı ve recâyı gerektirir. Bu yüzden bunların hepsini ayrı ayrı şart olarak zikretmeye gerek yoktur.</li>
+      <li>Bunları şart olarak kabul edersek, bütün ibadetleri de Lâ ilâhe illallah'ın şartları arasında saymamız gerekir. Böyle yaptığımızda ise ibadetlerle şartları tamamen birbirine karıştırmış oluruz.</li>
+      <li>Konunun anlaşılması için şu örnek verilebilir: Allah'ın havfı imanla ilişkilendirmesi, havfın imanın şartlarından biri olduğu anlamına gelmez.</li>
+    </ul>
+  </div>
+
+  <h4 class="kisim"><span class="no">5</span><span>İkrar (tasdik etmek)</span></h4>
+  <div class="kisim-govde">
+    <p>Bu, ayrı bir şart değildir. Çünkü tasdik etmek, ilim ve kabul şartlarının içerisinde bulunan bir husustur. Eğer ikrar ile dil ile itiraf etmek kastediliyorsa, bu da Lâ ilâhe illallah'ın rüknüne döner. Yani şehadeti dil ile söylemeye.</p>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">10</span>Zamanımızda bu şartları inkâr eden fırkalara cevap</h3>
+
+  <p>Mürcie ve tarikatçılar, bu şartları inkâr edenler arasındadır. Onlara bu şartlar anlatıldığında bunları kabul etmezler. Onlara reddiye olarak şu cevapları verebiliriz:</p>
+
+  <ol class="sayili">
+    <li>Bu şartlar kendi hevamızdan ortaya koyduğumuz şeyler değildir. Kur'an ve Sünnet'te açık naslarla zikredilmiştir. Bu yüzden bunları inkâr etmek mümkün değildir. İlgili nasları daha önce zikrettik.</li>
+    <li>Bu şartları Selef âlimleri de zikretmiştir. Bizler yeni bir şey ortaya koymadık. Örneğin Hasan el-Basrî ve Vehb bin Munebbih de bu şartları zikretmişlerdir.</li>
+    <li>Bu şartlar, aslında diğer ibadetlerin şartları gibidir. Bu şartları inkâr eden kişi, o hâlde namazın ve orucun şartlarını da inkâr etsin. Bir hırsızın elinin kesilmesi için bile belirli şartlar varsa, insanı cennete girdirecek bir hususun şartlarının olması evleviyetle gereklidir.</li>
+    <li>Nahiv âlimleri, "Kelimeler üç çeşittir." demişlerdir. Bu sonuca istikrâ (tümevarım) yoluyla ulaşmışlardır. Aynı şekilde usûl-i fıkıh âlimleri de birtakım sınıflandırmalar yaparak bazı kaideler belirlemişlerdir. O hâlde bunları da mı inkâr edelim? Elbette inkâr edemeyiz. Çünkü bütün bunlar Kur'an ve Sünnet'ten çıkarılmıştır.</li>
+    <li>Birisi, "Selef âlimleri bu şartları sırayla yedi şart olarak zikretmediler." derse ona cevabımız şöyledir:
+      <ul class="madde">
+        <li>Önceki âlimler, namazın şartlarını da günümüzdeki gibi sıralamamışlardır. Bunları sonradan gelen âlimler bir araya getirip listelemişlerdir. Ancak bu, namazın şartlarının bâtıl olduğu anlamına gelmez. Sonradan gelen âlimler yalnızca bu şartları tertip ederek sıralamışlardır.</li>
+        <li>Önceki âlimler bu şartları liste hâlinde zikretmemiş olsalar bile, her bir şartı çeşitli kitaplarında müstakil olarak ele almış ve kabul etmişlerdir. Hiçbir âlim bu şartları inkâr etmemiştir.</li>
+      </ul>
+    </li>
+  </ol>
+
+
+  <h3 class="altbolum"><span class="no">11</span>Amaç bu şartları amel etmeksizin ezberlemek değil, asıl amaç bu şartlarla amel etmektir</h3>
+
+  <p>Hâfız el-Hakemî rahimehullah, Lâ ilâhe illallah'ın yedi şartını açıklarken şöyle demiştir:</p>
+
+  <div class="blok alim">
+    <span class="soyleyen">Hâfız el-Hakemî rahimehullah</span>
+    <p class="ar">فَإِنَّهُ لَمْ يَنْتَفِعْ قَائِلُهَا (أَيْ: قَائِلُ لَا إِلَهَ إِلَّا اللَّهُ) بِالنُّطْقِ (أَيْ: بِنُطْقِهِ بِهَا مُجَرَّدًا) إِلَّا حَيْثُ يَسْتَكْمِلُهَا (أَيْ: هَذِهِ الشُّرُوطَ السَّبْعَةَ)، وَمَعْنَى اسْتِكْمَالِهَا اجْتِمَاعُهَا فِي الْعَبْدِ وَالْتِزَامُهُ إِيَّاهَا بِدُونِ مُنَاقَضَةٍ مِنْهُ لِشَيْءٍ مِنْهَا، وَلَيْسَ الْمُرَادُ مِنْ ذَلِكَ عَدَّ أَلْفَاظِهَا وَحِفْظَهَا، فَكَمْ مِنْ عَامِّيٍّ اجْتَمَعَتْ فِيهِ وَالْتَزَمَهَا وَلَوْ قِيلَ لَهُ: أُعْدُدْهَا لَمْ يُحْسِنْ ذَلِكَ، وَكَمْ حَافِظٍ لِأَلْفَاظِهَا يَجْرِي فِيهَا كَالسَّهْمِ وَتَرَاهُ يَقَعُ كَثِيرًا فِيمَا يُنَاقِضُهَا، وَالتَّوْفِيقُ بِيَدِ اللَّهِ، وَاللَّهُ الْمُسْتَعَانُ</p>
+    <p class="tr">"Lâ ilâhe illallah'ı söyleyen kişi, bu yedi şartı tamamlamadıkça yalnızca bu kelimeyi söylemekle ondan fayda göremez.<br>
+    Bu şartları tamamlamaktan maksat, hepsinin kulda bir arada bulunması, kulun bunlara bağlı kalması ve hiçbirine aykırı davranmamasıdır.<br>
+    Burada kastedilen, bu şartların isimlerini saymak ve ezberlemek değildir. Nice avamdan insan vardır ki bu şartların hepsi kendisinde bulunur ve onlara bağlı kalır. Ancak kendisine 'Bu şartları say.' denilse, bunları sayamaz.<br>
+    Buna karşılık nice kişi de vardır ki bu şartların lafızlarını ezbere bilir ve onları ok gibi hızlıca sayar. Fakat onun, bu şartlara aykırı olan hususlara sık sık düştüğünü görürsün.<br>
+    Muvaffakiyet Allah'ın elindedir ve yardım ancak Allah'tan istenir."</p>
+    <p class="kaynak">📚 <a href="https://shamela.ws/book/20854/407" target="_blank" rel="noopener">Hâfız el-Hakemî, Meâricu'l-Kabûl, 2/418</a>.</p>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">12</span>Bu şartların bazıları ikrah veya cehalet sebebiyle düşebilirken bazıları düşmez</h3>
+
+  <p>Mesela muhabbet şartı, ikrah ve cehalet sebebiyle düşmez. Ancak zâhirî inkıyâd veya amelî küfr bi't-tâğût, ikrah sebebiyle düşebilir.</p>
+
+  <p>Tasdik ve kabul ise kalbî olduklarında cehalet ve ikrah sebebiyle düşmez. Bu durum ancak inatçı ve dini istemeyen kişilerde görülür.</p>
+
+
+  <h3 class="altbolum"><span class="no">13</span>Bu şartların hepsi, asıl ve kemal bakımından iki kısma ayrılır</h3>
+
+  <ul class="madde">
+    <li>Şartların aslını yerine getirmek.</li>
+    <li>Şartların aslını yerine getirmekle birlikte kemalini de tamamlamak.</li>
+  </ul>
+
+  <p>Kim bu şartların aslını yerine getirmezse büyük küfre düşer.</p>
+
+  <p>Kim de bu şartların kemalini yerine getirmezse tevhidi eksik kalır. Bu bakımdan insanların tevhidlerinin kemali, dine bağlılıklarına ve dinî yaşantılarına göre farklılık gösterir. Nitekim Allah Teâlâ şöyle buyurmuştur:</p>
+
+  <div class="blok ayet">
+    <span class="soyleyen">Allah Teâlâ şöyle buyurmuştur</span>
+    <p class="ar">﴿وَالَّذِينَ آمَنُوا أَشَدُّ حُبًّا لِلَّهِ﴾</p>
+    <p class="tr">"İman edenlerin Allah'a olan sevgisi ise daha güçlüdür."</p>
+    <p class="kaynak">📚 Bakara, 165.</p>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">14</span>Bu şartları ortadan kaldıran nâkıdlar iki dereceye ayrılır</h3>
+
+  <ul class="madde">
+    <li><strong>Şartları kökünden ortadan kaldıran nâkıdlar:</strong> Bunlara Nevâkıdu'l-İslâm denilir. Büyük küfür ve büyük şirk gibi.</li>
+    <li><strong>Şartların kemalini zedeleyen, ancak aslını ortadan kaldırmayan nâkıdlar:</strong> Bunlar günahlar ve küçük küfürlerdir. Şartların aslını ortadan kaldırmaz, ancak kemalini eksiltir.</li>
+  </ul>
+
+
+  <h3 class="altbolum"><span class="no">15</span>Bu şartların kendi aralarındaki ilişki nedir?</h3>
+
+  <p>Bu şartlar arasında alâkatu't-telâzumiyye, yani birbirini gerektirme ilişkisi vardır.</p>
+
+  <p>Bunun anlamı, bir şartın bulunup diğerinin bulunmamasının mümkün olmamasıdır. Dolayısıyla bütün şartların bir arada bulunması gerekir. Eğer bunlardan biri eksik olursa kişi, Lâ ilâhe illallah'ın şartlarını tam olarak yerine getirmemiş olur.</p>
+
+  <div class="notkutu"><span class="not-etiket">Örnek</span>
+    <p>Bir kişi Lâ ilâhe illallah'ı kabul ve tasdik ettiği hâlde inkıyâd şartına karşı gelmiş olabilir. Bu kişi, i'râd (yüz çevirme) küfrüne veya nifak küfrüne düşmüş olabilir. Dolayısıyla gerçekte Lâ ilâhe illallah'ın şartlarını yerine getirmemiş sayılır.</p>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">16</span>Bu şartları ihlal eden kişi, Lâ ilâhe illallah'ı iptal eden bir hususa (nâkıda) düşmüş demektir</h3>
+
+  <p>Bütün küfürler, bu şartların yerine getirilmemesinden kaynaklanır. Bu ilişki doğrudan olmasa bile dolaylı olarak mutlaka vardır.</p>
+
+  <div class="notkutu"><span class="not-etiket">Örnek</span>
+    <ul class="madde">
+      <li>Allah'a ortak koşan kişi, dolaylı olarak bütün şartları yerine getirmemiş olur.</li>
+      <li>Allah'ın indirdiği dışında hükmeden kişi, ihlâs ve inkıyâd şartlarını yerine getirmemiş olur.</li>
+      <li>Dinden yüz çeviren kişi, inkıyâd ve kabul şartlarını yerine getirmemiş olur.</li>
+    </ul>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">17</span>Şartların ve nâkıdların bir arada bulunması mümkün değildir</h3>
+
+  <p>Tıpkı İslâm ile büyük küfrün bir arada bulunmasının mümkün olmadığı gibi, şartlar ile onları iptal eden nâkıdların da bir arada bulunması mümkün değildir. Bunlardan biri mutlaka diğerini ortadan kaldırır.</p>
+
+  <p>Bu yüzden kabirlere ibadet eden kişide de Resûlullah <span class="sav">ﷺ</span> ile alay eden kişide de tevhid bulunmaz.</p>
+
+  <p>Bu durum ancak Mürcie'nin akidesine göre mümkün olabilir.</p>
+
+
+  <h3 class="altbolum"><span class="no">18</span>Lâ ilâhe illallah'ın şartlarına muhalefet eden fırkalar</h3>
+
+  <ol class="sayili">
+    <li><strong>Mürcie fırkası:</strong> Kerrâmiyye, Cehmiyye ve Murcietu'l-fukahâ gibi kolları vardır. Bu fırkalar, Lâ ilâhe illallah'ın şartları konusunda Ehl-i Sünnet'e muhalefet etmişlerdir.</li>
+    <li><strong>Hâricîler:</strong> Tekfîr bi'l-lâzım yoluyla ve işlenen günahlar sebebiyle Müslümanları tekfir ederler. Bu da onların Lâ ilâhe illallah'ın şartlarını tam anlamıyla kavrayamadıklarını gösterir.</li>
+    <li><strong>Tarikatçılar ve Râfızîler:</strong> Lâ ilâhe illallah'ın şartlarının ya tamamını ya da bir kısmını inkâr ederler. Bundan dolayı bu şartların ya aslını ortadan kaldırmış ya da kemalini zedelemiş olurlar.</li>
+    <li><strong>Allah'ın indirdiği dışında hükmedenler:</strong> Lâ ilâhe illallah'ın şartlarının ya tamamını ya da bir kısmını ortadan kaldırmışlardır.</li>
+    <li><strong>Liberalist fırkalar:</strong> Özellikle inkıyâd ve kabul şartları yönünden Lâ ilâhe illallah'a muhalefet ederler.</li>
+    <li><strong>Kaderiyye fırkası:</strong> Kulların kendi fiillerini kendilerinin yarattığını savunurlar. Bu görüşleriyle Lâ ilâhe illallah'ın kabul ve inkıyâd gibi şartlarına muhalefet etmiş olurlar.</li>
+    <li><strong>Cebriyye fırkası:</strong> Kaderiyye'nin tam tersini savunurlar ve sebepleri inkâr ederler.</li>
+    <li><strong>Felsefeciler:</strong> Lâ ilâhe illallah'ın şartlarının ya tamamını ya da bir kısmını inkâr ederler. İman konusunda Cehm bin Safvân veya Muhammed bin Kerrâm'ın itikadını benimserler.</li>
+  </ol>
+
+
+  <h3 class="altbolum"><span class="no">19</span>Neden muhtelif fırkalar, Lâ ilâhe illallah'ın şartlarının Vehhâbîlerin uydurması olduğunu söylüyorlar?</h3>
+
+  <p>Bunun sebebi, Ehl-i Sünnet ve'l-Cemaat akidesine muhalefet etmeleridir. Bu iddia, onların Ehl-i Sünnet'e karşı çıkmalarının bir sonucudur. İhtilaf ettikleri konular ise şunlardır:</p>
+
+  <ol class="sayili">
+    <li><strong>İmanın hakikati konusunda ihtilaf etmeleri:</strong> Ehl-i Sünnet'e göre iman; söz, itikat ve ameldir. Onlar ise bu tanıma karşı çıktıkları için Lâ ilâhe illallah'ın şartlarını da inkâr ederler.</li>
+    <li><strong>Lâ ilâhe illallah'ın manasını anlamamaları:</strong> Bu kelimeyi, "Allah'tan başka yaratan yoktur." veya "Allah'tan başka rızık veren yoktur." şeklinde tefsir ederler. Hâlbuki doğru tefsiri <span class="ar-ic" dir="rtl">«لَا مَعْبُودَ بِحَقٍّ إِلَّا اللَّهُ»</span>, yani "Allah'tan başka hak ile ibadet edilen hiçbir ilah yoktur." şeklindedir.</li>
+    <li><strong>İbadetin hakikati konusunda ihtilaf etmeleri:</strong> Onlara göre ibadet, sadece namaz ve oruç gibi amellerden ibarettir. Hâlbuki ibadet, Allah'ın sevdiği ve razı olduğu bütün zâhirî ve bâtınî söz ve amelleri kapsayan genel bir kavramdır.</li>
+    <li><strong>Şirkin manası ve hakikati konusunda ihtilaf etmeleri:</strong> Onlara göre şirk, sadece rubûbiyet tevhidiyle sınırlıdır. Hâlbuki şirk konusu çok daha geniş ve kapsamlıdır. Bu yüzden Lâ ilâhe illallah'ın şartlarını kabul etmezler.</li>
+  </ol>
+
+  <p>Bu konuları öğrenmek isteyenlerin şu kitaplara başvurması gerekir:</p>
+
+  <ol class="sayili">
+    <li><a href="https://shamela.ws/book/5930" target="_blank" rel="noopener"><strong>es-Sunne</strong> <span class="ar-ic" dir="rtl">(السنة)</span></a> – İbn Ebî Âsım (h. 287).</li>
+    <li><a href="https://shamela.ws/book/1077" target="_blank" rel="noopener"><strong>es-Sunne</strong> <span class="ar-ic" dir="rtl">(السنة)</span></a> – Ebû Bekir Ahmed bin Muhammed bin Hârûn el-Hallâl (h. 311).</li>
+    <li><a href="https://shamela.ws/book/8601" target="_blank" rel="noopener"><strong>Şerhu's-Sunne</strong> <span class="ar-ic" dir="rtl">(شرح السنة)</span></a> – İmam el-Berbehârî (h. 329).</li>
+    <li><a href="https://shamela.ws/book/13035" target="_blank" rel="noopener"><strong>eş-Şerîa</strong> <span class="ar-ic" dir="rtl">(الشريعة)</span></a> – İmam el-Âcurrî (h. 360).</li>
+    <li><a href="https://shamela.ws/book/8206" target="_blank" rel="noopener"><strong>el-İbânetu'l-Kubrâ</strong> <span class="ar-ic" dir="rtl">(الإبانة الكبرى)</span></a> – İbn Batta el-Ukberî (h. 387). Tam adı: el-İbâne an Şerîati'l-Fırkati'n-Nâciye ve Mucânebeti'l-Fıraki'l-Mezmûme.</li>
+    <li><a href="https://shamela.ws/book/9698" target="_blank" rel="noopener"><strong>Usûlu's-Sunne</strong> <span class="ar-ic" dir="rtl">(أصول السنة)</span></a> – İbn Ebî Zemenîn (h. 399).</li>
+    <li><a href="https://shamela.ws/book/9200" target="_blank" rel="noopener"><strong>Şerhu Usûli İ'tikâdi Ehli's-Sunne ve'l-Cemâa</strong> <span class="ar-ic" dir="rtl" style="white-space:normal">(شرح أصول اعتقاد أهل السنة والجماعة)</span></a> – İmam el-Lâlekâî (h. 418).</li>
+    <li><strong>Akîdetu's-Selef ve Ashâbi'l-Hadîs</strong> <span class="ar-ic" dir="rtl" style="white-space:normal">(عقيدة السلف وأصحاب الحديث)</span> – İmam Ebû Osman es-Sâbûnî (h. 449).</li>
+    <li><a href="https://shamela.ws/book/6446" target="_blank" rel="noopener"><strong>el-Hucce fî Beyâni'l-Mehacce ve Şerhi Akîdeti Ehli's-Sunne</strong> <span class="ar-ic" dir="rtl" style="white-space:normal">(الحجة في بيان المحجة وشرح عقيدة أهل السنة)</span></a> – Ebu'l-Kâsım İsmâîl bin Muhammed el-Isbahânî (h. 535).</li>
+  </ol>
+
+  <p>Bu kitapları Vehhâbîler mi yazdı? İbn Teymiyye veya Muhammed bin Abdulvehhâb mı kaleme aldı, yoksa önceki Ehl-i Sünnet âlimleri mi yazdı?</p>
+
+  <p>Bu eserlerin tamamı, İbn Teymiyye'den (h. 728) ve Muhammed bin Abdulvehhâb'dan (h. 1206) asırlar önce yaşamış Ehl-i Sünnet âlimleri tarafından kaleme alınmıştır.</p>
+
+
+  <h3 class="altbolum"><span class="no">20A</span>İslâm'a girmek isteyen bir kâfire, İslâm'a girmeden önce Lâ ilâhe illallah'ın şartları öğretilir mi?</h3>
+
+  <p>Bu soruyla bağlantılı bazı meseleler vardır. Bu meseleleri bilirsek sorunun cevabını da öğrenmiş oluruz.</p>
+
+  <h4 class="kisim"><span class="no">1</span><span>İslâm'a girmeden önce</span></h4>
+  <div class="kisim-govde">
+    <ol class="sayili">
+      <li><strong>Lâ ilâhe illallah ve Muhammedun Resûlullah'ın manasını icmâlî olarak öğretmek gerekir mi?</strong>
+        <p>Evet, manasını icmâlî olarak öğrenmesi gerekir. Çünkü Lâ ilâhe illallah, boş bir kelimeden ibaret değildir. Bu kelimenin bir manası vardır. Eğer böyle olmasaydı Mekkeli müşrikler de onu söylerlerdi.</p>
+        <p>Bunun genel manası şudur: Allah, tek olarak ibadete layıktır. O'nun dışında hiçbir şeye ibadet edilmez. Resûlullah'ı <span class="sav">ﷺ</span> tasdik etmek ve ona tâbi olmak vaciptir.</p>
+      </li>
+      <li><strong>Tevhidin ana meselelerini açıklamak gerekli midir?</strong>
+        <p>Hayır, İslâm'a girmesi için gerekli değildir.</p>
+      </li>
+      <li><strong>Lâ ilâhe illallah'ın şartlarını açıklamak, İslâm'a giriş için şart koşulur mu?</strong>
+        <p>Hayır. Bütün şartları tek tek açıklamak gerekli değildir.</p>
+      </li>
+      <li><strong>Bu şartları genel olarak veya her bir şartı özel olarak, delilleriyle birlikte ayrıntılı şekilde açıklamak gerekir mi?</strong>
+        <p>Hayır, İslâm'a girmesi için gerekli değildir.</p>
+      </li>
+      <li><strong>Bu şartları tertipli bir liste hâlinde bilmesi veya öğrenmesi şart mıdır?</strong>
+        <p>Hayır. Asıl önemli olan, bu şartlarla amel etmesidir.</p>
+      </li>
+      <li>Kişi, Lâ ilâhe illallah derken "Allah'tan başka mâbud yoktur, ibadetler yalnızca O'na yapılmalıdır. Muhammed <span class="sav">ﷺ</span> O'nun Resûlü'dür ve onu tasdik edip ona itaat etmek gerekir." diyorsa bu, onun için yeterlidir.</li>
+    </ol>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>Peki, İslâm'a girdikten sonra ne yapılır?</span></h4>
+  <div class="kisim-govde">
+    <p>Kişinin anlayışına ve kapasitesine göre şartlar ve dinin hükümleri adım adım anlatılır.</p>
+    <p>Nitekim Resûlullah <span class="sav">ﷺ</span>, Muâz radıyallahu anh'ı Yemen'e gönderdiğinde ona, insanları ilk olarak Lâ ilâhe illallah'a ve kendisinin Allah'ın Resûlü olduğuna şehadet etmeye davet etmesini emretti. Bunu kabul ederlerse beş vakit namazın farz olduğunu, ardından da zekâtın farz olduğunu bildirmesini söyledi.</p>
+    <p class="kaynak">📚 Buhârî (<a href="https://shamela.ws/book/735/2265" target="_blank" rel="noopener">1395</a>) ve Muslim (<a href="https://shamela.ws/book/1727/89" target="_blank" rel="noopener">19</a>) rivayet etmiştir.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">3</span><span>Ancak İslâm'a girmek isteyen bu kişide, İslâm'a zıt olan küfür ve şirk itikatları bulunursa</span></h4>
+  <div class="kisim-govde">
+    <p>Öncelikle bu yanlış itikatların kendisine açıklanması ve hatalarının giderilmesi gerekir. Mesela bir kişi, İsa'nın (aleyhisselâm) Allah'ın oğlu olduğuna inanıyorsa, önce bu küfrî itikadın izale edilmesi gerekir. Ardından bu kişi Lâ ilâhe illallah şehadetine davet edilir. Çünkü küfrî bir itikatla İslâm'a girmesi mümkün değildir.</p>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">20B</span>İslâm'a giren kişinin Lâ ilâhe illallah'ın şartlarını tahkik etmesi gerekir mi?</h3>
+
+  <p>Evet, bu şartları tahkik etmesi gerekir. Çünkü bunları tahkik etmezse İslâm'ı sahih olmaz. Ya şehadetinde yalancıdır, ya şartların manalarını inkâr etmiş olur ya da şehadetine zıt olan küfrî itikatlar taşıyor demektir.</p>
+
+  <p>Burada ölçü, şartların manalarını tahkik etmektir; şartların isimlerini ezberlemek değil.</p>
+
+
+  <h3 class="altbolum"><span class="no">20C</span>Zâhirî İslâm ve Allah katında gizli olan İslâm vardır</h3>
+
+  <h4 class="kisim"><span class="no">1</span><span>Zâhirî İslâm</span></h4>
+  <div class="kisim-govde">
+    <p>Münafıklar da zâhirî İslâm'ın kapsamına girerler. Onlar, zâhiren Müslüman hükmünü alırlar.</p>
+    <p>Bu yüzden manaları icmâlî olarak bilen ve Lâ ilâhe illallah diyen ve bu kelimeyi iptal eden hususlara düşmeyen kişiye Müslüman muamelesi yapılır. Bu kişi, Lâ ilâhe illallah'ın şartlarıyla imtihan edilmez.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>Allah katında gizli olan İslâm</span></h4>
+  <div class="kisim-govde">
+    <p>Bunun için şehadetin nifaktan, küfürden ve doğru olmayan itikatlardan arınmış olması gerekir.</p>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">20D</span>Aslu't-tevhide zıt olan bir nâkıdı işlediği hâlde şehadeti dile getiren kişiye İslâm hükmü verilir mi?</h3>
+
+  <div class="notkutu"><span class="not-etiket">Örnek</span>
+    <p>İsa'nın (aleyhisselâm) Allah'ın oğlu olduğuna veya Allah'tan başkasından yardım dilemenin caiz olduğuna inanan bir kişi, şehadeti söylerse İslâm'a girmiş olur mu?</p>
+  </div>
+
+  <p>Bu soruyu cevaplamak için bazı ayrıntıları açıklamak gerekir. Çünkü bu durumda olan kişi, Lâ ilâhe illallah'ın icmâlî manasını anlamamış olabilir. Bu, âdeta "Ben Allah'a ibadet ediyorum ama putlara ibadet etmeyi de bırakmıyorum." demek gibidir.</p>
+
+  <h4 class="kisim"><span class="no">1</span><span>Birinci hâl <span class="baslik-alt">&mdash; İslâm'ın icmâlî olarak öğretildiği ve Lâ ilâhe illallah'a zıt bir itikadı açıkça ortaya koymayan kişi</span></span></h4>
+  <div class="kisim-govde">
+    <p>Bu kişi İslâm'a girer. Daha sonra hatalı olduğu hususlar kendisine anlatılır ve bu hatalar zamanla, adım adım izale edilir.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>İkinci hâl <span class="baslik-alt">&mdash; Lâ ilâhe illallah'ı söylemesine rağmen putlara ibadet etmenin caiz olduğunu savunan kişi</span></span></h4>
+  <div class="kisim-govde">
+    <p>Örneğin, "Ben İslâm'a giriyorum ama İsa'nın Allah'ın oğlu olduğuna inanmaya devam ediyorum." diyen kişi.</p>
+    <p>Bu kişi ya baştan İslâm'a girmiş olmaz ya da İslâm'dan irtidat etmiş olur. Çünkü Lâ ilâhe illallah'ın aslını ortadan kaldıran bir itikadı sürdürmektedir. Bu yüzden İslâm'a girmeden önce bu itikadın izale edilmesi gerekir.</p>
+  </div>
+
+  <div class="ozet">
+    <h4>İki hâl arasındaki fark</h4>
+    <ul class="madde">
+      <li>Birinci hâlde kişi, Lâ ilâhe illallah'a zıt olan bu itikadını açıkça ifade (tasrih) etmez. Ancak ikinci hâlde kişi, bu itikadını açıkça ifade eder.</li>
+      <li>Birinci hâlde kişinin böyle bir itikada sahip olduğu bilinmez; bu durum ancak sonradan ortaya çıkar. Ancak ikinci hâlde kişinin bu itikada sahip olduğu baştan itibaren bilinir.</li>
+    </ul>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">21</span>Şirk içinde doğup (kabirlere ibadet edilen bir toplumda) bu itikadı taşımaya devam ederek Lâ ilâhe illallah diyen kişi İslâm'a girmiş midir, yoksa hiç İslâm'a girmeyip aslî kâfir mi sayılır?</h3>
+
+  <p>Bu meseleyi anlamak için dört meseleyi bilmek gerekir:</p>
+
+  <h4 class="kisim"><span class="no">1</span><span>Kabirlere ibadet etmek, dinden çıkaran bir nâkıd mıdır?</span></h4>
+  <div class="kisim-govde">
+    <p>Evet, Allah'tan başkasına ibadet etmek, ölülerden yardım dilemek ve onlardan medet ummak gibi fiiller, dinden çıkaran hususlardır.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>Allah'a tek olarak ibadet etmeyen kişi, başkasına ibadet eder ve bu da onu müşrik yapar</span></h4>
+  <div class="kisim-govde">
+    <p>İbn Teymiyye rahimehullah şöyle demiştir:</p>
+    <div class="blok alim">
+      <span class="soyleyen">İbn Teymiyye rahimehullah</span>
+      <p class="ar">وَلِهَذَا كَانَ كُلُّ مَنْ لَمْ يَعْبُدِ اللَّهَ وَحْدَهُ، فَلَا بُدَّ أَنْ يَكُونَ عَابِدًا لِغَيْرِهِ، يَعْبُدُ غَيْرَهُ فَيَكُونُ مُشْرِكًا، وَلَيْسَ فِي بَنِي آدَمَ قِسْمٌ ثَالِثٌ</p>
+      <p class="tr">"Bu yüzden Allah'a tek olarak ibadet etmeyen herkes, mutlaka O'ndan başkasına ibadet eder. Allah'tan başkasına ibadet ettiği için de müşrik olur. Âdemoğulları arasında üçüncü bir kısım yoktur."</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/7289/7345" target="_blank" rel="noopener">İbn Teymiyye, Mecmû'u'l-Fetâvâ, 14/282</a>.</p>
+    </div>
+    <p>İbn Teymiyye sözünün devamında insanların ya muvahhid ya müşrik olduğunu, ayrıca bu ikisini birbirine karıştıranlardan, Hristiyanlardan ve İslâm'a mensup bazı sapkın kimselerden bahseder.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">3</span><span>Allah'tan başkasına ibadet eden, dua eden, istiğâsede bulunan ve kurban kesen kişiler Ehl-i kıbleden sayılır mı?</span></h4>
+  <div class="kisim-govde">
+    <p>Sâlih Âlu'ş-Şeyh şöyle demiştir:</p>
+    <div class="blok alim">
+      <span class="soyleyen">Sâlih Âlu'ş-Şeyh</span>
+      <p class="ar">فَهَلْ هَؤُلَاءِ يَصْدُقُ عَلَيْهِمْ اسْمُ أَنَّهُمْ مِنْ أَهْلِ الْقِبْلَةِ أَمْ لَا يَصْدُقُ عَلَيْهِمْ أَنَّهُمْ مِنْ أَهْلِ الْقِبْلَةِ؟ عَلَى قَوْلَيْنِ لِأَهْلِ الْعِلْمِ:<br>
+      الْقَوْلُ الْأَوَّلُ: لَيْسُوا مِنْ أَهْلِ الْقِبْلَةِ لِأَنَّ صَلَاتَهُمْ بَاطِلَةٌ؛ لِأَنَّ الْمُشْرِكَ لَا تُقْبَلُ صَلَاتُهُ، فَيَكُونُ اسْتِقْبَالُهُ لِلْقِبْلَةِ لَغْوًا؛ يَعْنِي لَيْسَ مِنْ أَهْلِهَا، كَمَا كَانَ الْمُشْرِكُ مِنْ قُرَيْشٍ، وَمِنَ الْعَرَبِ يَتَوَجَّهُ إِلَى الْكَعْبَةِ بِالطَّوَافِ وَيُؤَدُّونَ عِنْدَهَا بَعْضَ الْعِبَادَاتِ وَنَحْوَ ذَلِكَ، وَلَكِنَّهُمْ لَمْ يَكُونُوا مُوَحِّدِينَ فَلَمْ يَتَّصِفُوا بِوَصْفِ أَنَّهُمْ يَسْتَقْبِلُونَ الْقِبْلَةَ فِي الْأَحَادِيثِ.<br>
+      الْقَوْلُ الثَّانِي: أَنَّ الْأَصْلَ فِي الْمُسْلِمِ الْإِسْلَامُ حَتَّى يَثْبُتَ عَنْهُ أَوْ مِنْهُ مَا يُخْرِجُهُ مِنَ الدِّينِ. وَهَؤُلَاءِ إِنْ أُطْلِقَ عَلَيْهِمْ أَنَّهُمْ كَفَرُوا (يَعْنِي صَارَ عَلَيْهِمْ اسْمُ الْكُفْرِ) سُلِبَ عَنْهُمْ اسْمُ أَهْلِ الْقِبْلَةِ. وَإِنْ لَمْ يُطْلَقْ عَلَيْهِمُ الْكُفْرُ (يَعْنِي لَيْسُوا بِكُفَّارٍ) فَإِنَّهُمْ يَبْقَوْنَ فِي الطَّائِفَةِ الثَّانِيَةِ مِنَ التَّقْسِيمِ الْأَوَّلِ؛ يَعْنِي فِي أَهْلِ الْبِدَعِ وَالْأَهْوَاءِ وَالْمُنَافِقِينَ وَأَشْبَاهِ هَؤُلَاءِ؛ لِأَنَّهُ لَا يُكَفَّرُ أَحَدٌ إِلَّا بَعْدَ أَنْ تَقُومَ عَلَيْهِ الْحُجَّةُ الرِّسَالِيَّةُ الَّتِي يَكْفُرُ جَاحِدُهَا أَوْ يَكْفُرُ مُنْكِرُهَا أَوْ يَكْفُرُ رَادُّهَا.<br>
+      وَهَذَا الْقَوْلُ الثَّانِي هُوَ الْأَوْلَى، وَذَلِكَ أَنَّ الْأَصْلَ فِيمَنِ اسْتَقْبَلَ الْكَعْبَةَ أَنَّهُ مُسْلِمٌ حَتَّى يَثْبُتَ عَنْهُ مَا يُخْرِجُهُ مِنَ الْإِسْلَامِ.<br>
+      الْعُلَمَاءُ (خَاصَّةً بَعْضُ عُلَمَاءِ الدَّعْوَةِ) بَحَثُوا هُنَا فِي مَسْأَلَةِ الْكَافِرِ الْأَصْلِيِّ، يَعْنِي مَنْ نَشَأَ، بَلَغَ وَهُوَ يَعْبُدُ الْأَوْثَانَ وَهُوَ يَعْبُدُ الْأَضْرِحَةَ وَهُوَ يَعْبُدُ غَيْرَ اللَّهِ عَزَّ وَجَلَّ، وَمَنْ كَانَتْ هَذِهِ الْأُمُورُ عَارِضَةً لَهُ، بَحَثُوا فِي هَذِهِ الْمَسْأَلَةِ فِي بَعْضِ الرُّدُودِ؛ لَكِنْ لَيْسَ بَحْثُهَا مُؤَثِّرًا عَلَى التَّقْسِيمِ الَّذِي قُلْنَاهُ.<br>
+      الْمَقْصُودُ أَنَّ اسْمَ أَهْلِ الْقِبْلَةِ مِثْلُ اسْمِ الْمُسْلِمِ؛ يَعْنِي لَا يَتَرَتَّبُ عَلَى هَذَا اللَّفْظِ (أَهْلِ الْقِبْلَةِ) حُقُوقٌ إِلَّا حُقُوقُ الْمُسْلِمِ</p>
+      <p class="tr">"Peki, bu kimselere Ehl-i kıble ismi verilir mi, yoksa onlar Ehl-i kıbleden sayılmaz mı? Bu konuda âlimlerin iki görüşü vardır:<br>
+      <strong>Birinci görüş:</strong> Onlar Ehl-i kıbleden değildir. Çünkü namazları bâtıldır. Zira müşriğin namazı kabul edilmez. Dolayısıyla kıbleye yönelmesi hükümsüzdür. Yani bu kişi Ehl-i kıbleden sayılmaz. Nitekim Kureyş ve diğer Arap müşrikleri de Kâbe'ye yönelerek onu tavaf eder, orada bazı ibadetleri yerine getirir ve benzeri amellerde bulunurlardı. Ancak muvahhid olmadıkları için hadislerde zikredilen kıbleye yönelen kimseler vasfına sahip değillerdi.<br>
+      <strong>İkinci görüş:</strong> Asıl olan, bir Müslümanın İslâm üzere kabul edilmesidir. Bu hüküm, onun hakkında veya kendisinden, kendisini dinden çıkaran bir husus sabit oluncaya kadar devam eder. Bu kimselere küfür hükmü verilirse, yani üzerlerine kâfir ismi uygulanırsa, Ehl-i kıble ismi onlardan kaldırılır. Ancak onlara küfür hükmü verilmezse, yani kâfir sayılmazlarsa, ilk taksimde zikredilen ikinci grubun içerisinde kalırlar. Yani bid'at ehli, hevâ ehli, münafıklar ve bunlara benzeyen kimseler arasında yer alırlar. Çünkü kendisine, inkâr edenin, reddedenin veya kabul etmeyenin kâfir olacağı risalet hücceti ikame edilmedikçe hiç kimse tekfir edilmez.<br>
+      İkinci görüş daha evlâdır. Çünkü asıl olan, Kâbe'ye yönelen kişinin, kendisini İslâm'dan çıkaran bir husus sabit oluncaya kadar Müslüman kabul edilmesidir.<br>
+      Âlimler, özellikle de davet âlimlerinden bazıları, burada aslî kâfir meselesini ele almışlardır. Yani putlara, türbelere ve Allah'tan başkasına ibadet ederek yetişip bulûğ çağına ulaşan kişi ile bu tür fiillerin sonradan kendisinde ortaya çıktığı kişi arasındaki durumu incelemişlerdir. Bu meseleyi bazı reddiye eserlerinde ele almışlardır. Ancak bu konudaki araştırmalar, daha önce zikrettiğimiz taksimi etkilemez.<br>
+      Burada kastedilen şudur: Ehl-i kıble ismi, Müslüman ismi gibidir. Yani Ehl-i kıble lafzı, kişiye Müslümanın sahip olduğu haklardan başka haklar kazandırmaz."</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/934/327" target="_blank" rel="noopener">Sâlih Âlu'ş-Şeyh, Şerhu'l-Akîdeti't-Tahâviyye (İthâfu's-Sâil bimâ fi't-Tahâviyye min Mesâil), s. 327</a>.</p>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">4</span><span>Muayyen bir kişiye küfür hükmü verebilmek için bütün şartların yerine gelmesi ve engellerin ortadan kalkması gerekir</span></h4>
+
+
+  <h3 class="altbolum"><span class="no">22</span>İslâm'a girmek isteyen ancak İslâm'a girmek için bazı şartlar öne süren kişinin İslâm'ı kabul olur mu?</h3>
+
+  <div class="notkutu"><span class="not-etiket">Örnek</span>
+    <p>"Ben İslâm'a gireceğim ama zina yapmaya devam edeceğim." diyen kişi veya bazı emirleri terk etmeyi şart koşan kişi.</p>
+  </div>
+
+  <p>Cevap vermeden önce şu iki noktaya dikkat etmek gerekir:</p>
+
+  <h4 class="kisim"><span class="no">1</span><span>Birinci nokta</span></h4>
+  <div class="kisim-govde">
+    <p>İslâm demek:</p>
+    <ul class="madde">
+      <li>İnkıyâd demektir. İslâm, kişinin kendisini Allah'a teslim etmesi, yani O'nun emirlerini yerine getirip yasaklarından sakınması demektir.</li>
+      <li>Bütün fiilleri yalnızca Allah'a has kılmak demektir. Allah Teâlâ, Kur'an'da iki adamı misal vererek şöyle buyurmuştur:</li>
+    </ul>
+    <div class="blok ayet">
+      <span class="soyleyen">Allah Teâlâ şöyle buyurmuştur</span>
+      <p class="ar">﴿ضَرَبَ اللَّهُ مَثَلًا رَّجُلًا فِيهِ شُرَكَاءُ مُتَشَاكِسُونَ وَرَجُلًا سَلَمًا لِّرَجُلٍ هَلْ يَسْتَوِيَانِ مَثَلًا ۚ الْحَمْدُ لِلَّهِ ۚ بَلْ أَكْثَرُهُمْ لَا يَعْلَمُونَ﴾</p>
+      <p class="tr">"Allah, birbiriyle çekişen birçok ortağın sahip olduğu bir adam ile yalnızca bir kişiye ait olan bir adamı misal verdi. Bu ikisinin durumu bir olur mu? Hamd Allah'a mahsustur. Fakat onların çoğu bilmez."</p>
+      <p class="kaynak">📚 Zümer, 29.</p>
+    </div>
+    <p>Allah, bu âyette kulun ibadetlerinde ve bütün fiillerinde gerçekten yalnızca Kendisine teslim olmasını istemektedir.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>İkinci nokta</span></h4>
+  <div class="kisim-govde">
+    <p>Bu meselede ihtilaf vardır. Kişinin bu durumda İslâm'a girmesinin kabul edilmesi konusunda ihtilafın söz konusu olabilmesi için bazı şartlar vardır. Ancak bu şartların bir arada bulunması hâlinde böyle bir ihtilaftan bahsedilebilir:</p>
+    <ul class="madde">
+      <li>Kişide helali haram, haramı da helal sayma itikadı bulunmamalıdır. Farzları ve haramları ikrar etmesi gerekir.</li>
+      <li>Bu mesele, imanın aslına ilişkin konulardan olmamalıdır. Örneğin, "Ben İslâm'a girerim ama Allah ile arama aracılar koyarım." diye şart koşması gibi.</li>
+      <li>Bu, yalnızca İslâm'a girmek isteyen kişilerin kalplerini İslâm'a ısındırmak amacıyla yapılabilir. Ancak aslen Müslüman olarak doğmuş kişilerin böyle şartlar öne sürmesi kabul edilemez.</li>
+      <li>Bu tür şartlar, münferit durumlarda kabul edilebilir. Ancak bir toplumun topluca şartlar öne sürerek İslâm'a girmek istemesi kabul edilemez.</li>
+      <li>Kişiye, İslâm'ı kabul ederken ve kabul ettikten sonra, şart koştuğu bâtıl husustan vazgeçmesi için nasihat edilmesi gerekir.</li>
+    </ul>
+  </div>
+
+  <h4 class="kisim"><span class="no">3</span><span>Bu konu hakkındaki görüşler</span></h4>
+  <div class="kisim-govde">
+    <p><strong>Birinci mezhep:</strong> Daha önce zikrettiğimiz şartların yerine gelmesi hâlinde kişinin İslâm'ı kabul edilir. İmam Ahmed, İmam Serahsî ve el-Muntekâ adlı eserinde Mecduddîn İbn Teymiyye bu görüşü tercih etmişlerdir. İbn Teymiyye de bu görüşe meyletmiştir.</p>
+    <p><strong>İkinci mezhep:</strong> Kişi, öne sürdüğü şarttan feragat edinceye kadar İslâm'ı kabul edilmez. İmam Ahmed'den gelen bir rivayet ve İbn Useymîn'in tercih ettiği görüş bu yöndedir.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">4</span><span>Deliller</span></h4>
+  <div class="kisim-govde">
+    <p><strong>Birinci mezhebin delilleri:</strong></p>
+
+    <div class="delil">
+      <div class="no">1</div>
+      <div class="govde">
+        <p>Nasr bin Âsım'dan gelen bir rivayette, kendisinin de bir sahâbîden naklettiğine göre, bir adam Resûlullah'a <span class="sav">ﷺ</span> gelerek yalnızca iki vakit namaz kılma şartıyla İslâm'a girmek istemiştir. Resûlullah <span class="sav">ﷺ</span> onun bu şartını kabul etmiştir.</p>
+        <div class="blok hadis">
+          <span class="soyleyen">Nasr bin Âsım, bir sahâbîden rivayet ediyor</span>
+          <p class="ar">عَنْ نَصْرِ بْنِ عَاصِمٍ، عَنْ رَجُلٍ مِنْهُمْ: «أَنَّهُ أَتَى النَّبِيَّ ﷺ فَأَسْلَمَ عَلَى أَنَّهُ لَا يُصَلِّي إِلَّا صَلَاتَيْنِ، فَقَبِلَ ذَلِكَ مِنْهُ»</p>
+          <p class="tr">Nasr bin Âsım, onlardan (sahâbeden) bir adamdan şöyle rivayet etmiştir: "Bu adam Nebî'ye <span class="sav">ﷺ</span> gelmiş ve yalnızca iki vakit namaz kılmak şartıyla İslâm'a girmiş, Nebî <span class="sav">ﷺ</span> de bunu ondan kabul etmiştir."</p>
+          <p class="kaynak">📚 <a href="https://shamela.ws/book/25794/16710" target="_blank" rel="noopener">Ahmed, el-Musned, 20287</a>.</p>
+        </div>
+        <p>Bu hadisi İmam Ahmed rivayet etmiş, Şeyh el-Elbânî de hasen olarak değerlendirmiştir.</p>
+        <p>İbn Receb rahimehullah, İmam Ahmed'in görüşünü şöyle nakletmiştir:</p>
+        <div class="blok alim">
+          <span class="soyleyen">İbn Receb rahimehullah</span>
+          <p class="ar">وَأَخَذَ الْإِمَامُ أَحْمَدُ بِهَذِهِ الْأَحَادِيثِ، وَقَالَ: «يَصِحُّ الْإِسْلَامُ عَلَى الشَّرْطِ الْفَاسِدِ، ثُمَّ يُلْزَمُ بِشَرَائِعِ الْإِسْلَامِ كُلِّهَا»</p>
+          <p class="tr">"Fâsid bir şartla İslâm'a girmek sahihtir. Ancak daha sonra kişi, İslâm'ın bütün hükümlerini yerine getirmekle yükümlü tutulur."</p>
+          <p class="kaynak">📚 <a href="https://shamela.ws/book/949/203" target="_blank" rel="noopener">İbn Receb, Câmiu'l-Ulûm ve'l-Hikem, s. 208 (8. hadisin şerhi)</a>.</p>
+        </div>
+        <div class="notkutu"><span class="not-etiket">Not</span>
+          <p>Âlimler, kişinin İslâm'a girdikten sonra beş vakit namazın tamamını kılması gerektiğinin kendisine anlatılacağını ve bu konuda ona nasihat edileceğini söylemişlerdir.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="delil">
+      <div class="no">2</div>
+      <div class="govde">
+        <p>Sakîf kabilesi, Resûlullah'a <span class="sav">ﷺ</span> gelerek biat etmiş ve sadaka vermemeyi ve cihad etmemeyi şart koşmuştur. Resûlullah <span class="sav">ﷺ</span> onların bu şartını kabul etmiş ve şöyle buyurmuştur:</p>
+        <div class="blok hadis">
+          <span class="soyleyen">Resûlullah <span class="sav">ﷺ</span> buyurdu</span>
+          <p class="ar">«سَيَتَصَدَّقُونَ، وَيُجَاهِدُونَ إِذَا أَسْلَمُوا»</p>
+          <p class="tr">"İslâm'a girdiklerinde sadaka verecekler ve cihad edeceklerdir."</p>
+          <p class="kaynak">📚 <a href="https://shamela.ws/book/1726/4160" target="_blank" rel="noopener">Ebû Dâvûd, 3025</a>. Şeyh el-Elbânî hadisi sahih olarak değerlendirmiştir.</p>
+        </div>
+      </div>
+    </div>
+
+    <p><strong>İkinci mezhebin cevabı:</strong></p>
+    <p>Birinci delil olarak zikredilen hadisin sıhhati konusunda ihtilaf vardır. Bu görüşü benimseyenlere göre hadis zayıftır.</p>
+    <p>Hadisin sahih olduğu kabul edilse bile Resûlullah <span class="sav">ﷺ</span>, onların İslâm'a girdikten sonra beş vakit namazı kılacaklarını vahiy yoluyla biliyordu. Bu yüzden onların şartlarını kabul etmiştir.</p>
+    <p>İbn Useymîn rahimehullah, günümüzde bu şartla İslâm'a girmek isteyen bir kişinin şartının kabul edilmesi konusunda tereddüt ettiğini belirtmiştir. Çünkü bizler, Resûlullah'ın <span class="sav">ﷺ</span> aksine, kişinin gelecekte nasıl amel edeceğini bilemeyiz.</p>
+    <p>Ayrıca İbn Useymîn, Resûlullah'ın <span class="sav">ﷺ</span> Muâz radıyallahu anh'ı Ehl-i kitaba gönderdiğinde, onlara beş vakit namazın farz olduğunu bildirmesini emrettiğini delil olarak zikretmiştir.</p>
+    <p class="kaynak">📚 <a href="https://shamela.ws/book/7687/3929" target="_blank" rel="noopener">İbn Useymîn, Likâu'l-Bâbi'l-Meftûh, 138. görüşme</a>.</p>
+
+    <p><strong>İkinci mezhebin delili:</strong></p>
+
+    <div class="delil">
+      <div class="no">1</div>
+      <div class="govde">
+    <p>Fâsid bir şart öne süren kişinin İslâm'ı kabul edilmez. Çünkü İslâm bölünmez. Kişi ya İslâm'a bütünüyle girer ya da girmez.</p>
+    <p>Nitekim Allah Teâlâ şöyle buyurmuştur:</p>
+    <div class="blok ayet">
+      <span class="soyleyen">Allah Teâlâ şöyle buyurmuştur</span>
+      <p class="ar">﴿يَا أَيُّهَا الَّذِينَ آمَنُوا ادْخُلُوا فِي السِّلْمِ كَافَّةً﴾</p>
+      <p class="tr">"Ey iman edenler! Hepiniz bütünüyle İslâm'a girin."</p>
+      <p class="kaynak">📚 Bakara, 208.</p>
+    </div>
+    <p>Ve Allah Teâlâ şöyle buyurmuştur:</p>
+    <div class="blok ayet">
+      <span class="soyleyen">Allah Teâlâ şöyle buyurmuştur</span>
+      <p class="ar">﴿خُذُوا مَا آتَيْنَاكُمْ بِقُوَّةٍ وَاذْكُرُوا مَا فِيهِ لَعَلَّكُمْ تَتَّقُونَ﴾</p>
+      <p class="tr">"Size verdiğimiz şeye kuvvetle sarılın ve sakınasınız diye onun içindekileri hatırlayın."</p>
+      <p class="kaynak">📚 Bakara, 63.</p>
+    </div>
+      </div>
+    </div>
+
+    <div class="delil">
+      <div class="no">2</div>
+      <div class="govde">
+    <p>Ve şöyle derler: Fâsid şartlar kabul edilirse İslâm paramparça olur. Biri zina yapmayı, diğeri içki içmeyi, bir başkası da kumar oynamayı şart koşar. Böyle bir durumda İslâm aşağılanmış olur ve birçok mefsedet ortaya çıkar.</p>
+    <p>Nitekim Resûlullah <span class="sav">ﷺ</span>, Ali radıyallahu anh'ı Hayber'e gönderdiğinde ona şöyle buyurmuştur:</p>
+    <div class="blok hadis">
+      <span class="soyleyen">Resûlullah <span class="sav">ﷺ</span> buyurdu</span>
+      <p class="ar">«ثُمَّ ادْعُهُمْ إِلَى الْإِسْلَامِ، وَأَخْبِرْهُمْ بِمَا يَجِبُ عَلَيْهِمْ مِنْ حَقِّ اللَّهِ فِيهِ»</p>
+      <p class="tr">"Sonra onları İslâm'a davet et ve İslâm'da Allah'a karşı yerine getirmeleri gereken hakları onlara bildir."</p>
+      <p class="kaynak">📚 Buhârî (<a href="https://shamela.ws/book/735/4726" target="_blank" rel="noopener">2942</a>), Muslim (<a href="https://shamela.ws/book/1727/6157" target="_blank" rel="noopener">2406</a>).</p>
+    </div>
+      </div>
+    </div>
+
+    <div class="delil">
+      <div class="no">3</div>
+      <div class="govde">
+    <p>Aynı şekilde bedeviler Resûlullah'a <span class="sav">ﷺ</span> geldiklerinde, onlara İslâm'ın ve imanın rükünlerini hatırlatır ve onları İslâm'a davet ederdi. Resûlullah <span class="sav">ﷺ</span>, kendisine gelen bedevilerden İslâm'ın bazı haklarını hiçbir şekilde düşürmemiştir. Eğer böyle bir şey yapmış olsaydı, bunu bedeviler için yapması daha evlâ olurdu.</p>
+      </div>
+    </div>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">23</span>Âlimlerin Lâ ilâhe illallah'ın şartlarını farklı sayılarda zikretmeleri, aralarında teâruz (çelişki) olduğu anlamına gelir mi?</h3>
+
+  <p>Hayır, aslında bunda bir problem yoktur. Çünkü daha az sayıda şart zikreden âlimler, diğer şartları zikrettikleri şartların kapsamına dâhil ederler veya şartları tafsilî değil, icmâlî olarak açıklarlar.</p>
+
+  <div class="notkutu"><span class="not-etiket">Örnek</span>
+    <p>Şeyh Abdurrahman bin Hasan, Fethu'l-Mecîd adlı eserinde bazı yerlerde yedi, bazı yerlerde ise sekiz şart zikretmiştir. Bu farklılıklar, sözleri arasında bir çelişki olduğu anlamına gelmez.</p>
+  </div>
+
+  <p>Bu konuyu anlamak için bazı kaideler vardır:</p>
+
+  <div class="delil">
+    <div class="no">1</div>
+    <div class="govde">
+      <div class="delil-etiket">Birinci kaide</div>
+      <div class="lafz">
+        <p class="ar-buyuk" dir="rtl">اخْتِلَافُ الْعُلَمَاءِ فِي التَّقْسِيمِ لَا يَسْتَلْزِمُ الِاخْتِلَافَ فِي الِاعْتِقَادِ</p>
+        <p class="lafz-tr">"Âlimlerin bir meseleyi farklı şekillerde taksim etmeleri, o meselenin itikadî manasında ihtilaf ettikleri anlamına gelmez."</p>
+      </div>
+      <p>Yani âlimler, bir meselenin manası üzerinde ittifak edebilirler. Ancak o meseleyi açıklama, kısımlara ayırma (taksim) veya tertip etme konusunda ihtilaf edebilirler.</p>
+    </div>
+  </div>
+
+  <div class="delil">
+    <div class="no">2</div>
+    <div class="govde">
+      <div class="delil-etiket">İkinci kaide</div>
+      <div class="lafz">
+        <p class="ar-buyuk" dir="rtl">الْإِجْمَالُ فِي مَوْضِعٍ وَالتَّفْصِيلُ فِي مَوْضِعٍ آخَرَ لَا يَسْتَلْزِمُ التَّنَاقُضَ</p>
+        <p class="lafz-tr">"Bir yerde icmâlî, başka bir yerde tafsilî olarak açıklama yapmak, çelişkiyi gerektirmez."</p>
+      </div>
+      <p>Âlimlerin bir meseleyi bazı yerlerde ayrıntıya girmeden icmâlî olarak, başka yerlerde ise tafsilatlı olarak zikretmeleri, sözleri arasında bir çelişki bulunduğunu göstermez.</p>
+    </div>
+  </div>
+
+  <div class="delil">
+    <div class="no">3</div>
+    <div class="govde">
+      <div class="delil-etiket">Üçüncü kaide</div>
+      <div class="lafz">
+        <p class="ar-buyuk" dir="rtl">كَلَامُ الْعَالِمِ يُفَسِّرُ بَعْضُهُ بَعْضًا</p>
+        <p class="lafz-tr">"Âlimin sözleri birbirini tefsir eder."</p>
+      </div>
+      <p>Bid'atçı fırkalar bu kaideyi uygulamazlar. Âlimin bir sözünü alıp o sözü açıklayan diğer sözlerini terk ederler. Tıpkı tekfircilerin İbn Teymiyye'nin sözleri hakkında yaptıkları gibi.</p>
+    </div>
+  </div>
+
+  <div class="delil">
+    <div class="no">4</div>
+    <div class="govde">
+      <div class="delil-etiket">Dördüncü kaide</div>
+      <div class="lafz">
+        <p class="ar-buyuk" dir="rtl">مَعْرِفَةُ التَّدَاخُلِ وَالتَّلَازُمِ بَيْنَ الشُّرُوطِ مُهِمَّةٌ جِدًّا</p>
+        <p class="lafz-tr">"Şartların birbirini kapsamasını ve birbirini gerektirmesini bilmek son derece önemlidir."</p>
+      </div>
+      <p>Kelime-i tevhidin şartları birbirinden kopuk ve bağımsız <span class="ar-ic" dir="rtl">(مُنْفَصِلَةٌ)</span> değildir. Bilakis birbirine bağlıdır <span class="ar-ic" dir="rtl">(مُتَّصِلَةٌ)</span>. Tıpkı bir zincirin halkaları gibidir.</p>
+    </div>
+  </div>
+
+  <div class="delil">
+    <div class="no">5</div>
+    <div class="govde">
+      <div class="delil-etiket">Beşinci kaide</div>
+      <div class="lafz">
+        <p class="ar-buyuk" dir="rtl">لَا يَجُوزُ إِحْدَاثُ شَرْطٍ شَرْعِيٍّ إِلَّا بِدَلِيلٍ شَرْعِيٍّ</p>
+        <p class="lafz-tr">"Şer‘î bir delil olmaksızın yeni bir şer‘î şart ortaya koymak caiz değildir."</p>
+      </div>
+      <p>Kim kelime-i tevhidin şartlarına yeni bir şart ilave etmek veya mevcut şartlardan birini çıkarmak isterse mutlaka şer‘î bir delil getirmesi gerekir.</p>
+    </div>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">24</span>Lâ ilâhe illallah'ın yedi şartını bu tertiple ilk zikreden âlim kimdir?</h3>
+
+  <p>Bu şartlar Kur'an ve Sünnet'teki naslarda mevcuttur ve Selef âlimleri de bunları zikretmiştir.</p>
+
+  <p>Ancak bu şartları yedi şart olarak bir araya getirip sıraladığı tespit edilen ilk âlim, Şeyh Abdurrahman bin Hasan'dır (rahimehullah). <em>Fethu'l-Mecîd</em> ve <em>Kurratu Uyûni'l-Muvahhidîn</em> adlı eserlerinde bu şartları zikretmiştir. Ayrıca Süleyman bin Abdullah'ın başlayıp tamamlayamadığı <em>Teysîru'l-Azîzi'l-Hamîd</em> şerhini esas alarak <em>Fethu'l-Mecîd</em> adlı eserini kaleme almış ve eksik kalan bölümleri tamamlamıştır.</p>
+
+  <div class="vurgu">Kaide: Bir şeyi bir araya getirip liste hâlinde sıralamak, o konuda yeni bir şey ortaya koymak anlamına gelmez.</div>
+
+  <p>İnsanlar Lâ ilâhe illallah'ın şartlarını yerine getirmekte eksiklik göstermeye başlayınca âlimler, önceki âlimlerin sözlerini bir araya getirip Kitap ve Sünnet'teki delilleri inceleyerek aslında zaten mevcut olan şartları bir liste hâlinde sıralamışlardır. Dolayısıyla bunu yapan âlimler, dinde yeni bir şey ortaya koymuş değildirler.</p>
+
+
+  <h3 class="altbolum"><span class="no">25</span>Lâ ilâhe illallah'ın şartlarını müstakil dersler hâlinde açıklayan âlimler kimlerdir?</h3>
+
+  <ol class="sayili">
+    <li><strong>Hâfız bin Ahmed el-Hakemî:</strong> <a href="https://shamela.ws/book/20854/407" target="_blank" rel="noopener"><em>Meâricu'l-Kabûl</em></a> ve <a href="https://shamela.ws/book/30821/8" target="_blank" rel="noopener"><em>A‘lâmu's-Sunneti'l-Menşûra</em></a> adlı eserlerinde.</li>
+    <li><strong>Abdurrahman bin Hasan:</strong> <a href="https://shamela.ws/book/2386/83" target="_blank" rel="noopener"><em>Fethu'l-Mecîd</em></a> ve <em>Kurratu Uyûni'l-Muvahhidîn</em> adlı eserlerinde.</li>
+    <li><strong>Süleyman bin Abdullah:</strong> <a href="https://shamela.ws/book/2378" target="_blank" rel="noopener"><em>Teysîru'l-Azîzi'l-Hamîd fî Şerhi Kitâbi't-Tevhîd</em></a> adlı eserinde.</li>
+    <li><strong>İbn Bâz:</strong> <a href="https://shamela.ws/book/293/4" target="_blank" rel="noopener"><em>ed-Durûsu'l-Muhimme li Âmmeti'l-Umme</em></a> adlı eserinde.</li>
+    <li><strong>Şeyh Abdurrahman el-Berrâk:</strong> <em>Şerhu Meârici'l-Kabûl</em>.</li>
+    <li><strong>Şeyh Abdulaziz er-Râcihî:</strong> <em>Şerhu A‘lâmi's-Sunne</em>.</li>
+    <li><strong>Şeyh Muhammed Emân el-Câmî.</strong></li>
+    <li><strong>Şeyh Rabî‘ bin Hâdî el-Medhalî.</strong></li>
+    <li><strong>Şeyh Zeyd el-Medhalî.</strong></li>
+    <li><strong>Şeyh Ubeyd el-Câbirî.</strong></li>
+  </ol>
+
+</section>
+
+<footer>
+  <div class="marka">İlim Dersleri</div>
+  <div>Lâ ilâhe illallah'ın Şartları</div>
+</footer>
+
+</div>
+</body>
+</html>
