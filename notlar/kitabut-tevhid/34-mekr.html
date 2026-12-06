@@ -571,6 +571,26 @@
   }
   .kaynak a{color:inherit;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;}
   .kaynak a:hover{text-decoration-style:solid;}
+
+  /* ---------- İÇİNDEKİLER ---------- */
+  .toc-btn{position:fixed;right:20px;bottom:20px;z-index:50;background:var(--navy);color:#fff;border:none;border-radius:30px;padding:12px 20px;font:inherit;font-size:.92rem;font-weight:600;letter-spacing:.04em;cursor:pointer;box-shadow:0 6px 18px rgba(18,58,95,.28);}
+  .toc-btn:hover{background:var(--navy-soft);}
+  .toc-panel{position:fixed;top:0;right:0;bottom:0;z-index:60;width:min(380px,88vw);background:var(--card);border-left:1px solid var(--rule);box-shadow:-10px 0 30px rgba(0,0,0,.12);transform:translateX(105%);transition:transform .25s ease;display:flex;flex-direction:column;}
+  .toc-panel.acik{transform:none;}
+  .toc-ust{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:3px solid var(--rule);}
+  .toc-ust strong{font-size:.85rem;letter-spacing:.18em;text-transform:uppercase;}
+  .toc-kapat{background:none;border:none;font-size:1.6rem;line-height:1;color:var(--ink-soft);cursor:pointer;padding:0 4px;}
+  .toc-liste{overflow-y:auto;padding:10px 22px 30px;font-size:.95rem;line-height:1.5;}
+  .toc-liste a{color:var(--ink);text-decoration:none;display:block;}
+  .toc-liste a:hover{color:var(--navy-soft);}
+  .toc-grup{margin-top:16px;}
+  .toc-grup > a{font-weight:700;color:var(--navy);padding:6px 0;border-bottom:1px solid var(--rule);}
+  .toc-grup ul{list-style:none;margin:6px 0 0;padding:0 0 0 12px;}
+  .toc-grup li a{padding:5px 0;color:var(--ink-soft);}
+  .toc-ortu{position:fixed;inset:0;z-index:55;background:rgba(20,30,40,.25);display:none;}
+  .toc-ortu.acik{display:block;}
+  .bolum-baslik,h3.altbolum{scroll-margin-top:16px;}
+  @media print{.toc-btn,.toc-panel,.toc-ortu{display:none !important;}}
 </style>
 <style>.sayfa > section.nakid:first-of-type{margin-top:32px;}</style>
 </head>
@@ -894,6 +914,463 @@
     <li>Bu âyet, İbrahim aleyhisselamın kıssasında geçmektedir. Melekler gelip ona İshak aleyhisselamın doğacağını müjdelediklerinde, İbrahim aleyhisselam yaşının ilerlediğini belirterek hayretini dile getirdi. Bunun üzerine melekler, Allah'ın rahmetinden ümit kesmemesini söylediler. İbrahim aleyhisselam ise Allah'ın rahmetinden ümit kesmediğini, çünkü O'nun rahmetinden ancak dalalete düşenlerin ümit keseceğini bildirdi.</li>
   </ul>
 
+
+  <h3 class="altbolum"><span class="no">2</span>Âyetin Kitâbu't-Tevhîd ile münasebeti</h3>
+
+  <p>Allah'ın rahmetinden ümit kesen kişi, tevhidinin kemalini eksiltmiş olur.</p>
+
+
+  <h3 class="altbolum"><span class="no">3</span>Âyetin bâbla münasebeti</h3>
+
+  <p>Allah'ın rahmetinden ümit kesmek haramdır, caiz değildir ve büyük günahlardandır.</p>
+
+
+  <h3 class="altbolum"><span class="no">4</span>Âyetin detaylı manası</h3>
+
+  <h4 class="kisim"><span class="no">1</span><span>Men <span class="lafz-ar" dir="rtl">مَنْ</span></span></h4>
+  <div class="kisim-govde">
+    <p>Burada istifhâm-ı inkârî vardır. Bu ifadeyle kastedilen, nefyetmektir. Yani "Hiç kimse ümit kesmez." manasındadır.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>Yeknatu <span class="lafz-ar" dir="rtl">يَقْنَطُ</span></span></h4>
+  <div class="kisim-govde">
+    <p>Allah'ın rahmetinden ümit kesmek, rahmet kapılarının kapandığını düşünmektir.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">3</span><span>İlle'd-dâllûn <span class="lafz-ar" dir="rtl">إِلَّا الضَّالُّونَ</span></span></h4>
+  <div class="kisim-govde">
+    <ul class="madde">
+      <li>Burada hasr ve kasr vardır.</li>
+      <li>Manası: Allah'ın rahmetinden ancak ve ancak sapkınlar ümit keser.</li>
+    </ul>
+  </div>
+
+  <h4 class="kisim"><span class="no">4</span><span>Ed-dâllûn <span class="lafz-ar" dir="rtl">الضَّالُّونَ</span></span></h4>
+  <div class="kisim-govde">
+    <ul class="madde">
+      <li>Buradaki elif ve lâm, istiğrak içindir <span class="ar-ic" dir="rtl">(أل الاستغراقية)</span>. Önceki âyette geçen "el-hâsirûn" ifadesinde olduğu gibi.</li>
+      <li>Bu ifadenin iki tefsiri vardır:
+        <ol class="sayili">
+          <li>Doğru yoldan sapmış olan hatalı kimseler <span class="ar-ic" dir="rtl">(الْمُخْطِئُونَ)</span>.</li>
+          <li>Kâfirler. Nitekim Allah başka bir âyette şöyle buyurmuştur:
+            <div class="blok ayet">
+              <span class="soyleyen">Yûsuf Sûresi, 87. âyet</span>
+              <p class="ar">﴿إِنَّهُ لَا يَيْأَسُ مِنْ رَوْحِ اللَّهِ إِلَّا الْقَوْمُ الْكَافِرُونَ﴾</p>
+              <p class="tr"><em>İnnehû lâ yey'esu min ravhillâhi ille'l-kavmu'l-kâfirûn.</em><br>"Şüphesiz Allah'ın rahmetinden ancak kâfirler topluluğu ümit keser."</p>
+              <p class="kaynak">📚 Yûsuf, 87.</p>
+            </div>
+          </li>
+        </ol>
+      </li>
+    </ul>
+    <div class="ozet">
+      <p>Her iki tefsir de doğrudur. Çünkü bütün kâfirler, doğru yoldan sapmış olan hatalı kimselerdir.</p>
+    </div>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">5</span>Âyet ile ilgili meseleler</h3>
+
+  <h4 class="kisim"><span class="no">1</span><span>Birinci mesele <span class="baslik-alt">&mdash; Allah'ın rahmetinden ümit kesmek neden küçük küfürdür?</span></span></h4>
+  <div class="kisim-govde">
+    <ol class="sayili">
+      <li>Allah'a ve O'nun kudretine karşı kötü zan beslemeyi içerir.</li>
+      <li>Allah'ın rahmetinden ümit kesen kişi, günahlarının Allah'ın rahmetini aştığını zanneder. Hâlbuki tam aksine, Allah'ın rahmeti daha geniştir. Bu itikat küçük küfürdür.</li>
+    </ol>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>İkinci mesele <span class="baslik-alt">&mdash; Allah'ın sıfatları üç kısma ayrılır</span></span></h4>
+  <div class="kisim-govde">
+    <ol class="sayili">
+      <li><strong>Mutlak olarak ispat edilen sıfatlar</strong>
+        <ul class="madde">
+          <li><strong>Zâtî sıfatlar:</strong> İzzet ve mülk gibi. Bunlar Allah'a mutlak olarak nispet edilen sıfatlardır.</li>
+          <li><strong>Fiilî sıfatlar:</strong> Yaratmak, rızık vermek ve diriltmek gibi.</li>
+        </ul>
+      </li>
+      <li><strong>Takyit üzere ispat edilen sıfatlar</strong> <span class="ar-ic" dir="rtl">(عَلَى سَبِيلِ التَّقْيِيدِ)</span>
+        <p>Mekr/tuzak kurmak <span class="ar-ic" dir="rtl">(الْمَكْرُ)</span>, istihzâ/alay etmek <span class="ar-ic" dir="rtl">(الِاسْتِهْزَاءُ)</span> ve muhâda'a/aldatmak <span class="ar-ic" dir="rtl">(الْمُخَادَعَةُ)</span> gibi. Örneğin Allah, kendisine tuzak kuranlara karşı tuzak kurar.</p>
+      </li>
+      <li><strong>Allah'ın kendileriyle sıfatlanmadığı sıfatlar</strong>
+        <p>Hıyanet, yalan ve uyku gibi. Allah bu sıfatlarla sıfatlanmaz.</p>
+      </li>
+    </ol>
+  </div>
+
+  <h4 class="kisim"><span class="no">3</span><span>Üçüncü mesele <span class="baslik-alt">&mdash; Allah mekr sıfatıyla sıfatlanır mı?</span></span></h4>
+  <div class="kisim-govde">
+    <div class="vurgu">Evet, Allah mekr sıfatıyla sıfatlanır. Ehl-i sünnet bu sıfatı ispat eder.</div>
+
+    <p>Ancak bu sıfatın mutlak olarak mı yoksa mukabele yoluyla mı (yani Allah'ın kendisine tuzak kuranların tuzaklarına karşılık olarak onlara tuzak kurması şeklinde mi) ispat edileceği konusunda Ehl-i sünnet âlimleri arasında ihtilaf vardır.</p>
+
+    <ol class="sayili">
+      <li><strong>Birinci görüş:</strong> Mukabele şart değildir. Çünkü mekr, mahmud (övülen) veya mezmum (yerilen) olabilir. Allah'ın mekr sıfatı ise mahmuddur.</li>
+      <li><strong>İkinci görüş:</strong> Yalnızca mukabele yoluyla <span class="ar-ic" dir="rtl">(عَلَى سَبِيلِ الْمُقَابَلَةِ)</span> ispat edilir.</li>
+    </ol>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">6</span>Âyetten çıkarılan faydalar</h3>
+
+  <ol class="sayili">
+    <li>Allah, rahmetinden ümit kesmekten sakındırmaktadır.</li>
+    <li>Müslümanın havf ve recâyı kalbinde bir arada bulundurması ve bunlarda aşırıya gitmemesi gerekir.</li>
+    <li>Havf ve recâ, ibadet çeşitlerindendir. Dolayısıyla yalnızca Allah'a sarf edilmeleri gerekir.</li>
+    <li>Allah'ın rahmet sıfatının ispatı.</li>
+    <li>Allah'ın rahmetinden ümit kesmek, cehaletin ve sapkınlığın alametlerindendir.</li>
+    <li>Allah'ın rahmetinden ümit kesmek, Allah hakkında kötü zan beslemektir.</li>
+    <li>Gerçek fakih, insanları Allah'ın rahmetinden ümit kestirmeyen ve onları Allah'a karşı günah işlemeye cesaretlendirmeyen kişidir. İbn Teymiyye rahimehullah, seleften bazılarının şöyle dediğini nakletmiştir:
+      <div class="blok alim">
+        <span class="soyleyen">İbn Teymiyye rahimehullah (v. 728)</span>
+        <p class="ar">«قَالَ بَعْضُ السَّلَفِ: إِنَّ الْفَقِيهَ كُلَّ الْفَقِيهِ الَّذِي لَا يُؤَيِّسُ النَّاسَ مِنْ رَحْمَةِ اللَّهِ، وَلَا يُجَرِّئُهُمْ عَلَى مَعَاصِي اللَّهِ»</p>
+        <p class="tr">"Selefin bazısı şöyle demiştir: Gerçek fakih, insanları Allah'ın rahmetinden ümit kestirmeyen ve onları Allah'a isyan etmeye cesaretlendirmeyen kimsedir."</p>
+        <p class="kaynak">📚 <a href="https://shamela.ws/book/7289/8025" target="_blank" rel="noopener">İbn Teymiyye, Mecmû'u'l-Fetâvâ, 16/20.</a></p>
+      </div>
+    </li>
+  </ol>
+
+
+  <div class="bolum-baslik">İbn Abbâs hadisi</div>
+
+  <div class="blok hadis">
+    <span class="soyleyen">İbn Abbâs radıyallâhu anhumâ'dan rivayet edilmiştir</span>
+    <p class="ar">«عَنْ ابْنِ عَبَّاسٍ رَضِيَ اللَّهُ عَنْهُمَا، أَنَّ رَسُولَ اللَّهِ ﷺ سُئِلَ عَنِ الْكَبَائِرِ، فَقَالَ: الشِّرْكُ بِاللَّهِ، وَالْيَأْسُ مِنْ رَوْحِ اللَّهِ، وَالْأَمْنُ مِنْ مَكْرِ اللَّهِ»</p>
+    <p class="tr">İbn Abbâs radıyallâhu anhumâ'dan rivayet edildiğine göre Resûlullah ﷺ'e büyük günahlar soruldu. Bunun üzerine şöyle buyurdu: "Allah'a şirk koşmak, Allah'ın rahmetinden ümit kesmek ve Allah'ın tuzağından emin olmak."</p>
+    <p class="kaynak">📚 el-Bezzâr (Keşfu'l-Estâr, 106), İbn Ebî Hâtim ve et-Taberânî rivayet etmiştir. el-Heysemî: "Ricâli muvessekûn." <a href="https://shamela.ws/book/7339/678" target="_blank" rel="noopener">İbn Useymîn, el-Kavlu'l-Mufîd alâ Kitâbi't-Tevhîd, 2/106.</a></p>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">1</span>Hadisin genel manası</h3>
+
+  <p>Sahâbe, büyük günahlardan kaçınmak için Resûlullah ﷺ'e bunları soruyorlar. Resûlullah ﷺ de üç büyük günahtan haber veriyor:</p>
+
+  <ol class="sayili">
+    <li>Allah'a şirk koşmak.</li>
+    <li>Allah'ın rahmetinden ümit kesmek.</li>
+    <li>Allah'ın tuzağından emin olmak.</li>
+  </ol>
+
+
+  <h3 class="altbolum"><span class="no">2</span>Hadisin Kitâbu't-Tevhîd ile münasebeti</h3>
+
+  <p>Allah'ın tuzağından emin olmak ve rahmetinden ümit kesmek, tevhidin kemaline aykırıdır.</p>
+
+
+  <h3 class="altbolum"><span class="no">3</span>Hadisin bâbla münasebeti</h3>
+
+  <p>Allah'ın tuzağından emin olmak ve rahmetinden ümit kesmek, büyük günahlardandır.</p>
+
+  <p>Bu hadiste Müslümanın havf ve recâyı kalbinde bir arada bulundurmasının vacip olduğunu görüyoruz.</p>
+
+
+  <h3 class="altbolum"><span class="no">4</span>Hadisin detaylı manası</h3>
+
+  <h4 class="kisim"><span class="no">1</span><span>Bazı rivayetlerde şöyle geçmektedir</span></h4>
+  <div class="kisim-govde">
+    <p>Resûlullah ﷺ bir yere yaslanmış hâlde otururken yanına bir adam girdi ve "Büyük günahlar nelerdir?" diye sordu.</p>
+    <div class="blok hadis">
+      <span class="soyleyen">İbn Abbâs radıyallâhu anhumâ'dan</span>
+      <p class="ar">«أَنَّ رَسُولَ اللَّهِ ﷺ كَانَ مُتَّكِئًا، فَدَخَلَ عَلَيْهِ رَجُلٌ، فَقَالَ: مَا الْكَبَائِرُ؟»</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/1503/1286" target="_blank" rel="noopener">İbn Kesîr, Tefsîru'l-Kur'âni'l-Azîm, 3/80</a> (İbn Ebî Hâtim'in rivayeti).</p>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>El-kebâir <span class="lafz-ar" dir="rtl">الْكَبَائِرُ</span></span></h4>
+  <div class="kisim-govde">
+    <ul class="madde">
+      <li>Çoğul bir kelimedir. Tekili "kebîra" <span class="ar-ic" dir="rtl">(كَبِيرَة)</span> şeklindedir.</li>
+      <li>Manası:
+        <div class="lafz">
+          <span class="ar-buyuk" dir="rtl">كُلُّ ذَنْبٍ تَرَتَّبَ عَلَيْهِ حَدٌّ فِي الدُّنْيَا أَوْ وَعِيدٌ فِي الْآخِرَةِ</span>
+          <span class="lafz-tr">"Dünyada kendisine had cezası veya âhirette azap tehdidi bağlanan her günahtır."</span>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <h4 class="kisim"><span class="no">3</span><span>Eş-şirku billâh <span class="lafz-ar" dir="rtl">الشِّرْكُ بِاللَّهِ</span></span></h4>
+  <div class="kisim-govde">
+    <ul class="madde">
+      <li>Burada zikredilen şirk, tevhidin üç kısmında da meydana gelebilir. Ancak şirk en çok ulûhiyet tevhidinde görülür.</li>
+      <li>Ulûhiyette şirk, Allah ile birlikte başkasına ibadet etmek veya ibadet çeşitlerinden birini Allah'tan başkasına sarf etmektir.</li>
+    </ul>
+  </div>
+
+  <h4 class="kisim"><span class="no">4</span><span>El-ye's <span class="lafz-ar" dir="rtl">الْيَأْسُ</span></span></h4>
+  <div class="kisim-govde">
+    <p>Allah'tan ümit kesmek demektir. Ye's ile kunût arasında fark vardır.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">5</span><span>Ravhillâh <span class="lafz-ar" dir="rtl">رَوْحِ اللَّهِ</span></span></h4>
+  <div class="kisim-govde">
+    <ul class="madde">
+      <li>"Ravh" <span class="ar-ic" dir="rtl">(رَوْح)</span>, râ harfinin fethalı okunmasıyla Allah'ın rahmeti, yardımı ve şiddetten sonra gelen ferahlık anlamlarına gelir.</li>
+      <li>Fakirliğin veya bir kötülüğün ortadan kaldırılması gibi.</li>
+    </ul>
+  </div>
+
+  <h4 class="kisim"><span class="no">6</span><span>Ve'l-emnu min mekrillâh <span class="lafz-ar" dir="rtl">وَالْأَمْنُ مِنْ مَكْرِ اللَّهِ</span></span></h4>
+  <div class="kisim-govde">
+    <p>Üç hususu içerir:</p>
+    <ol class="sayili">
+      <li>Kişinin Allah'a isyan etmesi.</li>
+      <li>Allah'ın, bu kişiye nimetler vermeye devam etmesi.</li>
+      <li>Kişinin, kendisine verilen bu nimetlerden dolayı kendisini güvende hissetmesi. Hâlbuki bu nimetler Allah tarafından bir istidrâc olabilir.</li>
+    </ol>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">5</span>Bu hadisin sıhhati nedir?</h3>
+
+  <ol class="sayili">
+    <li>Bu hadisi Bezzâr, İbn Ebî Hâtim ve başka âlimler rivayet etmişlerdir.</li>
+    <li>Hadisin sıhhati konusunda ihtilaf vardır:
+      <ul class="madde">
+        <li>Irâkî ve Elbânî (es-Silsiletu's-Sahîha) hadisin sahih olduğunu söylemişlerdir.</li>
+        <li>İbn Kesîr ise hadisin sahih olmadığını ve bu sözün İbn Abbâs'a ait olduğunu söylemiştir.</li>
+      </ul>
+      <p>Râcih olan görüşe göre bu söz, hadis değil, İbn Abbâs'ın sözüdür.</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/9442/2939" target="_blank" rel="noopener">el-Elbânî, es-Silsiletu's-Sahîha, 2051.</a> <a href="https://shamela.ws/book/1503/1286" target="_blank" rel="noopener">İbn Kesîr, Tefsîru'l-Kur'âni'l-Azîm, 3/80.</a></p>
+    </li>
+    <li>İbn Abbâs'ın sözü olarak sıhhati nedir?
+      <p>Eser olarak da zayıftır. Çünkü senedinde Ali bin Ebî Talha el-Kureşî vardır. Bu râvi, İbn Abbâs'tan doğrudan hadis işitmemiştir. Ayrıca senedinde Ebû Sâlih Abdullah bin Sâlih el-Mısrî de bulunmaktadır.</p>
+      <p>Bazı âlimler ise bu eseri mevkuf olarak sahih kabul etmişlerdir (İbn Kesîr gibi).</p>
+      <p>İbn Bâz rahimehullah şöyle açıklamıştır: İbn Abbâs ya bu bilgiyi doğrudan Resûlullah ﷺ'den almıştır ve bu durumda eser merfû hükmünü alır ya da diğer delillerden bu hükmü çıkarmıştır.</p>
+    </li>
+  </ol>
+
+  <div class="ozet">
+    <p><strong>Sonuç:</strong> Bu söz ister merfû ister mevkuf olsun, manası sahihtir.</p>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">6</span>Bu hadisten çıkarılan bazı meseleler</h3>
+
+  <h4 class="kisim"><span class="no">1</span><span>Birinci mesele <span class="baslik-alt">&mdash; Bu hadiste büyük günahlar sınırlandırılmamıştır</span></span></h4>
+  <div class="kisim-govde">
+    <p>Buradaki hasr, hakiki değil, izafidir. Yani bu üç hususun dışında da büyük günahlar vardır. Aynı durum İbn Mes'ûd'un eseri (bâbda bulunan bir sonraki delil) için de geçerlidir.</p>
+
+    <p>Âlimlerin belirttiği gibi, büyük günahlar belirli bir sayıyla sınırlandırılmaz. Bir günahın büyük günah olduğu, şeriatta onun hakkında bir had cezası veya azap tehdidinin bulunmasıyla bilinir.</p>
+
+    <p>Büyük günahlar çoktur. Bu konuda eserler kaleme alan âlimler vardır:</p>
+
+    <ul class="madde">
+      <li>İbn Hacer el-Heytemî: <em>ez-Zevâcir an İktirâfi'l-Kebâir</em> <span class="ar-ic" dir="rtl">(الزَّوَاجِرُ عَنِ اقْتِرَافِ الْكَبَائِرِ)</span>.</li>
+      <li>İmam Zehebî: <em>el-Kebâir</em> <span class="ar-ic" dir="rtl">(الْكَبَائِرُ)</span>.</li>
+    </ul>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">7</span>Hadisten çıkarılan faydalar</h3>
+
+  <ol class="sayili">
+    <li>Günahlar iki kısma ayrılır: Kebâir (büyük günahlar) ve sağâir (küçük günahlar).</li>
+    <li>Hadiste zikredilen üç husus haramdır. Bunlar:
+      <ul class="madde">
+        <li>Allah'a şirk koşmak,</li>
+        <li>Allah'ın rahmetinden ümit kesmek,</li>
+        <li>Allah'ın tuzağından emin olmak.</li>
+      </ul>
+    </li>
+    <li>Müslümanın havf ve recâ ibadetlerini kalbinde bir arada bulundurması vaciptir. Ancak bazı durumlarda birini diğerinden daha fazla ön plana çıkarabilir (ölüm döşeğinde recânın ağır basması gibi).</li>
+    <li>Allah'ın rahmet ve mekr sıfatlarının ispatı.</li>
+    <li>Allah'a karşı hüsnüzan beslemek vaciptir.</li>
+  </ol>
+
+
+  <div class="bolum-baslik">İbn Mes'ûd radıyallâhu anh'ın eseri</div>
+
+  <div class="blok alim">
+    <span class="soyleyen">İbn Mes'ûd radıyallâhu anh şöyle demiştir</span>
+    <p class="ar">«وَعَنِ ابْنِ مَسْعُودٍ رَضِيَ اللَّهُ عَنْهُ قَالَ: أَكْبَرُ الْكَبَائِرِ: الْإِشْرَاكُ بِاللَّهِ، وَالْأَمْنُ مِنْ مَكْرِ اللَّهِ، وَالْقُنُوطُ مِنْ رَحْمَةِ اللَّهِ، وَالْيَأْسُ مِنْ رَوْحِ اللَّهِ» رَوَاهُ عَبْدُ الرَّزَّاقِ.</p>
+    <p class="tr">"Büyük günahların en büyükleri şunlardır: Allah'a şirk koşmak, Allah'ın tuzağından emin olmak, Allah'ın rahmetinden ümit kesmek ve Allah'ın ferahından ve yardımından ümit kesmek." Abdurrezzâk rivayet etmiştir.</p>
+    <p class="kaynak">📚 Abdurrezzâk, el-Musannef, 10/459-460; İbn Cerîr et-Taberî, Câmi'u'l-Beyân, 5/26; et-Taberânî, el-Mu'cemu'l-Kebîr, 8783-8784. el-Heysemî, et-Taberânî'nin senedini sahih saymıştır. <a href="https://shamela.ws/book/7339/679" target="_blank" rel="noopener">İbn Useymîn, el-Kavlu'l-Mufîd alâ Kitâbi't-Tevhîd, 2/107.</a></p>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">1</span>Eserin genel manası</h3>
+
+  <p>İbn Abbâs'ın eserinde olduğu gibi, İbn Mes'ûd da dört husustan sakındırıyor ve bu dört hususun büyük günahların en büyüklerinden olduğunu haber veriyor:</p>
+
+  <ol class="sayili">
+    <li>Allah'a şirk koşmak.</li>
+    <li>Allah'ın tuzağından emin olmak.</li>
+    <li>Allah'ın rahmetinden ümit kesmek.</li>
+    <li>Allah'ın ferahından ve yardımından ümit kesmek.</li>
+  </ol>
+
+
+  <h3 class="altbolum"><span class="no">2</span>Eserin Kitâbu't-Tevhîd ile münasebeti</h3>
+
+  <p>Allah'ın tuzağından emin olmak ve rahmetinden ümit kesmek, tevhidin kemaline münafî olan amellerdendir.</p>
+
+
+  <h3 class="altbolum"><span class="no">3</span>Eserin bâbla münasebeti</h3>
+
+  <p>İki yönden münasebeti vardır:</p>
+
+  <ul class="madde">
+    <li>Allah'ın tuzağından emin olmak ve rahmetinden ümit kesmek haramdır.</li>
+    <li>Müslümanın ibadet ederken havf ve recâyı kalbinde bir arada bulundurması vaciptir.</li>
+  </ul>
+
+
+  <h3 class="altbolum"><span class="no">4</span>Bu eserin sıhhati</h3>
+
+  <ol class="sayili">
+    <li><strong>Eseri rivayet edenler</strong>
+      <p>Bu eseri Abdurrezzâk (el-Musannef), Taberî, Taberânî ve başka âlimler rivayet etmişlerdir.</p>
+    </li>
+    <li><strong>Eserin sıhhati</strong>
+      <p>İbn Kesîr ve Heysemî, bu eserin isnadını sahih kabul etmişlerdir. İbn Kesîr rahimehullah şöyle demiştir:</p>
+      <div class="blok alim">
+        <span class="soyleyen">İbn Kesîr rahimehullah (v. 774)</span>
+        <p class="ar">«وَهُوَ صَحِيحٌ إِلَيْهِ بِلَا شَكٍّ»</p>
+        <p class="tr">"Bu rivayet, şüphesiz İbn Mes'ûd'a kadar sahihtir."</p>
+        <p class="kaynak">📚 <a href="https://shamela.ws/book/1503/1286" target="_blank" rel="noopener">İbn Kesîr, Tefsîru'l-Kur'âni'l-Azîm, 3/80 (Nisâ, 31. âyetin tefsiri).</a></p>
+      </div>
+      <p>Râcih olan görüşe göre eser sahihtir.</p>
+    </li>
+    <li><strong>Bu söz tâbiînden de rivayet edilmiştir</strong>
+      <p>Tâbiînden Muhammed bin Ka'b el-Kurazî rahimehullah şöyle demiştir:</p>
+      <div class="blok alim">
+        <span class="soyleyen">Muhammed bin Ka'b el-Kurazî rahimehullah</span>
+        <p class="ar">«الْكَبَائِرُ ثَلَاثٌ: أَنْ تَأْمَنَ مَكْرَ اللَّهِ، وَأَنْ تَقْنَطَ مِنْ رَحْمَةِ اللَّهِ، وَأَنْ تَيْأَسَ مِنْ رَوْحِ اللَّهِ»</p>
+        <p class="tr">"Büyük günahlar üçtür: Allah'ın tuzağından emin olmak, Allah'ın rahmetinden ümit kesmek ve Allah'ın ferahından ve yardımından ümit kesmek."</p>
+        <p class="kaynak">📚 <a href="https://shamela.ws/book/10495/984" target="_blank" rel="noopener">Ebû Nuaym, Hilyetu'l-Evliyâ, 3/216.</a></p>
+      </div>
+    </li>
+    <li><strong>Bu eserin hükmü nedir?</strong>
+      <p>Âlimler arasında eserin merfû hükmünü alıp almayacağı konusunda ihtilaf vardır.</p>
+      <p>Râcih olan görüşe göre eser, merfû hükmen kabul edilir. Çünkü bu eserde büyük günahların en büyüklerinden bahsedilmektedir. Bu tür hükümler şer'î delillere dayanır ve kişinin kendi görüşüyle belirleyebileceği hususlardan değildir.</p>
+    </li>
+  </ol>
+
+  <div class="ozet">
+    <p>Dolayısıyla bu görüşe göre eser, İbn Mes'ûd radıyallâhu anh'ın sözü olarak rivayet edilmiş olsa da merfû hükmünü alır.</p>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">5</span>Eserin detaylı manası</h3>
+
+  <h4 class="kisim"><span class="no">1</span><span>Ekberu'l-kebâir, el-işrâku billâh <span class="lafz-ar" dir="rtl">أَكْبَرُ الْكَبَائِرِ: الْإِشْرَاكُ بِاللَّهِ</span></span></h4>
+  <div class="kisim-govde">
+    <ul class="madde">
+      <li>İcmâ ile ulûhiyette, rubûbiyette ve isim ve sıfatlarda şirk koşmayı kapsar.</li>
+      <li>"Ekberu'l-kebâir" sözünden, büyük günahların iki kısma ayrıldığı anlaşılır: Dinden çıkaran büyük günahlar (şirk gibi) ve dinden çıkarmayan büyük günahlar (Allah'ın rahmetinden ümit kesmek gibi).</li>
+    </ul>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">6</span>Bu eserden çıkarılan bazı meseleler</h3>
+
+  <h4 class="kisim"><span class="no">1</span><span>Birinci mesele <span class="baslik-alt">&mdash; El-kunût <span class="ar-ic" dir="rtl">(الْقُنُوطُ)</span> ile el-ye's <span class="ar-ic" dir="rtl">(الْيَأْسُ)</span> arasında fark var mıdır?</span></span></h4>
+  <div class="kisim-govde">
+    <ol class="sayili">
+      <li><strong>Âlimlerin bu konudaki ihtilafları</strong>
+        <p>Bazı âlimlere göre aralarında fark yoktur. Bazı âlimlere göre ise fark vardır. Râcih olan görüşe göre aralarında fark vardır. Çünkü:</p>
+        <ul class="madde">
+          <li>Bir şeyi başka bir şeye atfetmek, ikisinin farklı olduğunu ifade eder. Aralarında fark olmazsa aynı manayı iki defa söylemiş oluruz.</li>
+          <li>İbn Abbâs ve İbn Mes'ûd'un eserlerinde el-ye's ve el-kunût ayrı ifadelerle zikredilmiştir. Bu da ikisi arasında fark olduğunu gösterir.</li>
+          <li>Nitekim Allah Teâlâ şöyle buyurmuştur:
+            <div class="blok ayet">
+              <span class="soyleyen">Fussilet Sûresi, 49. âyet</span>
+              <p class="ar">﴿وَإِنْ مَسَّهُ الشَّرُّ فَيَئُوسٌ قَنُوطٌ﴾</p>
+              <p class="tr"><em>Ve in messehu'ş-şerru fe yeûsun kanût.</em><br>"Başına bir kötülük geldiğinde ise ümitsizliğe düşer ve tamamen ümidini keser."</p>
+              <p class="kaynak">📚 Fussilet, 49.</p>
+            </div>
+            <p>Bu âyette kişi iki sıfatla vasfedilmiştir. Bu da aralarında fark olduğunu gösterir.</p>
+          </li>
+        </ul>
+      </li>
+      <li><strong>Aralarındaki fark nedir?</strong>
+        <p>Aralarında fark olduğunu söyleyen âlimler, bu farkın ne olduğu konusunda da ihtilaf etmişlerdir (altı farklı görüş vardır).</p>
+        <ol class="sayili">
+          <li>Bazı âlimler şöyle demiştir (İbn Useymîn gibi):
+            <ul class="madde">
+              <li><strong>Kunût:</strong> İstenilen şeyin elde edilmesinden ümit kesmektir.</li>
+              <li><strong>Ye's:</strong> Belanın ve musibetin ortadan kalkmasından ümit kesmektir.</li>
+            </ul>
+            <p class="kaynak">📚 <a href="https://shamela.ws/book/7339/679" target="_blank" rel="noopener">İbn Useymîn, el-Kavlu'l-Mufîd alâ Kitâbi't-Tevhîd, 2/107.</a></p>
+          </li>
+          <li>Bazı âlimler şöyle demiştir (Ebû Hilâl el-Askerî gibi):
+            <ul class="madde">
+              <li><strong>Ye's:</strong> Ümidin uzaklaşması ve karamsarlığa düşmektir.</li>
+              <li><strong>Kunût:</strong> Ümidin tamamen kesilmesidir. Yani kunût, ye'sten daha şiddetlidir.</li>
+            </ul>
+            <p class="kaynak">📚 <a href="https://shamela.ws/book/10414/226" target="_blank" rel="noopener">Ebû Hilâl el-Askerî, el-Furûku'l-Luğaviyye, s. 245.</a></p>
+          </li>
+          <li>Bazı âlimler şöyle demiştir (Şeyh Sâlih Âl-i Şeyh gibi):
+            <ul class="madde">
+              <li><strong>Kunût min rahmetillâh</strong> <span class="ar-ic" dir="rtl">(الْقُنُوطُ مِنْ رَحْمَةِ اللَّهِ)</span> daha genel bir manaya sahiptir. Çünkü rahmet, ravh kavramından daha geniştir. Hem faydaların celbedilmesini hem de belaların defedilmesini kapsar.</li>
+              <li><strong>Ye's min ravhillâh</strong> <span class="ar-ic" dir="rtl">(الْيَأْسُ مِنْ رَوْحِ اللَّهِ)</span> ise yalnızca kötülüklerden ve musibetlerden kurtulma konusunda ümit kesmektir.</li>
+            </ul>
+            <p>Dolayısıyla bu görüşe göre eserde, genelden sonra özel olan zikredilmiştir.</p>
+            <p class="kaynak">📚 <a href="https://shamela.ws/book/4426/378" target="_blank" rel="noopener">Sâlih Âl-i Şeyh, et-Temhîd li-Şerhi Kitâbi't-Tevhîd, s. 386-387.</a></p>
+          </li>
+        </ol>
+      </li>
+    </ol>
+
+    <div class="ozet">
+      <p><strong>Râcih:</strong> Bu lafızlar ayrı ayrı kullanıldıklarında aynı manayı taşırlar. Ancak aynı cümlede birlikte kullanıldıklarında manaları farklılaşır.</p>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>İkinci mesele <span class="baslik-alt">&mdash; Allah'ın rahmetinden kunût etmek (ümit kesmek) iki kısma ayrılır</span></span></h4>
+  <div class="kisim-govde">
+    <ol class="sayili">
+      <li><strong>Âhiretle ilgili işlerde ümit kesmek</strong>
+        <p>"Allah beni affetmez, ben çok günahkârım, artık tövbe edemem, kesinlikle cehenneme gireceğim." gibi sözler söylemek.</p>
+      </li>
+      <li><strong>Dünyayla ilgili işlerde ümit kesmek</strong>
+        <p>"Ben hep fakir kalacağım, hastalandım ama şifa bulamayacağım, işlerim hiçbir zaman düzelmeyecek." gibi sözler söylemek.</p>
+      </li>
+    </ol>
+    <div class="ozet">
+      <p>Müslüman kişi ümitsizliğe kapılmaz ve şeytanın vesveselerine aldanmaz.</p>
+    </div>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">7</span>Eserden çıkarılan faydalar</h3>
+
+  <ol class="sayili">
+    <li>Allah'a şirk koşmak, rahmetinden ümit kesmek ve tuzağından emin olmak büyük günahlardandır.</li>
+    <li>Günahlar üç kısma ayrılır:
+      <ul class="madde">
+        <li>Sağâir (küçük günahlar).</li>
+        <li>Kebâir (büyük günahlar).</li>
+        <li>Ekberu'l-kebâir (büyük günahların en büyükleri).</li>
+      </ul>
+    </li>
+    <li>Allah'ın mekr sıfatının ispatı. Allah'ın kendisine tuzak kurmak isteyenlere karşı tuzak kurması övülen (mahmud) bir fiildir.</li>
+    <li>Kişinin ümitsizliğe düşmemesi ve Allah'ın tuzağından emin olmaması vaciptir. Bunu da ancak havf ve recâ ibadetleriyle gerçekleştirebilir. Havf ve recâ, ibadetin rükünlerindendir. Bunlar tamamen ortadan kalkarsa Allah'ın rahmetinden ümit kesmek veya tuzağından emin olmak büyük küfür olur.</li>
+  </ol>
+
+
+  <div class="bolum-baslik"><span class="ar-ic" dir="rtl">فِيهِ مَسَائِلُ</span><br>Bâb sonundaki meseleler</div>
+
+
+  <h3 class="altbolum"><span class="no">1</span>A'râf Sûresi'ndeki âyetin tefsiri <span class="ar-ic" dir="rtl">(تَفْسِيرُ آيَةِ الْأَعْرَافِ)</span></h3>
+
+  <p><em>XXX sonraki derste alınacak</em></p>
+
+
+  <h3 class="altbolum"><span class="no">2</span>Hicr Sûresi'ndeki âyetin tefsiri <span class="ar-ic" dir="rtl">(تَفْسِيرُ آيَةِ الْحِجْرِ)</span></h3>
+
+  <p><em>XXX sonraki derste alınacak</em></p>
+
+
+  <h3 class="altbolum"><span class="no">3</span>Allah'ın tuzağından emin olan kişiye yönelik tehdidin şiddeti <span class="ar-ic" dir="rtl">(شِدَّةُ الْوَعِيدِ فِيمَنْ أَمِنَ مَكْرَ اللَّهِ)</span></h3>
+
+  <p><em>XXX sonraki derste alınacak</em></p>
+
+
+  <h3 class="altbolum"><span class="no">4</span>Allah'ın rahmetinden ümit kesmeye yönelik tehdidin şiddeti <span class="ar-ic" dir="rtl">(شِدَّةُ الْوَعِيدِ فِي الْقُنُوطِ)</span></h3>
+
+  <p><em>XXX sonraki derste alınacak</em></p>
+
 </section>
 
 <footer>
@@ -902,5 +1379,39 @@
 </footer>
 
 </div>
+
+<button class="toc-btn" type="button" aria-controls="toc-panel" aria-expanded="false">☰ İçindekiler</button>
+<div class="toc-ortu"></div>
+<nav class="toc-panel" id="toc-panel" aria-label="İçindekiler">
+  <div class="toc-ust"><strong>İçindekiler</strong><button class="toc-kapat" type="button" aria-label="Kapat">×</button></div>
+  <div class="toc-liste"></div>
+</nav>
+<script>
+(function(){
+  var liste=document.querySelector('.toc-liste'),panel=document.querySelector('.toc-panel'),ortu=document.querySelector('.toc-ortu'),btn=document.querySelector('.toc-btn');
+  function metin(el){var c=el.cloneNode(true);c.querySelectorAll('.no').forEach(function(n){n.remove();});c.querySelectorAll('br').forEach(function(b){b.replaceWith(' · ');});return c.textContent.replace(/\s+/g,' ').trim();}
+  var grup=null,ul=null,n=0;
+  var bas=document.createElement('div');bas.className='toc-grup';
+  var ba=document.createElement('a');ba.href='#';ba.textContent='Başa dön';ba.onclick=function(e){e.preventDefault();window.scrollTo({top:0,behavior:'smooth'});kapat();};
+  bas.appendChild(ba);liste.appendChild(bas);
+  document.querySelectorAll('.bolum-baslik, h3.altbolum').forEach(function(el){
+    n++;if(!el.id)el.id='b'+n;
+    var a=document.createElement('a');a.href='#'+el.id;a.onclick=kapat;
+    if(el.classList.contains('bolum-baslik')){
+      grup=document.createElement('div');grup.className='toc-grup';
+      a.textContent=metin(el);grup.appendChild(a);ul=document.createElement('ul');grup.appendChild(ul);liste.appendChild(grup);
+    }else{
+      var no=el.querySelector('.no');a.textContent=(no?no.textContent+'. ':'')+metin(el);
+      var li=document.createElement('li');li.appendChild(a);
+      if(!ul){grup=document.createElement('div');grup.className='toc-grup';ul=document.createElement('ul');grup.appendChild(ul);liste.appendChild(grup);}
+      ul.appendChild(li);
+    }
+  });
+  function ac(){panel.classList.add('acik');ortu.classList.add('acik');btn.setAttribute('aria-expanded','true');}
+  function kapat(){panel.classList.remove('acik');ortu.classList.remove('acik');btn.setAttribute('aria-expanded','false');}
+  btn.onclick=ac;ortu.onclick=kapat;document.querySelector('.toc-kapat').onclick=kapat;
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')kapat();});
+})();
+</script>
 </body>
 </html>
