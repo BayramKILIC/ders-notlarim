@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kitâbu't-Tevhîd — Allah'ın Mekrinden Emîn Olmak ve Rahmetinden Ümidi Kesmek Bâbı</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#123a5f;
+    --navy-soft:#1d5183;
+    --ink:#20262e;
+    --ink-soft:#4a5462;
+    --paper:#fbfaf7;
+    --card:#ffffff;
+    --rule:#e2ddd3;
+
+    --green:#1e6b46;
+    --green-bg:#eef7f1;
+    --green-edge:#a8d3bb;
+
+    --amber:#8a5a12;
+    --amber-bg:#fdf5e6;
+    --amber-edge:#e2c184;
+
+    --blue:#1a4f80;
+    --blue-bg:#eef4fa;
+    --blue-edge:#a9c6e2;
+
+    --bordo:#75194c;
+    --bordo-bg:#fbf2f6;
+    --bordo-edge:#e3c3d4;
+
+    --red:#8d2f2f;
+  }
+
+  *{box-sizing:border-box;}
+
+  body{
+    margin:0;
+    padding:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Source Serif 4","Cambria","Georgia",serif;
+    font-size:18px;
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  .sayfa{
+    max-width:820px;
+    margin:0 auto;
+    padding:0 26px 90px;
+  }
+
+  /* ---------- KAPAK ---------- */
+  header.kapak{
+    color:var(--bordo);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:56px 0;
+    margin-bottom:60px;
+  }
+  header.kapak .marka{
+    font-size:.95rem;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    color:#d54220;
+    font-weight:600;
+    line-height:1.7;
+    max-width:26ch;
+  }
+  header.kapak .marka-cizgi{
+    width:120px;
+    height:1px;
+    background:var(--rule);
+    margin:26px auto 34px;
+  }
+  header.kapak h1{
+    font-size:clamp(3.3rem,9.5vw,5.8rem);
+    line-height:1.1;
+    color:var(--bordo);
+    margin:0;
+    font-weight:700;
+    letter-spacing:-.015em;
+    max-width:15ch;
+  }
+  header.kapak .altbaslik{
+    font-size:1.16rem;
+    color:var(--bordo);
+    font-style:italic;
+    margin:34px 0 0;
+    max-width:38ch;
+    line-height:1.7;
+  }
+  header.kapak .kunye{
+    margin-top:0;
+    padding-top:72px;
+    font-size:.94rem;
+    color:var(--bordo);
+    letter-spacing:.09em;
+  }
+  header.kapak .kapak-ayet{
+    max-width:540px;
+    margin:0 auto 10px;
+    font-size:1.04rem;
+    line-height:1.75;
+    letter-spacing:0;
+    font-style:italic;
+    color:var(--bordo);
+  }
+  header.kapak .kapak-ayet-kaynak{
+    margin:0;
+    font-size:.86rem;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+  }
+  header.kapak .kunye .cizgi{
+    width:56px;
+    height:2px;
+    background:var(--bordo);
+    margin:0 auto 18px;
+  }
+  .besmele{
+    font-family:"Scheherazade New",serif;
+    font-size:2.5rem;
+    color:var(--bordo);
+    direction:rtl;
+    margin:0 0 46px;
+  }
+
+  /* ---------- NÂKID ---------- */
+  section.nakid{margin-bottom:70px;}
+
+  .nakid-baslik{
+    background:var(--navy);
+    color:#fff;
+    border-radius:4px;
+    padding:22px 28px;
+    margin-bottom:34px;
+  }
+  .nakid-baslik .etiket{
+    display:block;
+    font-size:.74rem;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    opacity:.72;
+    margin-bottom:8px;
+  }
+  .nakid-baslik h2{
+    margin:0;
+    font-size:1.42rem;
+    line-height:1.45;
+    font-weight:600;
+  }
+
+  /* ---------- METİN (müellifin sözü) ---------- */
+  .metin{
+    background:var(--bordo-bg);
+    border:1px solid var(--bordo-edge);
+    border-top:5px solid var(--bordo);
+    border-radius:4px;
+    padding:28px 32px 26px;
+    margin:0 0 20px;
+  }
+  .metin .metin-etiket{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:8px 12px;
+    font-size:.78rem;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    font-weight:700;
+    color:var(--bordo);
+    margin-bottom:18px;
+  }
+  .metin .metin-etiket .rozet{
+    background:var(--bordo);
+    color:#fff;
+    padding:3px 11px;
+    border-radius:3px;
+    letter-spacing:.2em;
+  }
+  .metin .ar{
+    font-family:"Scheherazade New",serif;
+    font-size:2rem;
+    line-height:2.1;
+    direction:rtl;
+    text-align:right;
+    color:var(--bordo);
+    margin:0 0 18px;
+  }
+  .metin .tr{
+    margin:0;
+    padding-top:16px;
+    border-top:1px dotted var(--bordo-edge);
+    font-size:1.06rem;
+  }
+
+  /* ---------- ŞERH AYRACI ---------- */
+  .serh-ayrac{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin:54px 0 10px;
+    color:var(--navy);
+  }
+  .serh-ayrac::before,.serh-ayrac::after{
+    content:"";
+    flex:1;
+    height:2px;
+    background:var(--navy-soft);
+    opacity:.35;
+  }
+  .serh-ayrac span{
+    font-size:1.05rem;
+    font-weight:700;
+    letter-spacing:.32em;
+    text-transform:uppercase;
+  }
+
+  h3.altbolum{
+    font-size:1.55rem;
+    line-height:1.4;
+    color:var(--navy);
+    margin:60px 0 20px;
+    padding-bottom:12px;
+    border-bottom:3px solid var(--rule);
+    font-weight:700;
+  }
+  h3.altbolum .no{
+    display:inline-block;
+    min-width:38px;
+    height:38px;
+    line-height:38px;
+    text-align:center;
+    background:var(--navy-soft);
+    color:#fff;
+    border-radius:50%;
+    font-size:1rem;
+    margin-right:13px;
+    vertical-align:3px;
+  }
+
+  p{margin:0 0 17px;}
+
+  h4.kisim{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:1.2rem;
+    color:var(--navy-soft);
+    margin:34px 0 12px;
+    font-weight:700;
+  }
+  h4.kisim .no{
+    flex:0 0 auto;
+    width:28px;
+    height:28px;
+    line-height:25px;
+    text-align:center;
+    border-radius:50%;
+    border:2px solid var(--navy-soft);
+    background:var(--card);
+    font-size:.82rem;
+  }
+  .kisim-govde{
+    border-left:2px solid var(--rule);
+    margin-left:13px;
+    padding-left:27px;
+  }
+
+  .delil{
+    display:grid;
+    grid-template-columns:34px 1fr;
+    gap:0 18px;
+    margin:30px 0;
+    padding-bottom:8px;
+    border-bottom:1px dotted var(--rule);
+  }
+  .delil:last-of-type{border-bottom:none;}
+  .delil > .no{
+    width:34px;
+    height:34px;
+    line-height:34px;
+    text-align:center;
+    border-radius:50%;
+    background:var(--navy);
+    color:#fff;
+    font-size:.88rem;
+    font-weight:700;
+    margin-top:2px;
+  }
+  .delil > .govde > .blok:first-child{margin-top:0;}
+  .delil-etiket{
+    font-size:.8rem;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    font-weight:700;
+    color:var(--navy);
+    margin:6px 0 12px;
+  }
+  .delil > .govde > .delil-etiket + .blok{margin-top:0;}
+
+  .ikaz{
+    background:var(--card);
+    border:1px solid var(--rule);
+    border-left:5px solid var(--red);
+    border-radius:4px;
+    padding:20px 26px 6px;
+    margin:28px 0;
+  }
+  .ikaz .ikaz-etiket{
+    display:block;
+    font-size:.8rem;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    font-weight:700;
+    color:var(--red);
+    margin-bottom:10px;
+  }
+  .ikaz ol.sayili{margin:10px 0 14px;}
+  ol.sayili li p.alt-tanim{margin:10px 0 0;padding-left:14px;border-left:2px solid var(--rule);}
+  ol.sayili > li > p{margin:12px 0 0;}
+  ol.sayili li .blok{margin:16px 0 8px;}
+  ul.madde li .blok{margin:14px 0 8px;}
+  ol.sayili > li ul.madde{margin:12px 0 4px;}
+  h4.kisim .baslik-alt{font-weight:400;color:var(--ink);}
+  h4.kisim .lafz-ar{font-family:"Scheherazade New",serif;font-weight:700;font-size:1.08em;line-height:1;color:var(--bordo);margin-left:8px;white-space:nowrap;}
+  .ar-ic{font-family:"Scheherazade New",serif;font-size:1.25em;line-height:1;unicode-bidi:isolate;display:inline-block;white-space:nowrap;}
+  .lafz{margin:22px 0;text-align:center;}
+  .lafz .ar-buyuk{display:block;font-family:"Scheherazade New",serif;font-size:1.7rem;line-height:1.9;color:var(--bordo);}
+  .lafz .lafz-tr{display:block;margin-top:2px;color:var(--ink-soft);}
+  .bolum-baslik{
+    margin:60px 0 28px;
+    padding:15px 18px;
+    text-align:center;
+    font-size:1.3rem;
+    font-weight:700;
+    line-height:1.4;
+    color:var(--navy);
+    background:var(--card);
+    border-top:2px solid var(--navy-soft);
+    border-bottom:2px solid var(--navy-soft);
+  }
+  .notkutu{background:var(--card);border:1px solid var(--rule);border-left:5px solid var(--navy-soft);border-radius:3px;padding:22px 24px 6px;margin:32px 0;}
+  .notkutu .not-etiket{display:block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--navy-soft);margin-bottom:12px;}
+  ul.ikili{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:9px 30px;list-style:none;margin:26px 0;padding:0;}
+  ul.ikili li{position:relative;padding-left:18px;line-height:1.7;}
+  ul.ikili li::before{content:"";position:absolute;left:0;top:11px;width:6px;height:6px;background:var(--navy-soft);transform:rotate(45deg);}
+
+  /* ---------- VURGU ---------- */
+  .vurgu{
+    font-size:1.24rem;
+    line-height:1.7;
+    color:var(--navy);
+    font-weight:600;
+    border-left:4px solid var(--navy-soft);
+    padding:6px 0 6px 20px;
+    margin:30px 0;
+  }
+  .vurgu-buyuk{
+    font-size:1.42rem;
+    line-height:1.6;
+    text-align:center;
+    color:var(--navy);
+    font-weight:700;
+    margin:38px 0;
+    padding:26px 22px;
+    background:var(--card);
+    border-top:2px solid var(--navy-soft);
+    border-bottom:2px solid var(--navy-soft);
+  }
+  strong{color:var(--navy);font-weight:700;}
+  .sav{font-family:"Scheherazade New",serif;font-size:1.2em;line-height:1;font-weight:400;}
+
+  /* ---------- ALINTI BLOKLARI ---------- */
+  .blok{
+    border-radius:4px;
+    padding:22px 26px;
+    margin:26px 0;
+    border-left-width:5px;
+    border-left-style:solid;
+  }
+  .blok .ar{
+    font-family:"Scheherazade New",serif;
+    font-size:1.75rem;
+    line-height:2.05;
+    direction:rtl;
+    text-align:right;
+    margin-bottom:14px;
+  }
+  .blok .tr{margin:0 0 12px;}
+  .blok .kaynak{
+    font-size:.9rem;
+    color:var(--ink-soft);
+    font-style:italic;
+    margin:0;
+    padding-top:10px;
+    border-top:1px dotted currentColor;
+  }
+  .blok .soyleyen{
+    display:block;
+    font-size:.79rem;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    font-weight:600;
+    margin-bottom:13px;
+  }
+
+  .ayet{background:var(--green-bg);border-left-color:var(--green-edge);}
+  .ayet .ar,.ayet .soyleyen{color:var(--green);}
+
+  .alim{background:var(--amber-bg);border-left-color:var(--amber-edge);}
+  .alim .ar,.alim .soyleyen{color:var(--amber);}
+
+  .hadis{background:var(--blue-bg);border-left-color:var(--blue-edge);}
+  .hadis .ar,.hadis .soyleyen{color:var(--blue);}
+
+  /* ---------- LİSTELER ---------- */
+  ul.madde{
+    list-style:none;
+    padding:0;
+    margin:20px 0;
+  }
+  ul.madde li{
+    position:relative;
+    padding:7px 0 7px 26px;
+  }
+  ul.madde li::before{
+    content:"◆";
+    position:absolute;
+    left:2px;
+    color:var(--navy-soft);
+    font-size:.68rem;
+    top:12px;
+  }
+
+  ul.madde.yildiz{margin:22px 0;}
+  ul.madde.yildiz > li{padding:10px 0 10px 28px;}
+  ul.madde.yildiz > li::before{
+    content:"✦";
+    left:0;
+    color:var(--amber);
+    font-size:.85rem;
+    top:9px;
+  }
+  ul.madde.yildiz > li + li{border-top:1px solid var(--rule);}
+  ul.madde.yildiz > li .notkutu{margin:14px 0 4px;}
+
+  ol.sayili{
+    list-style:none;
+    counter-reset:sira;
+    padding:0;
+    margin:22px 0;
+  }
+  ol.sayili > li{
+    counter-increment:sira;
+    position:relative;
+    padding:10px 0 10px 46px;
+    border-bottom:1px dotted var(--rule);
+  }
+  ol.sayili > li:last-child{border-bottom:none;}
+  ol.sayili > li::before{
+    content:counter(sira);
+    position:absolute;
+    left:0;
+    top:13px;
+    width:30px;
+    height:30px;
+    line-height:27px;
+    text-align:center;
+    border-radius:50%;
+    border:2px solid var(--navy-soft);
+    color:var(--navy-soft);
+    background:var(--card);
+    font-size:.84rem;
+    font-weight:700;
+  }
+
+  /* ---------- ÖZET ---------- */
+  .ozet{
+    background:var(--card);
+    border:1px solid var(--rule);
+    border-top:4px solid var(--navy);
+    border-radius:4px;
+    padding:26px 30px;
+    margin-top:34px;
+  }
+  .ozet h4{
+    margin:0 0 16px;
+    color:var(--navy);
+    font-size:1.06rem;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+  }
+  .ozet ul{margin:0;padding-left:22px;}
+  .ozet li{margin-bottom:11px;}
+  .ozet li:last-child{margin-bottom:0;}
+
+  .ayirac{
+    text-align:center;
+    color:var(--rule);
+    letter-spacing:.5em;
+    margin:38px 0;
+    font-size:.8rem;
+  }
+
+  footer{
+    margin-top:70px;
+    padding-top:26px;
+    border-top:3px double var(--rule);
+    text-align:center;
+    color:#d54220;
+    font-size:.9rem;
+  }
+  footer .marka{
+    font-size:1rem;
+    color:#d54220;
+    font-weight:600;
+    letter-spacing:.1em;
+    margin-bottom:6px;
+  }
+
+  @media (max-width:620px){
+    body{font-size:16.5px;}
+    .sayfa{padding:0 16px 60px;}
+    header.kapak h1{font-size:2.8rem;}
+    .besmele{font-size:2rem;}
+    .nakid-baslik h2{font-size:1.16rem;}
+    h3.altbolum{font-size:1.3rem;margin:48px 0 16px;}
+    h3.altbolum .no{min-width:32px;height:32px;line-height:32px;font-size:.9rem;}
+    .metin{padding:22px 18px 20px;}
+    .metin .ar{font-size:1.65rem;line-height:2;}
+    .blok{padding:18px 18px;}
+    .ikaz{padding:18px 18px 4px;}
+    .kisim-govde{margin-left:0;padding-left:14px;}
+    .delil{grid-template-columns:28px 1fr;gap:0 10px;}
+    .delil > .no{width:28px;height:28px;line-height:28px;font-size:.8rem;}
+    .blok .ar{font-size:1.5rem;line-height:1.95;}
+    .vurgu-buyuk{font-size:1.18rem;padding:20px 16px;}
+    .vurgu{font-size:1.1rem;}
+  }
+
+  @media print{
+    @page{margin:18mm 16mm;}
+    body{background:#fff;font-size:11.5pt;}
+    .sayfa{max-width:none;padding:0;}
+    section.nakid{page-break-before:always;}
+    section.nakid:first-of-type{page-break-before:auto;}
+    .ayirac{display:none;}
+    header.kapak{
+      min-height:238mm;
+      page-break-after:always;
+      margin-bottom:0;
+    }
+    header.kapak h1{font-size:54pt;}
+    .besmele{font-size:26pt;}
+    section.nakid{page-break-inside:auto;}
+    .nakid-baslik{page-break-after:avoid;background:var(--navy) !important;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .metin,.blok,.ozet,.vurgu-buyuk{page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    h3.altbolum,.serh-ayrac{page-break-after:avoid;}
+  }
+  .kaynak a{color:inherit;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;}
+  .kaynak a:hover{text-decoration-style:solid;}
+</style>
+<style>.sayfa > section.nakid:first-of-type{margin-top:32px;}</style>
+</head>
+<body>
+<div class="sayfa">
+
+<!-- ================= BÂB ================= -->
+<section class="nakid">
+  <div class="nakid-baslik">
+    <span class="etiket">Kitâbu't-Tevhîd</span>
+    <h2>Bâbu kavlillâhi teâlâ: Efe eminû mekrallâhi…</h2>
+  </div>
+
+  <!-- ---------- METİN ---------- -->
+  <div class="metin">
+    <div class="metin-etiket"><span class="rozet">Bâb</span>Müellif rahimehullah dedi ki</div>
+    <p class="ar">«بَابُ قَوْلِ اللَّهِ تَعَالَى: ﴿أَفَأَمِنُوا مَكْرَ اللَّهِ ۚ فَلَا يَأْمَنُ مَكْرَ اللَّهِ إِلَّا الْقَوْمُ الْخَاسِرُونَ﴾ [الأعراف: ٩٩]، وَقَوْلِهِ: ﴿وَمَنْ يَقْنَطُ مِنْ رَحْمَةِ رَبِّهِ إِلَّا الضَّالُّونَ﴾ [الحجر: ٥٦]»</p>
+    <p class="tr">Allah Teâlâ'nın "Yoksa Allah'ın mekrinden emin mi oldular? Oysa Allah'ın mekrinden ancak hüsrana uğrayan topluluk emin olur." (A'râf, 99) ve "Rabbinin rahmetinden sapkınlardan başka kim ümit keser?" (Hicr, 56) buyrukları hakkında bâb.</p>
+  </div>
+
+  <!-- ---------- ŞERH ---------- -->
+  <div class="serh-ayrac"><span>Şerh</span></div>
+
+  <div class="bolum-baslik">Bâb için önsöz</div>
+
+
+  <h3 class="altbolum"><span class="no">1</span>Müellif bu bâbda iki hususun hükmünden bahsediyor</h3>
+
+  <ol class="sayili">
+    <li>Allah'ın mekrinden emin olmak.</li>
+    <li>Allah'ın rahmetinden ümit kesmek. (Kunût)</li>
+  </ol>
+
+  <div class="vurgu">Bu ikisi de haramdır, kalbin masiyetlerindendir ve tevhidin kemaline zıttır. Dolayısıyla Allah'ın mekrinden emin olan veya Allah'ın rahmetinden ümit kesen kişi haram işlemiş olur.</div>
+
+  <div class="notkutu"><span class="not-etiket">Not</span>
+    <p>Mekr, Türkçede "tuzak" anlamına geldiği için bundan sonra "tuzak" kelimesini kullanacağız.</p>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">2</span>Mekr manası</h3>
+
+  <p>İbn Useymîn rahimehullah şöyle demiştir:</p>
+
+  <div class="blok alim">
+    <span class="soyleyen">İbn Useymîn rahimehullah (v. 1421)</span>
+    <p class="ar">«الْمَكْرُ هُوَ التَّوَصُّلُ إِلَى الْإِيقَاعِ بِالْخَصْمِ مِنْ حَيْثُ لَا يَشْعُرُ»</p>
+    <p class="tr">"Mekr, karşı tarafı farkında olmadığı bir şekilde tuzağa düşürmektir."</p>
+    <p class="kaynak">📚 <a href="https://shamela.ws/book/7339/673" target="_blank" rel="noopener">İbn Useymîn, el-Kavlu'l-Mufîd alâ Kitâbi't-Tevhîd, 2/101.</a></p>
+  </div>
+
+  <p><em>Hulâsatu't-Tefrîd fî Şerhi Kitâbi't-Tevhîd</em> adlı eserde şöyle geçmektedir:</p>
+
+  <div class="blok alim">
+    <span class="soyleyen">Hulâsatu't-Tefrîd fî Şerhi Kitâbi't-Tevhîd</span>
+    <p class="ar">«إِيصَالُ الضَّرَرِ بِمَنْ يُرِيدُ إِيصَالَهُ بِهِ مِنْ حَيْثُ لَا يَحْتَسِبُ أَوْ لَا يَشْعُرُ، أَوْ يَأْتِيهِ مِنْ حَيْثُ يَأْمَنُ»</p>
+    <p class="tr">"Zarar verilmek istenen kişiye, hiç beklemediği, farkında olmadığı veya kendisini güvende hissettiği bir yönden zarar ulaştırmaktır."</p>
+    <p class="kaynak">📚 Hulâsatu't-Tefrîd fî Şerhi Kitâbi't-Tevhîd.</p>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">3</span>Bâbın Kitâbu't-Tevhîd ile münasebeti</h3>
+
+  <p>İki yönden münasebeti vardır:</p>
+
+  <ol class="sayili">
+    <li>Allah'ın tuzağından emin olmak ve rahmetinden ümit kesmek, büyük günahlardandır. Bunlar tevhidin kemaline aykırıdır ve kalbin afetlerindendir.</li>
+    <li>Mümine vacip olan, havf ve recâyı kalbinde bir arada bulundurmasıdır. Tıpkı bir kuşun iki kanadı gibi, müminin de havf ve recâya dengeli bir şekilde ihtiyacı vardır. Bu da tevhiddendir.</li>
+  </ol>
+
+
+  <h3 class="altbolum"><span class="no">4</span>Bu bâbın önceki bâblarla münasebeti</h3>
+
+  <p class="alt-tanim">(Önceki bâblar: Muhabbet, Havf ve Tevekkül)</p>
+
+  <p>Şeyh, bu bâbda mekr ve kunûttan bahsetmiştir. Kişi, muhabbetinden dolayı Allah'ın tuzağından emin olmasın ve havfından dolayı Allah'ın rahmetinden ümit kesmesin diye.</p>
+
+
+  <h3 class="altbolum"><span class="no">5</span>Bazı âlimler, mekr bâbının havf bâbından sonra getirilmesinin daha uygun olacağını söylemişlerdir</h3>
+
+  <p>Çünkü ikisi arasında güçlü bir bağlantı vardır:</p>
+
+  <ol class="sayili">
+    <li>Şeriata uygun olmayan korku, Allah'ın rahmetinden ümit kesmeye yol açar.</li>
+    <li>Korkusuzluk, Allah'ın tuzağından emin olmaya yol açar.</li>
+  </ol>
+
+
+  <h3 class="altbolum"><span class="no">6</span>Bazı meseleler</h3>
+
+  <h4 class="kisim"><span class="no">1</span><span>Birinci mesele <span class="baslik-alt">&mdash; Mekrullah (Allah'ın tuzağı) ne demektir?</span></span></h4>
+  <div class="kisim-govde">
+    <p>Bu konuda iki tefsir vardır:</p>
+
+    <ol class="sayili">
+      <li>Allah'ın düşmanlarını ummadıkları bir yerden helâk etmesi ve onları kahretmesidir. Çünkü onlar, Allah'a ve müminlere tuzak kurdukları için bunu hak etmişlerdir.
+        <p class="alt-tanim">(Eş'arîler ve Mâtürîdîler bu sıfatı ispat etmezler.)</p>
+      </li>
+      <li>Allah'ın âsi kullarına nimetler vererek onları adım adım tuzağa düşürmesi ve kahretmesidir. Bu tefsir doğrudur ancak daha hususi bir manayı ifade eder.</li>
+    </ol>
+
+    <p>Eş'arîler ve Mâtürîdîler, birinci tefsiri Allah'ın bir sıfatını ispat ettiği için kabul etmezler. Ancak ikinci tefsiri, yaratılmış bir neticeyi ifade ettiği için kabul ederler. Onların maksadı ise Allah'ın mekr sıfatını nefyetmektir.</p>
+
+    <p>Bir toplum masiyet içindeyken onlara Allah tarafından nimetler veriliyorsa o zaman korkmaları gerekir. Bizlerin bu duayı çokça yapmamız gerekir:</p>
+
+    <div class="blok hadis">
+      <span class="soyleyen">Resûlullah ﷺ secdede şöyle dua etmiştir</span>
+      <p class="ar">«اللَّهُمَّ إِنِّي أَعُوذُ بِرِضَاكَ مِنْ سَخَطِكَ، وَبِمُعَافَاتِكَ مِنْ عُقُوبَتِكَ، وَأَعُوذُ بِكَ مِنْكَ، لَا أُحْصِي ثَنَاءً عَلَيْكَ، أَنْتَ كَمَا أَثْنَيْتَ عَلَى نَفْسِكَ»</p>
+      <p class="tr">"Allah'ım! Gazabından rızana, cezandan affına ve afiyet vermene sığınırım. Senden yine Sana sığınırım. Sana hakkıyla senâ etmeye gücüm yetmez. Sen, kendini övdüğün gibisin."</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/1727/1037" target="_blank" rel="noopener">Muslim, 486.</a> Âişe radıyallâhu anhâ rivayet etmiştir.</p>
+    </div>
+
+    <p>Bu duada özellikle <span class="ar-ic" dir="rtl">«وَأَعُوذُ بِكَ مِنْكَ»</span> (Senden Sana sığınırım) ifadesi, Allah'ın gazabından ve cezasından yine Allah'a sığınmayı ifade eder.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>İkinci mesele <span class="baslik-alt">&mdash; Allah'ın mekri çeşitli şekillerde olabilir</span></span></h4>
+  <div class="kisim-govde">
+    <div class="notkutu"><span class="not-etiket">Daha fazla bilgi için bkz.</span>
+      <ul class="madde">
+        <li>İbnu'l-Kayyim rahimehullah, el-Fevâid, s. 239-240 (1, 2, 3 ve 4. maddeler).</li>
+        <li><a href="https://shamela.ws/book/21537/1846" target="_blank" rel="noopener">İbn Bâz rahimehullah, Mecmû'u Fetâvâ ve Makâlât, 4/366</a> (5. madde).</li>
+        <li>İbn Useymîn rahimehullah, Şerhu Kitâbi't-Tevhîd, 33. ders (5. madde).</li>
+      </ul>
+    </div>
+
+    <p>Bunları bilmek ve bunlardan sakınmak gerekir.</p>
+
+    <ol class="sayili">
+      <li>Allah'ın, kullarının işledikleri günahların cezasını geciktirmesi, bundan dolayı kulun gurura kapılıp günahlara alışması ve daha sonra hiç beklemediği bir anda azaba uğraması.</li>
+      <li>Allah'ın, kulun kendisinde farkında olmadığı günahları ve kusurları bilmesi ve bundan dolayı kulun hiç beklemediği bir yerden Allah'ın tuzağına uğraması.</li>
+      <li>Allah'ın, kulunu sabır gösteremeyeceği bir işle imtihan etmesi ve kişinin bu imtihan sebebiyle fitneye düşmesi. Bu da Allah'ın mekrindendir.</li>
+      <li>Kulun Allah'ı unutması, O'nu zikretmeyi ve O'na itaat etmeyi terk etmesi. Bunun üzerine Allah'ın da onu kendi hâline bırakması ve kişinin fitnelere maruz kalması. Bu da Allah'ın mekrindendir.</li>
+      <li>Allah'ın, kulları âsi olmalarına rağmen onlara nimetler, sıhhat ve güç vermesi ve bu nimetlerle onları farkında olmadan adım adım azaba yaklaştırması. Buna istidrâc denilir.
+        <div class="blok hadis">
+          <span class="soyleyen">Ukbe bin Âmir radıyallâhu anh'tan rivayet edildiğine göre Resûlullah ﷺ şöyle buyurmuştur</span>
+          <p class="ar">«إِذَا رَأَيْتَ اللَّهَ يُعْطِي الْعَبْدَ مِنَ الدُّنْيَا عَلَى مَعَاصِيهِ مَا يُحِبُّ، فَإِنَّمَا هُوَ اسْتِدْرَاجٌ»</p>
+          <p class="tr">"Allah'ın, günah işlemeye devam eden bir kula dünyada sevdiği şeyleri verdiğini gördüğünde bil ki bu ancak istidrâcdır."</p>
+          <p class="tr">Ardından Resûlullah ﷺ şu âyeti okumuştur:</p>
+          <p class="ar">﴿فَلَمَّا نَسُوا مَا ذُكِّرُوا بِهِ فَتَحْنَا عَلَيْهِمْ أَبْوَابَ كُلِّ شَيْءٍ حَتَّىٰ إِذَا فَرِحُوا بِمَا أُوتُوا أَخَذْنَاهُمْ بَغْتَةً فَإِذَا هُمْ مُبْلِسُونَ﴾</p>
+          <p class="tr">"Kendilerine yapılan uyarıları unuttuklarında, onlara her şeyin kapılarını açtık. Nihayet kendilerine verilenlerle sevinip şımardıkları sırada onları ansızın yakaladık. Birdenbire bütün ümitlerini kaybettiler." (En'âm, 44)</p>
+          <p class="kaynak">📚 <a href="https://shamela.ws/book/25794/13846" target="_blank" rel="noopener">Ahmed bin Hanbel, el-Musned, 17311.</a> <a href="https://shamela.ws/book/9442/768" target="_blank" rel="noopener">el-Elbânî, es-Silsiletu's-Sahîha, 413.</a></p>
+        </div>
+
+        <p>İbn Abbâs radıyallâhu anhumâ, Allah'ın şu âyetini tefsir ederken:</p>
+        <div class="blok ayet">
+          <span class="soyleyen">Âl-i İmrân Sûresi, 54. âyet</span>
+          <p class="ar">﴿وَمَكَرُوا وَمَكَرَ اللَّهُ ۖ وَاللَّهُ خَيْرُ الْمَاكِرِينَ﴾</p>
+          <p class="tr">"Onlar tuzak kurdular, Allah da tuzak kurdu. Allah, tuzak kuranların en hayırlısıdır."</p>
+          <p class="kaynak">📚 Âl-i İmrân, 54.</p>
+        </div>
+        <p>Şöyle dediği rivayet edilmiştir:</p>
+        <div class="blok alim">
+          <span class="soyleyen">İbn Abbâs radıyallâhu anhumâ</span>
+          <p class="ar">«كُلَّمَا أَحْدَثُوا خَطِيئَةً جَدَّدْنَا لَهُمْ نِعْمَةً»</p>
+          <p class="tr">"Onlar her yeni günah işlediklerinde, biz onlara yeni bir nimet verdik."</p>
+          <p class="kaynak">📚 <a href="https://shamela.ws/book/20855/1441" target="_blank" rel="noopener">el-Kurtubî, el-Câmi' li-Ahkâmi'l-Kur'ân, 4/98 (Âl-i İmrân, 54. âyetin tefsiri).</a></p>
+        </div>
+      </li>
+    </ol>
+  </div>
+
+  <h4 class="kisim"><span class="no">3</span><span>Üçüncü mesele <span class="baslik-alt">&mdash; İbnu'l-Kayyim'in sözü: Allah'tan korkma bakımından insanlar iki kısımdır</span></span></h4>
+  <div class="kisim-govde">
+    <p>İbnu'l-Kayyim rahimehullah, <em>Tarîku'l-Hicreteyn ve Bâbu's-Sa'âdeteyn</em> adlı kitabında Allah'tan korkma bakımından insanları iki kısma ayırmıştır. Şöyle demiştir:</p>
+
+    <div class="blok alim">
+      <span class="soyleyen">İbnu'l-Kayyim rahimehullah (v. 751)</span>
+      <p class="ar">«فَإِنَّ الْعَبْدَ إِمَّا أَنْ يَكُونَ مُسْتَقِيمًا أَوْ مَائِلًا عَنِ الِاسْتِقَامَةِ»</p>
+      <p class="tr">"Kul ya istikamet üzerindedir ya da istikametten sapmıştır."</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/251/702" target="_blank" rel="noopener">İbnu'l-Kayyim, Tarîku'l-Hicreteyn ve Bâbu's-Sa'âdeteyn, 2/616-617.</a></p>
+    </div>
+
+    <ol class="sayili">
+      <li><strong>İstikametten sapmış olan kişi</strong>
+        <p>Bu kişinin korkusu, istikametten sapması sebebiyle cezalandırılma korkusudur. İman, bu korku olmadan sahih olmaz. Bu korku üç şeyden kaynaklanır:</p>
+        <ul class="madde">
+          <li>İşlediği günahı ve onun çirkinliğini bilmesi.</li>
+          <li>Allah'ın günahlara karşı ceza vaat ettiğini tasdik etmesi.</li>
+          <li>Günah işledikten sonra tövbe etmesine engel olunabileceğini ve tövbe fırsatını kaybedebileceğini bilmesi.</li>
+        </ul>
+        <p>Bu üç husus ne kadar kuvvetli olursa korkusu da o kadar kuvvetli olur.</p>
+      </li>
+      <li><strong>İstikamet üzerinde olan kişi</strong>
+        <p>İbnu'l-Kayyim şöyle demiştir:</p>
+        <div class="blok alim">
+          <span class="soyleyen">İbnu'l-Kayyim rahimehullah (v. 751)</span>
+          <p class="ar">«وَأَمَّا إِنْ كَانَ مُسْتَقِيمًا مَعَ اللَّهِ فَخَوْفُهُ يَكُونُ مَعَ جَرَيَانِ الْأَنْفَاسِ»</p>
+          <p class="tr">"Allah'a karşı istikamet üzere olan kişinin korkusu ise her nefesiyle birlikte devam eder."</p>
+          <p class="kaynak">📚 <a href="https://shamela.ws/book/251/702" target="_blank" rel="noopener">İbnu'l-Kayyim, Tarîku'l-Hicreteyn ve Bâbu's-Sa'âdeteyn, 2/616-617.</a></p>
+        </div>
+        <p>Çünkü o, kalpleri çevirenin Allah olduğunu bilir. Kalpler Rahmân'ın iki parmağı arasındadır. Allah dilerse kalbi istikamet üzere sabit kılar, dilerse saptırır.</p>
+        <p>Bu yüzden istikamet üzere olan kişi de her zaman korku taşır. Çünkü kalbinin gelecekte hangi hâl üzere olacağını bilemez.</p>
+      </li>
+    </ol>
+
+    <div class="ozet">
+      <p>İbnu'l-Kayyim, birinci korkunun Allah'ın vaat ve tehditlerini bilmekten, ikinci korkunun ise Allah'ın kudretini, izzetini, azametini ve kalpleri dilediği gibi çevirdiğini bilmekten kaynaklandığını açıklar.</p>
+    </div>
+  </div>
+
+
+  <div class="bolum-baslik">A'râf, 99</div>
+
+  <div class="blok ayet">
+    <span class="soyleyen">A'râf Sûresi, 99. âyet</span>
+    <p class="ar">﴿أَفَأَمِنُوا مَكْرَ اللَّهِ ۚ فَلَا يَأْمَنُ مَكْرَ اللَّهِ إِلَّا الْقَوْمُ الْخَاسِرُونَ﴾</p>
+    <p class="tr">"Yoksa Allah'ın mekrinden emin mi oldular? Oysa Allah'ın mekrinden ancak hüsrana uğrayan topluluk emin olur."</p>
+    <p class="kaynak">📚 A'râf, 99.</p>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">1</span>Âyetin genel manası</h3>
+
+  <p>Allah, bu âyette beldelerin halkına hitap ediyor. Onlar Allah'ın hükümlerini yerine getirmediler ve Allah'tan korkmadılar. Ancak buna rağmen Allah onlara nimetler verdi. Ardından Allah onlara şöyle buyurdu:</p>
+
+  <div class="vurgu">"Ey beldelerin halkı! Gece uyurken veya gündüz eğlenirken azabımızın size gelmesinden emin mi oldunuz? Yoksa Allah'ın tuzağından emin mi oldunuz? Oysa Allah'ın tuzağından ancak hüsrana uğrayan topluluk emin olur." (A'râf, 97-99)</div>
+
+  <div class="notkutu"><span class="not-etiket">Not</span>
+    <p>Âyette geçen "beldelerin halkı" <span class="ar-ic" dir="rtl">(أَهْلُ الْقُرَى)</span> ifadesiyle, peygamberlerini yalanlayan geçmiş kavimler kastedilmektedir. Bunlar arasında Nuh, Hûd, Sâlih, Lût ve Şuayb aleyhimesselâmın kavimleri bulunmaktadır. Ancak âyetteki uyarı yalnızca bu kavimlerle sınırlı değildir. Allah'ın tuzağından emin olan herkesi kapsar.</p>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">2</span>Âyetin Kitâbu't-Tevhîd ile münasebeti</h3>
+
+  <p>Kim Allah'ın tuzağından emin olursa, tevhidinin kemalini ortadan kaldırmış olur.</p>
+
+  <div class="notkutu"><span class="not-etiket">Not</span>
+    <p>Müslüman bir kişinin bu günaha düşmesi, tevhidinin aslını ortadan kaldırmaz. Çünkü Müslümanlar, imanlarının zayıflığından ve işledikleri günahlardan dolayı bu duruma düşebilirler. Bu yüzden Allah'ın tuzağından emin olmak, asıl olarak küçük küfürdür. Ancak duruma göre büyük küfre kadar varabilir.</p>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">3</span>Âyetin bâbla münasebeti</h3>
+
+  <p>Allah'ın tuzağından emin olmamak, Allah'tan ve O'nun tuzağından korkmak vaciptir.</p>
+
+
+  <h3 class="altbolum"><span class="no">4</span>Âyetin detaylı manası</h3>
+
+  <h4 class="kisim"><span class="no">1</span><span>Efe eminû <span class="lafz-ar" dir="rtl">أَفَأَمِنُوا</span></span></h4>
+  <div class="kisim-govde">
+    <ul class="madde">
+      <li>Buradaki hemze, istifhâm-ı inkârî hemzesidir. Allah burada onların bu tutumunu inkâr etmektedir.</li>
+      <li>Allah, kendisine isyan eden beldelerin halkının bu güvenini inkâr etmektedir.</li>
+      <li>Yani Allah şöyle demektedir: Allah sizlere nice nimetler verdi, fakat siz O'na itaat etmiyorsunuz.</li>
+      <li>Bu nimetler istidrâc olabilir. İmam Ahmed rahimehullah'a insanların kendisi için çokça dua ettikleri söylendiğinde, bunun istidrâc olmasından korktuğunu ifade etmiştir. Ebû Bekir el-Merrûzî şöyle demiştir:
+        <div class="blok alim">
+          <span class="soyleyen">Ebû Bekir el-Merrûzî rahimehullah</span>
+          <p class="ar">«قُلْتُ لِأَبِي عَبْدِ اللَّهِ: مَا أَكْثَرَ الدَّاعِيَ لَكَ! قَالَ: أَخَافُ أَنْ يَكُونَ هَذَا اسْتِدْرَاجًا، بِأَيِّ شَيْءٍ هَذَا؟»</p>
+          <p class="tr">"Ebû Abdullah'a (İmam Ahmed'e), 'Senin için dua edenler ne kadar da çok!' dedim. Bunun üzerine şöyle dedi: 'Bunun istidrâc olmasından korkuyorum. Ben ne yaptım da bunu hak ettim?'"</p>
+          <p class="kaynak">📚 <a href="https://shamela.ws/book/13250/200" target="_blank" rel="noopener">İbnu'l-Cevzî, Menâkıbu'l-İmâm Ahmed bin Hanbel, s. 201.</a></p>
+        </div>
+      </li>
+      <li>Allah'ın tuzağından emin olmayan kişi, kıyamet gününde emin olur.</li>
+      <li>Allah nimet verdiğinde, bu nimetlere karşı itaat ve ibadetle şükretmek gerekir.</li>
+    </ul>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>Mekrallâhi <span class="lafz-ar" dir="rtl">مَكْرَ اللَّهِ</span></span></h4>
+  <div class="kisim-govde">
+    <p>Yani Allah'ın, kendisine isyan eden kişiyi istidrâca uğratmasıdır.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">3</span><span>El-hâsirûn <span class="lafz-ar" dir="rtl">الْخَاسِرُونَ</span></span></h4>
+  <div class="kisim-govde">
+    <ul class="madde">
+      <li>Allah'ın tuzağından emin olanlar, "hâsirûn" (hüsrana uğrayanlar) sıfatıyla zikredilmiştir.</li>
+      <li>"El-hâsirûn" ifadesindeki elif ve lâm, istiğrak içindir <span class="ar-ic" dir="rtl">(أل الاستغراقية)</span>. Yani burada büyük veya küçük hüsran söz konusu olabilir:
+        <ol class="sayili">
+          <li><strong>Büyük hüsran:</strong> Allah'ın vaîdini yalanlayan, örneğin "Allah bana ceza veremez." diyen kişi gibi. Bu, dinden çıkaran büyük hüsrandır.</li>
+          <li><strong>Küçük hüsran:</strong> Gaflete düşmüş günahkâr bir Müslümanın, "Allah nasıl olsa beni affeder." diyerek Allah'ın tuzağından emin olması gibi.</li>
+        </ol>
+      </li>
+    </ul>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">5</span>Âyet ile ilgili meseleler</h3>
+
+  <h4 class="kisim"><span class="no">1</span><span>Birinci mesele <span class="baslik-alt">&mdash; Allah'ın tuzağından emin olmanın haram olması</span></span></h4>
+  <div class="kisim-govde">
+    <p>Allah'ın tuzağından emin olmak haramdır. Zikrettiğimiz âyet buna delildir.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>İkinci mesele <span class="baslik-alt">&mdash; Korku ibadeti hangi durumlarda ortaya çıkar?</span></span></h4>
+  <div class="kisim-govde">
+    <ol class="sayili">
+      <li>Kişi, günahlarının çokluğuna baktığında korkar.</li>
+      <li>Allah'ın ukubetinin şiddetini düşündüğünde korkar.</li>
+      <li>Allah'ın adaletini düşündüğünde korkar. Çünkü Allah, adaleti gereği günahkârları cezalandırır ve itaat edenleri mükâfatlandırır.</li>
+      <li>Taatleri yerine getirdiğinde, bunların kabul edilmemesinden korkar.</li>
+      <li>Günahlarından dolayı Allah'ın musibetleri ve ibtilâları üzerinden kaldırmamasından korkar.</li>
+    </ol>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">6</span>Âyetten çıkarılan faydalar</h3>
+
+  <ol class="sayili">
+    <li>Allah'ın tuzağından korkmak vaciptir.</li>
+    <li>Allah mekr sıfatıyla sıfatlanmıştır. Mekr bazen memduh (övülen), bazen de mezmum (yerilen) olur. Dolayısıyla mekr her zaman çirkin değildir.</li>
+    <li>Allah'a yalnızca muhabbetle ibadet eden zındıktır. Yalnızca havf ile ibadet eden Harûrî, yalnızca recâ ile ibadet eden ise Mürciîdir. Ancak Allah'a muhabbet, havf ve recâ ile birlikte ibadet eden kişi mümin ve muvahhiddir. (İbn Teymiyye bunu söylemiştir.)</li>
+    <li>Allah'ın tuzağından emin olmak, Allah'a karşı edepsizliktir ve büyük günahlardandır. Allah'ın tehditlerini yok saymaktır.</li>
+    <li>Allah'ın tuzağından emin olmak, helâke ve hüsrana uğramanın sebeplerindendir.</li>
+  </ol>
+
+
+  <div class="bolum-baslik">Hicr, 56</div>
+
+  <div class="blok ayet">
+    <span class="soyleyen">Hicr Sûresi, 56. âyet</span>
+    <p class="ar">﴿قَالَ وَمَنْ يَقْنَطُ مِنْ رَحْمَةِ رَبِّهِ إِلَّا الضَّالُّونَ﴾</p>
+    <p class="tr">"Dedi ki: Rabbinin rahmetinden sapkınlardan başka kim ümit keser?"</p>
+    <p class="kaynak">📚 Hicr, 56.</p>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">1</span>Âyetin genel manası</h3>
+
+  <ul class="madde">
+    <li>Allah'ın rahmetinden ve ihsanından yalnızca dalalete düşenler ümit keserler.</li>
+    <li>Bu âyet, İbrahim aleyhisselamın kıssasında geçmektedir. Melekler gelip ona İshak aleyhisselamın doğacağını müjdelediklerinde, İbrahim aleyhisselam yaşının ilerlediğini belirterek hayretini dile getirdi. Bunun üzerine melekler, Allah'ın rahmetinden ümit kesmemesini söylediler. İbrahim aleyhisselam ise Allah'ın rahmetinden ümit kesmediğini, çünkü O'nun rahmetinden ancak dalalete düşenlerin ümit keseceğini bildirdi.</li>
+  </ul>
+
+</section>
+
+<footer>
+  <div class="marka">İlim Dersleri</div>
+  <div>Kitâbu't-Tevhîd</div>
+</footer>
+
+</div>
+</body>
+</html>
