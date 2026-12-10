@@ -587,10 +587,62 @@
   .tanim .tr{margin:0;padding-top:14px;border-top:1px dotted var(--rule);font-size:1.12rem;line-height:1.7;font-weight:600;color:var(--navy);}
   @media (max-width:620px){.tanim{padding:18px 16px;}.tanim .ar{font-size:1.45rem;line-height:1.95;}.tanim .tr{font-size:1.02rem;}}
   @media print{.tanim{page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact;}}
+  /* ---------- İÇİNDEKİLER MENÜSÜ ---------- */
+  html{scroll-behavior:smooth;}
+  h3.altbolum{scroll-margin-top:24px;}
+  .menu{position:fixed;top:0;left:0;bottom:0;width:290px;background:var(--card);border-right:1px solid var(--rule);
+        overflow-y:auto;padding:26px 18px 40px;z-index:50;font-size:.86rem;line-height:1.5;}
+  .menu-baslik{font-weight:700;color:var(--bordo);letter-spacing:.04em;font-size:.95rem;margin:0 6px 14px;padding-bottom:10px;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;align-items:center;}
+  .menu-kapat{display:none;background:none;border:0;font-size:1.6rem;line-height:1;color:var(--ink-soft);cursor:pointer;padding:0 4px;}
+  .menu ol{list-style:none;margin:0;padding:0;}
+  .menu li{margin:0;}
+  .menu a{display:flex;gap:10px;align-items:flex-start;text-decoration:none;color:var(--ink);padding:8px 8px;border-radius:6px;}
+  .menu a:hover{background:var(--blue-bg);color:var(--navy);}
+  .menu a.aktif{background:var(--blue-bg);color:var(--navy);font-weight:600;}
+  .menu .m-no{flex:0 0 auto;min-width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:.75rem;
+              display:inline-flex;align-items:center;justify-content:center;margin-top:1px;font-weight:600;}
+  .menu-dugme{display:none;position:fixed;bottom:18px;right:18px;z-index:60;background:var(--navy);color:#fff;border:0;border-radius:999px;
+              padding:11px 18px;font:inherit;font-size:.95rem;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.22);cursor:pointer;}
+  .menu-perde{display:none;position:fixed;inset:0;background:rgba(20,26,34,.45);z-index:55;}
+  @media (min-width:1181px){ body{padding-left:290px;} }
+  @media (max-width:1180px){
+    .menu{top:auto;left:0;right:0;width:auto;max-height:78vh;border-right:0;border-top:1px solid var(--rule);
+          border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.18);transform:translateY(105%);transition:transform .25s ease;
+          padding:18px 14px calc(24px + env(safe-area-inset-bottom));font-size:.95rem;z-index:70;}
+    body.menu-acik .menu{transform:none;}
+    body.menu-acik .menu-perde{display:block;}
+    .menu-kapat{display:block;}
+    .menu-dugme{display:block;}
+    .menu a{padding:10px 8px;}
+  }
+  @media print{ .menu,.menu-dugme,.menu-perde{display:none !important;} body{padding-left:0 !important;} }
+  .menu .m-grup{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--bordo);margin:16px 8px 4px;line-height:1.5;}
+  .menu .m-grup:first-child{margin-top:4px;}
 </style>
 <style>.sayfa > section.nakid:first-of-type{margin-top:32px;}</style>
 </head>
 <body>
+<nav class="menu" aria-label="İçindekiler">
+  <div class="menu-baslik"><span>İçindekiler</span><button class="menu-kapat" aria-label="Kapat">×</button></div>
+  <div class="m-grup">Şerh</div>
+  <ol>
+      <li><a href="#b1-m1"><span class="m-no">1</span><span>Bu beyit neden bahsediyor?</span></a></li>
+      <li><a href="#b1-m2"><span class="m-no">2</span><span>Beytin detaylı manası</span></a></li>
+  </ol>
+  <div class="m-grup">Bu beyit ile ilgili meseleler</div>
+  <ol>
+      <li><a href="#b2-m1"><span class="m-no">1</span><span>Resûlullah'ın <span class="sav">ﷺ</span> sahâbeleri birbirine kardeş kılması</span></a></li>
+      <li><a href="#b2-m2"><span class="m-no">2</span><span>Bu kardeşliğin içeriği ve gerekleri nedir?</span></a></li>
+      <li><a href="#b2-m3"><span class="m-no">3</span><span>Bu kardeşlik ne zaman gerçekleşti?</span></a></li>
+      <li><a href="#b2-m4"><span class="m-no">4</span><span>İlk kardeşlikte sayıları ne kadardı?</span></a></li>
+      <li><a href="#b2-m5"><span class="m-no">5</span><span>Muhâcirler ile Ensâr arasında kardeşlik kurulmasının hikmeti neydi?</span></a></li>
+      <li><a href="#b2-m6"><span class="m-no">6</span><span>Bu kardeşliğe örnekler</span></a></li>
+      <li><a href="#b2-m7"><span class="m-no">7</span><span>Kardeşlik olayından sonra Medine Sahifesi</span></a></li>
+      <li><a href="#b2-m8"><span class="m-no">8</span><span>Resûlullah'ın <span class="sav">ﷺ</span> kardeş kıldığı sahâbelerden bazıları</span></a></li>
+  </ol>
+</nav>
+<div class="menu-perde"></div>
+<button class="menu-dugme">☰ İçindekiler</button>
 <div class="sayfa">
 
 <section class="nakid">
@@ -611,7 +663,7 @@
   <div class="serh-ayrac"><span>Şerh</span></div>
 
 
-  <h3 class="altbolum"><span class="no">1</span>Bu beyit neden bahsediyor?</h3>
+  <h3 class="altbolum" id="b1-m1"><span class="no">1</span>Bu beyit neden bahsediyor?</h3>
 
   <p>Bu beyit, Resûlullah'ın <span class="sav">ﷺ</span> Medine'ye hicret ettikten sonra Muhâcirler ile Ensâr arasında kardeşlik kurmasından (<span class="ar-ic" dir="rtl">الْمُؤَاخَاةُ بَيْنَ الْمُهَاجِرِينَ وَالْأَنْصَارِ</span>) bahsediyor.</p>
   <ul class="madde">
@@ -620,7 +672,7 @@
   </ul>
 
 
-  <h3 class="altbolum"><span class="no">2</span>Beytin detaylı manası</h3>
+  <h3 class="altbolum" id="b1-m2"><span class="no">2</span>Beytin detaylı manası</h3>
 
   <h4 class="kisim"><span class="no">1</span><span>Ve fîhi <span class="lafz-ar" dir="rtl">وَفِيهِ</span></span></h4>
   <div class="kisim-govde">
@@ -664,7 +716,7 @@
   <div class="bolum-baslik">Bu beyit ile ilgili meseleler</div>
 
 
-  <h3 class="altbolum"><span class="no">1</span>Resûlullah'ın <span class="sav">ﷺ</span> sahâbeleri birbirine kardeş kılması</h3>
+  <h3 class="altbolum" id="b2-m1"><span class="no">1</span>Resûlullah'ın <span class="sav">ﷺ</span> sahâbeleri birbirine kardeş kılması</h3>
 
   <p>İbnu'l-Kayyim rahimehullah, Zâdu'l-Meâd adlı eserinde Muhâcirler ile Ensâr arasındaki kardeşliğin Enes bin Mâlik radıyallahu anh'ın evinde gerçekleştirildiğini zikretmiştir:</p>
   <div class="lafz">
@@ -688,7 +740,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">2</span>Bu kardeşliğin içeriği ve gerekleri nedir?</h3>
+  <h3 class="altbolum" id="b2-m2"><span class="no">2</span>Bu kardeşliğin içeriği ve gerekleri nedir?</h3>
 
   <p>Kısaca:</p>
   <ul class="madde">
@@ -707,7 +759,7 @@
   <p>İbn Sa'd ve İbnu'l-Kayyim de bu mirasçılığın Bedir'e kadar devam ettiğini, sonra "Akrabalar, Allah'ın kitabında birbirlerine daha yakındır" âyetiyle neshedildiğini ve mirasın akrabalığa döndüğünü zikreder (<a href="https://shamela.ws/book/9351/233" target="_blank" rel="noopener">et-Tabakâtu'l-Kubrâ, 1/238</a>; <a href="https://shamela.ws/book/21713/962" target="_blank" rel="noopener">Zâdu'l-Meâd, 3/56-57</a>).</p>
 
 
-  <h3 class="altbolum"><span class="no">3</span>Bu kardeşlik ne zaman gerçekleşti?</h3>
+  <h3 class="altbolum" id="b2-m3"><span class="no">3</span>Bu kardeşlik ne zaman gerçekleşti?</h3>
 
   <p>Çoğu siyer âlimine göre Muhâcirler ile Ensâr arasındaki kardeşlik hicretin birinci yılında gerçekleşti. Ancak hangi ayda gerçekleştiği konusunda farklı görüşler vardır:</p>
 
@@ -761,7 +813,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">4</span>İlk kardeşlikte sayıları ne kadardı?</h3>
+  <h3 class="altbolum" id="b2-m4"><span class="no">4</span>İlk kardeşlikte sayıları ne kadardı?</h3>
 
   <p>Bu konuda farklı rivayetler vardır.</p>
 
@@ -805,7 +857,7 @@
   <div class="vurgu">Dolayısıyla 90, 100 ve 186 gibi farklı sayıların zikredilmesi mümkündür. Bunların hepsinin aynı anda yapılan tek bir kardeşlik merasimini ifade etmesi şart değildir.</div>
 
 
-  <h3 class="altbolum"><span class="no">5</span>Muhâcirler ile Ensâr arasında kardeşlik kurulmasının hikmeti neydi?</h3>
+  <h3 class="altbolum" id="b2-m5"><span class="no">5</span>Muhâcirler ile Ensâr arasında kardeşlik kurulmasının hikmeti neydi?</h3>
 
   <p>Suheylî rahimehullah, er-Ravdu'l-Unuf adlı eserinde bu kardeşliğin hikmetlerine işaret eder:</p>
   <div class="blok alim">
@@ -825,7 +877,7 @@
   </ol>
 
 
-  <h3 class="altbolum"><span class="no">6</span>Bu kardeşliğe örnekler</h3>
+  <h3 class="altbolum" id="b2-m6"><span class="no">6</span>Bu kardeşliğe örnekler</h3>
 
   <p>Ensâr, kardeşlik konusunda çok yüksek bir ahlak göstermiştir. Allah Teâlâ Ensâr hakkında şöyle buyurur:</p>
   <div class="blok ayet">
@@ -844,7 +896,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">7</span>Kardeşlik olayından sonra Medine Sahifesi</h3>
+  <h3 class="altbolum" id="b2-m7"><span class="no">7</span>Kardeşlik olayından sonra Medine Sahifesi</h3>
 
   <p>Kardeşlik olayından sonra Muvâda'atu'l-Medîne (<span class="ar-ic" dir="rtl">مُوَادَعَةُ الْمَدِينَةِ</span>) denilen Medine anlaşmasının yazdırıldığı zikredilmiştir.</p>
   <div class="blok alim">
@@ -879,7 +931,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">8</span>Resûlullah'ın <span class="sav">ﷺ</span> kardeş kıldığı sahâbelerden bazıları</h3>
+  <h3 class="altbolum" id="b2-m8"><span class="no">8</span>Resûlullah'ın <span class="sav">ﷺ</span> kardeş kıldığı sahâbelerden bazıları</h3>
 
   <p>İbn İshâk'ın zikrettiğine göre Resûlullah'ın <span class="sav">ﷺ</span> kardeş kıldığı sahâbelerden bazıları şunlardır (<a href="https://shamela.ws/book/23833/528" target="_blank" rel="noopener">İbn Hişâm, es-Sîretu'n-Nebeviyye, 1/505-507</a>):</p>
   <ol class="sayili">
@@ -900,5 +952,29 @@
 </section>
 
 </div>
+<script>
+(function(){
+  var b=document.body, perde=document.querySelector('.menu-perde');
+  function ac(){b.classList.add('menu-acik');}
+  function kapat(){b.classList.remove('menu-acik');}
+  document.querySelector('.menu-dugme').addEventListener('click',ac);
+  document.querySelector('.menu-kapat').addEventListener('click',kapat);
+  perde.addEventListener('click',kapat);
+  var linkler=[].slice.call(document.querySelectorAll('.menu a'));
+  linkler.forEach(function(a){a.addEventListener('click',kapat);});
+  var basliklar=linkler.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  function guncelle(){
+    var i=-1;
+    basliklar.forEach(function(h,k){ if(h.getBoundingClientRect().top<=window.innerHeight*0.3) i=k; });
+    linkler.forEach(function(a,k){a.classList.toggle('aktif',k===i);});
+    if(i>=0 && window.innerWidth>1180){
+      var a=linkler[i], m=document.querySelector('.menu'), r=a.getBoundingClientRect(), mr=m.getBoundingClientRect();
+      if(r.top<mr.top||r.bottom>mr.bottom) a.scrollIntoView({block:'nearest'});
+    }
+  }
+  window.addEventListener('scroll',guncelle,{passive:true});
+  guncelle();
+})();
+</script>
 </body>
 </html>

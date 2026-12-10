@@ -578,10 +578,63 @@
   .lafz + p.kaynak{font-size:.9rem;color:var(--ink-soft);font-style:italic;text-align:center;margin:-14px 0 30px;}
   ul.ikili li{padding-top:2px;padding-bottom:2px;}
   @media (max-width:620px){h4.kisim .lafz-ar,.ar-ic{white-space:normal;}}
+  /* ---------- İÇİNDEKİLER MENÜSÜ ---------- */
+  html{scroll-behavior:smooth;}
+  h3.altbolum{scroll-margin-top:24px;}
+  .menu{position:fixed;top:0;left:0;bottom:0;width:290px;background:var(--card);border-right:1px solid var(--rule);
+        overflow-y:auto;padding:26px 18px 40px;z-index:50;font-size:.86rem;line-height:1.5;}
+  .menu-baslik{font-weight:700;color:var(--bordo);letter-spacing:.04em;font-size:.95rem;margin:0 6px 14px;padding-bottom:10px;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;align-items:center;}
+  .menu-kapat{display:none;background:none;border:0;font-size:1.6rem;line-height:1;color:var(--ink-soft);cursor:pointer;padding:0 4px;}
+  .menu ol{list-style:none;margin:0;padding:0;}
+  .menu li{margin:0;}
+  .menu a{display:flex;gap:10px;align-items:flex-start;text-decoration:none;color:var(--ink);padding:8px 8px;border-radius:6px;}
+  .menu a:hover{background:var(--blue-bg);color:var(--navy);}
+  .menu a.aktif{background:var(--blue-bg);color:var(--navy);font-weight:600;}
+  .menu .m-no{flex:0 0 auto;min-width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:.75rem;
+              display:inline-flex;align-items:center;justify-content:center;margin-top:1px;font-weight:600;}
+  .menu-dugme{display:none;position:fixed;bottom:18px;right:18px;z-index:60;background:var(--navy);color:#fff;border:0;border-radius:999px;
+              padding:11px 18px;font:inherit;font-size:.95rem;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.22);cursor:pointer;}
+  .menu-perde{display:none;position:fixed;inset:0;background:rgba(20,26,34,.45);z-index:55;}
+  @media (min-width:1181px){ body{padding-left:290px;} }
+  @media (max-width:1180px){
+    .menu{top:auto;left:0;right:0;width:auto;max-height:78vh;border-right:0;border-top:1px solid var(--rule);
+          border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.18);transform:translateY(105%);transition:transform .25s ease;
+          padding:18px 14px calc(24px + env(safe-area-inset-bottom));font-size:.95rem;z-index:70;}
+    body.menu-acik .menu{transform:none;}
+    body.menu-acik .menu-perde{display:block;}
+    .menu-kapat{display:block;}
+    .menu-dugme{display:block;}
+    .menu a{padding:10px 8px;}
+  }
+  @media print{ .menu,.menu-dugme,.menu-perde{display:none !important;} body{padding-left:0 !important;} }
+  .menu .m-grup{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--bordo);margin:16px 8px 4px;line-height:1.5;}
+  .menu .m-grup:first-child{margin-top:4px;}
 </style>
 <style>.sayfa > section.nakid:first-of-type{margin-top:32px;}</style>
 </head>
 <body>
+<nav class="menu" aria-label="İçindekiler">
+  <div class="menu-baslik"><span>İçindekiler</span><button class="menu-kapat" aria-label="Kapat">×</button></div>
+  <div class="m-grup">Şerh</div>
+  <ol>
+      <li><a href="#b1-m1"><span class="m-no">1</span><span>Bu beyitte kaç hadise vardır?</span></a></li>
+      <li><a href="#b1-m2"><span class="m-no">2</span><span>Beytin detaylı manası</span></a></li>
+  </ol>
+  <div class="m-grup">Bu beyit ile ilgili meseleler</div>
+  <ol>
+      <li><a href="#b2-m1"><span class="m-no">1</span><span>Resûlullah'ın <span class="sav">ﷺ</span> Âişe radıyallahu anhâ ile Medine'de evlenmesi</span></a></li>
+      <li><a href="#b2-m2"><span class="m-no">2</span><span>Hangi ayda evlendi?</span></a></li>
+      <li><a href="#b2-m3"><span class="m-no">3</span><span>Hangi yılda zifafa girdi?</span></a></li>
+      <li><a href="#b2-m4"><span class="m-no">4</span><span>Ezan konusu</span></a></li>
+      <li><a href="#b2-m5"><span class="m-no">5</span><span>Ezan hangi senede meşru kılındı?</span></a></li>
+      <li><a href="#b2-m6"><span class="m-no">6</span><span>Ezanın meşru olmasının merhaleleri</span></a></li>
+      <li><a href="#b2-m7"><span class="m-no">7</span><span>Resûlullah'ın <span class="sav">ﷺ</span> müezzinleri</span></a></li>
+      <li><a href="#b2-m8"><span class="m-no">8</span><span>Hicretin birinci yılında vefat eden, doğan ve İslâm'a giren bazı sahâbeler</span></a></li>
+      <li><a href="#b2-m9"><span class="m-no">9</span><span>Hicretin birinci yılında gazve oldu mu?</span></a></li>
+  </ol>
+</nav>
+<div class="menu-perde"></div>
+<button class="menu-dugme">☰ İçindekiler</button>
 <div class="sayfa">
 
 <section class="nakid">
@@ -602,7 +655,7 @@
   <div class="serh-ayrac"><span>Şerh</span></div>
 
 
-  <h3 class="altbolum"><span class="no">1</span>Bu beyitte kaç hadise vardır?</h3>
+  <h3 class="altbolum" id="b1-m1"><span class="no">1</span>Bu beyitte kaç hadise vardır?</h3>
 
   <p>Bu beyitte iki hadise vardır:</p>
   <ol class="sayili">
@@ -611,7 +664,7 @@
   </ol>
 
 
-  <h3 class="altbolum"><span class="no">2</span>Beytin detaylı manası</h3>
+  <h3 class="altbolum" id="b1-m2"><span class="no">2</span>Beytin detaylı manası</h3>
 
   <h4 class="kisim"><span class="no">1</span><span>Summe benâ <span class="lafz-ar" dir="rtl">ثُمَّ بَنَى</span></span></h4>
   <div class="kisim-govde">
@@ -662,7 +715,7 @@
   <div class="bolum-baslik">Bu beyit ile ilgili meseleler</div>
 
 
-  <h3 class="altbolum"><span class="no">1</span>Resûlullah'ın <span class="sav">ﷺ</span> Âişe radıyallahu anhâ ile Medine'de evlenmesi</h3>
+  <h3 class="altbolum" id="b2-m1"><span class="no">1</span>Resûlullah'ın <span class="sav">ﷺ</span> Âişe radıyallahu anhâ ile Medine'de evlenmesi</h3>
 
   <p>Resûlullah <span class="sav">ﷺ</span>, Âişe radıyallahu anhâ ile Mekke'de nikâhlandı. Onunla Medine'de evlendi.</p>
 
@@ -687,7 +740,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">2</span>Hangi ayda evlendi?</h3>
+  <h3 class="altbolum" id="b2-m2"><span class="no">2</span>Hangi ayda evlendi?</h3>
 
   <p>Resûlullah'ın <span class="sav">ﷺ</span> Âişe radıyallahu anhâ ile Şevval ayında zifafa girdiği sahih hadisle sabittir.</p>
 
@@ -708,7 +761,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">3</span>Hangi yılda zifafa girdi?</h3>
+  <h3 class="altbolum" id="b2-m3"><span class="no">3</span>Hangi yılda zifafa girdi?</h3>
 
   <p>Bu konuda iki görüş vardır:</p>
 
@@ -747,7 +800,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">4</span>Ezan konusu</h3>
+  <h3 class="altbolum" id="b2-m4"><span class="no">4</span>Ezan konusu</h3>
 
   <p>Ezan Medine'de meşru kılındı.</p>
   <p>Mekke'de ezanın meşru kılındığına dair gelen rivayetler sahih değildir. Bu rivayetler ya zayıf ya da uydurmadır. İbnu'l-Munzir, Zehebî, İbn Receb, İbn Hacer ve Şevkânî bunu açıklamıştır.</p>
@@ -763,7 +816,7 @@
   <p>İbn Receb, Buhârî şerhi olan Fethu'l-Bârî'de ezanın Medine'de meşru kılındığını söylemiştir.</p>
 
 
-  <h3 class="altbolum"><span class="no">5</span>Ezan hangi senede meşru kılındı?</h3>
+  <h3 class="altbolum" id="b2-m5"><span class="no">5</span>Ezan hangi senede meşru kılındı?</h3>
 
   <p>İlim ehlinin çoğuna göre ezan, hicretin birinci senesinde meşru kılındı. Nevevî, İbn Hacer, Kastallânî ve el-Munâvî gibi âlimler de bu görüşü zikretmişlerdir.</p>
 
@@ -775,7 +828,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">6</span>Ezanın meşru olmasının merhaleleri</h3>
+  <h3 class="altbolum" id="b2-m6"><span class="no">6</span>Ezanın meşru olmasının merhaleleri</h3>
 
   <h4 class="kisim"><span class="no">1</span><span>Birinci merhale</span></h4>
   <div class="kisim-govde">
@@ -825,7 +878,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">7</span>Resûlullah'ın <span class="sav">ﷺ</span> müezzinleri</h3>
+  <h3 class="altbolum" id="b2-m7"><span class="no">7</span>Resûlullah'ın <span class="sav">ﷺ</span> müezzinleri</h3>
 
   <p>İbnu'l-Kayyim rahimehullah, Zâdu'l-Meâd adlı eserinde Resûlullah'ın <span class="sav">ﷺ</span> dört müezzinini zikretmiştir:</p>
 
@@ -859,7 +912,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">8</span>Hicretin birinci yılında vefat eden, doğan ve İslâm'a giren bazı sahâbeler</h3>
+  <h3 class="altbolum" id="b2-m8"><span class="no">8</span>Hicretin birinci yılında vefat eden, doğan ve İslâm'a giren bazı sahâbeler</h3>
 
   <h4 class="kisim"><span class="no">1</span><span>Vefat edenler</span></h4>
   <div class="kisim-govde">
@@ -885,7 +938,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">9</span>Hicretin birinci yılında gazve oldu mu?</h3>
+  <h3 class="altbolum" id="b2-m9"><span class="no">9</span>Hicretin birinci yılında gazve oldu mu?</h3>
 
   <p>Hicretin birinci yılında gazve olmadı, fakat bazı seriyyelerin gönderildiği söylenmiştir. Resûlullah <span class="sav">ﷺ</span> bu seriyyeleri özellikle Kureyş'in ticaret kervanlarını gözetlemek ve yollarını takip etmek için gönderdi. İlk gazve ise hicretin ikinci yılında gerçekleşen Ebvâ Gazvesidir.</p>
 
@@ -921,5 +974,29 @@
 </section>
 
 </div>
+<script>
+(function(){
+  var b=document.body, perde=document.querySelector('.menu-perde');
+  function ac(){b.classList.add('menu-acik');}
+  function kapat(){b.classList.remove('menu-acik');}
+  document.querySelector('.menu-dugme').addEventListener('click',ac);
+  document.querySelector('.menu-kapat').addEventListener('click',kapat);
+  perde.addEventListener('click',kapat);
+  var linkler=[].slice.call(document.querySelectorAll('.menu a'));
+  linkler.forEach(function(a){a.addEventListener('click',kapat);});
+  var basliklar=linkler.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  function guncelle(){
+    var i=-1;
+    basliklar.forEach(function(h,k){ if(h.getBoundingClientRect().top<=window.innerHeight*0.3) i=k; });
+    linkler.forEach(function(a,k){a.classList.toggle('aktif',k===i);});
+    if(i>=0 && window.innerWidth>1180){
+      var a=linkler[i], m=document.querySelector('.menu'), r=a.getBoundingClientRect(), mr=m.getBoundingClientRect();
+      if(r.top<mr.top||r.bottom>mr.bottom) a.scrollIntoView({block:'nearest'});
+    }
+  }
+  window.addEventListener('scroll',guncelle,{passive:true});
+  guncelle();
+})();
+</script>
 </body>
 </html>

@@ -604,10 +604,95 @@
   .kisisel .blok .ar{font-size:1.35rem;line-height:1.9;margin-bottom:8px;}
   .kisisel .blok .kaynak{font-size:.8rem;}
   @media (max-width:620px){.kisisel{padding:14px 14px 6px;}.kisisel .blok .ar{font-size:1.2rem;}}
+  /* ---------- İÇİNDEKİLER MENÜSÜ ---------- */
+  html{scroll-behavior:smooth;}
+  h3.altbolum{scroll-margin-top:24px;}
+  .menu{position:fixed;top:0;left:0;bottom:0;width:290px;background:var(--card);border-right:1px solid var(--rule);
+        overflow-y:auto;padding:26px 18px 40px;z-index:50;font-size:.86rem;line-height:1.5;}
+  .menu-baslik{font-weight:700;color:var(--bordo);letter-spacing:.04em;font-size:.95rem;margin:0 6px 14px;padding-bottom:10px;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;align-items:center;}
+  .menu-kapat{display:none;background:none;border:0;font-size:1.6rem;line-height:1;color:var(--ink-soft);cursor:pointer;padding:0 4px;}
+  .menu ol{list-style:none;margin:0;padding:0;}
+  .menu li{margin:0;}
+  .menu a{display:flex;gap:10px;align-items:flex-start;text-decoration:none;color:var(--ink);padding:8px 8px;border-radius:6px;}
+  .menu a:hover{background:var(--blue-bg);color:var(--navy);}
+  .menu a.aktif{background:var(--blue-bg);color:var(--navy);font-weight:600;}
+  .menu .m-no{flex:0 0 auto;min-width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:.75rem;
+              display:inline-flex;align-items:center;justify-content:center;margin-top:1px;font-weight:600;}
+  .menu-dugme{display:none;position:fixed;bottom:18px;right:18px;z-index:60;background:var(--navy);color:#fff;border:0;border-radius:999px;
+              padding:11px 18px;font:inherit;font-size:.95rem;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.22);cursor:pointer;}
+  .menu-perde{display:none;position:fixed;inset:0;background:rgba(20,26,34,.45);z-index:55;}
+  @media (min-width:1181px){ body{padding-left:290px;} }
+  @media (max-width:1180px){
+    .menu{top:auto;left:0;right:0;width:auto;max-height:78vh;border-right:0;border-top:1px solid var(--rule);
+          border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.18);transform:translateY(105%);transition:transform .25s ease;
+          padding:18px 14px calc(24px + env(safe-area-inset-bottom));font-size:.95rem;z-index:70;}
+    body.menu-acik .menu{transform:none;}
+    body.menu-acik .menu-perde{display:block;}
+    .menu-kapat{display:block;}
+    .menu-dugme{display:block;}
+    .menu a{padding:10px 8px;}
+  }
+  @media print{ .menu,.menu-dugme,.menu-perde{display:none !important;} body{padding-left:0 !important;} }
+  .menu .m-grup{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--bordo);margin:16px 8px 4px;line-height:1.5;}
+  .menu .m-grup:first-child{margin-top:4px;}
 </style>
 <style>.sayfa > section.nakid:first-of-type{margin-top:32px;}</style>
 </head>
 <body>
+<nav class="menu" aria-label="İçindekiler">
+  <div class="menu-baslik"><span>İçindekiler</span><button class="menu-kapat" aria-label="Kapat">×</button></div>
+  <div class="m-grup">Şerh</div>
+  <ol>
+      <li><a href="#b1-m1"><span class="m-no">1</span><span>Bu beyitte kaç hadise vardır?</span></a></li>
+      <li><a href="#b1-m2"><span class="m-no">2</span><span>Beytin detaylı manası</span></a></li>
+  </ol>
+  <div class="m-grup">Buvât Gazvesi ile ilgili meseleler</div>
+  <ol>
+      <li><a href="#b2-m1"><span class="m-no">1</span><span>Bu gazvenin ismi nereden gelmektedir?</span></a></li>
+      <li><a href="#b2-m2"><span class="m-no">2</span><span>Bu gazve nerede gerçekleşmiştir?</span></a></li>
+      <li><a href="#b2-m3"><span class="m-no">3</span><span>Bu gazve ne zaman gerçekleşmiştir?</span></a></li>
+      <li><a href="#b2-m4"><span class="m-no">4</span><span>Bu gazvenin komutanı kimdi?</span></a></li>
+      <li><a href="#b2-m5"><span class="m-no">5</span><span>Bu gazveye kaç sahâbe katıldı?</span></a></li>
+      <li><a href="#b2-m6"><span class="m-no">6</span><span>Bu gazvede sancağı kim taşıdı?</span></a></li>
+      <li><a href="#b2-m7"><span class="m-no">7</span><span>Resûlullah <span class="sav">ﷺ</span> Medine'ye kimi vali tayin etti?</span></a></li>
+      <li><a href="#b2-m8"><span class="m-no">8</span><span>Resûlullah <span class="sav">ﷺ</span> Medine'den kaç gün ayrı kaldı?</span></a></li>
+      <li><a href="#b2-m9"><span class="m-no">9</span><span>Bu gazvenin sebebi nedir?</span></a></li>
+      <li><a href="#b2-m10"><span class="m-no">10</span><span>Bu gazvenin hedefleri nelerdir?</span></a></li>
+      <li><a href="#b2-m11"><span class="m-no">11</span><span>Buvât Gazvesi'nde yaşanan hadiseler</span></a></li>
+      <li><a href="#b2-m12"><span class="m-no">12</span><span>Buvât Gazvesi'nin neticeleri nelerdir?</span></a></li>
+      <li><a href="#b2-m13"><span class="m-no">13</span><span>Buvât Gazvesi'nden alınan dersler</span></a></li>
+  </ol>
+  <div class="m-grup">Bedru'l-Ûlâ Gazvesi</div>
+  <ol>
+      <li><a href="#b3-m1"><span class="m-no">1</span><span>Bu gazvenin isimleri</span></a></li>
+      <li><a href="#b3-m2"><span class="m-no">2</span><span>Neden bu isimleri aldı?</span></a></li>
+      <li><a href="#b3-m3"><span class="m-no">3</span><span>Bu gazve nerede gerçekleşmiştir?</span></a></li>
+      <li><a href="#b3-m4"><span class="m-no">4</span><span>Bu gazve ne zaman gerçekleşmiştir?</span></a></li>
+      <li><a href="#b3-m5"><span class="m-no">5</span><span>Gazvenin komutanı</span></a></li>
+      <li><a href="#b3-m6"><span class="m-no">6</span><span>Ordunun sayısı</span></a></li>
+      <li><a href="#b3-m7"><span class="m-no">7</span><span>Sancağı kim taşıdı?</span></a></li>
+      <li><a href="#b3-m8"><span class="m-no">8</span><span>Medine'ye kimi vali tayin etti?</span></a></li>
+      <li><a href="#b3-m9"><span class="m-no">9</span><span>Gazve kaç gün sürdü?</span></a></li>
+      <li><a href="#b3-m10"><span class="m-no">10</span><span>Gazvenin sebebi</span></a></li>
+      <li><a href="#b3-m11"><span class="m-no">11</span><span>Gazvenin hedefleri</span></a></li>
+      <li><a href="#b3-m12"><span class="m-no">12</span><span>Gazvenin hadiseleri</span></a></li>
+      <li><a href="#b3-m13"><span class="m-no">13</span><span>Gazveden alınan neticeler</span></a></li>
+      <li><a href="#b3-m14"><span class="m-no">14</span><span>Gazveden alınan dersler</span></a></li>
+  </ol>
+  <div class="m-grup">Kıblenin Beytulmakdis'ten Kâbe yönüne çevrilmesi</div>
+  <ol>
+      <li><a href="#b4-m1"><span class="m-no">1</span><span>Şeriatta ilk neshedilen hükümlerden biri</span></a></li>
+      <li><a href="#b4-m2"><span class="m-no">2</span><span>Hicretten sonra Beytulmakdis kaç ay Müslümanların kıblesi olarak kaldı?</span></a></li>
+      <li><a href="#b4-m3"><span class="m-no">3</span><span>Kıblenin yönü hangi ayda değiştirildi?</span></a></li>
+      <li><a href="#b4-m4"><span class="m-no">4</span><span>Resûlullah <span class="sav">ﷺ</span> Kâbe'ye yönelerek ilk hangi namazı kıldı?</span></a></li>
+      <li><a href="#b4-m5"><span class="m-no">5</span><span>Kıblenin değiştirilmesiyle ilgili vahiy geldiğinde Resûlullah <span class="sav">ﷺ</span> neredeydi?</span></a></li>
+      <li><a href="#b4-m6"><span class="m-no">6</span><span>Kıblenin değiştirildiği haberini namaz esnasında alıp yön değiştirenler kimlerdir?</span></a></li>
+      <li><a href="#b4-m7"><span class="m-no">7</span><span>Resûlullah <span class="sav">ﷺ</span> Kâbe'nin yanındayken Beytulmakdis'e nasıl yöneliyordu?</span></a></li>
+      <li><a href="#b4-m8"><span class="m-no">8</span><span>Kıble yönünün değiştirilmesindeki hikmetler ve dersler</span></a></li>
+  </ol>
+</nav>
+<div class="menu-perde"></div>
+<button class="menu-dugme">☰ İçindekiler</button>
 <div class="sayfa">
 
 <section class="nakid">
@@ -628,7 +713,7 @@
   <div class="serh-ayrac"><span>Şerh</span></div>
 
 
-  <h3 class="altbolum"><span class="no">1</span>Bu beyitte kaç hadise vardır?</h3>
+  <h3 class="altbolum" id="b1-m1"><span class="no">1</span>Bu beyitte kaç hadise vardır?</h3>
 
   <p>Bu beyitte üç hadiseden bahsedilmektedir:</p>
   <ol class="sayili">
@@ -638,7 +723,7 @@
   </ol>
 
 
-  <h3 class="altbolum"><span class="no">2</span>Beytin detaylı manası</h3>
+  <h3 class="altbolum" id="b1-m2"><span class="no">2</span>Beytin detaylı manası</h3>
 
   <h4 class="kisim"><span class="no">1</span><span>İlâ Buvâtin <span class="lafz-ar" dir="rtl">إِلَى بُوَاطٍ</span></span></h4>
   <div class="kisim-govde">
@@ -659,7 +744,7 @@
   <div class="bolum-baslik">Buvât Gazvesi ile ilgili meseleler</div>
 
 
-  <h3 class="altbolum"><span class="no">1</span>Bu gazvenin ismi nereden gelmektedir?</h3>
+  <h3 class="altbolum" id="b2-m1"><span class="no">1</span>Bu gazvenin ismi nereden gelmektedir?</h3>
 
   <div class="notkutu">
     <span class="not-etiket">Not</span>
@@ -669,7 +754,7 @@
   <p>Gazve bu bölgeye kadar ilerlediği için bu ismi almıştır ve Buvât Gazvesi olarak isimlendirilmiştir.</p>
 
 
-  <h3 class="altbolum"><span class="no">2</span>Bu gazve nerede gerçekleşmiştir?</h3>
+  <h3 class="altbolum" id="b2-m2"><span class="no">2</span>Bu gazve nerede gerçekleşmiştir?</h3>
 
   <p>Buvât Gazvesi'nin gerçekleştiği yer hakkında tarih âlimleri arasında ihtilaf bulunmaktadır.</p>
   <ol class="sayili">
@@ -689,7 +774,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">3</span>Bu gazve ne zaman gerçekleşmiştir?</h3>
+  <h3 class="altbolum" id="b2-m3"><span class="no">3</span>Bu gazve ne zaman gerçekleşmiştir?</h3>
 
   <p>Buvât Gazvesi'nin hicretin ikinci yılında gerçekleştiği konusunda ihtilaf olmadığı söylenebilir. Ancak hangi ayda gerçekleştiği konusunda âlimler arasında ihtilaf bulunmaktadır.</p>
   <ol class="sayili">
@@ -698,7 +783,7 @@
   </ol>
 
 
-  <h3 class="altbolum"><span class="no">4</span>Bu gazvenin komutanı kimdi?</h3>
+  <h3 class="altbolum" id="b2-m4"><span class="no">4</span>Bu gazvenin komutanı kimdi?</h3>
 
   <ul class="madde">
     <li>Gazvenin komutanı bizzat Resûlullah <span class="sav">ﷺ</span> idi.</li>
@@ -706,21 +791,21 @@
   </ul>
 
 
-  <h3 class="altbolum"><span class="no">5</span>Bu gazveye kaç sahâbe katıldı?</h3>
+  <h3 class="altbolum" id="b2-m5"><span class="no">5</span>Bu gazveye kaç sahâbe katıldı?</h3>
 
   <ul class="madde">
     <li>Resûlullah <span class="sav">ﷺ</span>, 200 sahâbe ile gazveye çıktı. Siyer kaynaklarında bu sahâbelerin Muhâcirlerden olduğu zikredilmiştir.</li>
   </ul>
 
 
-  <h3 class="altbolum"><span class="no">6</span>Bu gazvede sancağı kim taşıdı?</h3>
+  <h3 class="altbolum" id="b2-m6"><span class="no">6</span>Bu gazvede sancağı kim taşıdı?</h3>
 
   <ul class="madde">
     <li>Sancağı Sa'd bin Ebî Vakkâs radıyallahu anh taşıdı. Sancağın rengi beyazdı.</li>
   </ul>
 
 
-  <h3 class="altbolum"><span class="no">7</span>Resûlullah <span class="sav">ﷺ</span> Medine'ye kimi vali tayin etti?</h3>
+  <h3 class="altbolum" id="b2-m7"><span class="no">7</span>Resûlullah <span class="sav">ﷺ</span> Medine'ye kimi vali tayin etti?</h3>
 
   <p>Resûlullah'ın <span class="sav">ﷺ</span> Buvât Gazvesi'ne çıkarken Medine'ye kimi vali tayin ettiği konusunda üç farklı rivayet bulunmaktadır:</p>
   <ol class="sayili">
@@ -730,14 +815,14 @@
   </ol>
 
 
-  <h3 class="altbolum"><span class="no">8</span>Resûlullah <span class="sav">ﷺ</span> Medine'den kaç gün ayrı kaldı?</h3>
+  <h3 class="altbolum" id="b2-m8"><span class="no">8</span>Resûlullah <span class="sav">ﷺ</span> Medine'den kaç gün ayrı kaldı?</h3>
 
   <ul class="madde">
     <li>Siyer âlimleri, Buvât Gazvesi sırasında Resûlullah'ın <span class="sav">ﷺ</span> Medine dışında kaç gün kaldığına dair belirli bir süre zikretmemişlerdir.</li>
   </ul>
 
 
-  <h3 class="altbolum"><span class="no">9</span>Bu gazvenin sebebi nedir?</h3>
+  <h3 class="altbolum" id="b2-m9"><span class="no">9</span>Bu gazvenin sebebi nedir?</h3>
 
   <ul class="madde">
     <li>Resûlullah <span class="sav">ﷺ</span>, Umeyye bin Halef el-Cumahî'nin liderliğindeki Kureyş'e ait ticaret kervanına el koymak amacıyla bu gazveye çıktı. Şam ticaret yolu üzerinde bulunan bu kervanda 100 Kureyşli ve 2.500 deve bulunuyordu.</li>
@@ -750,7 +835,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">10</span>Bu gazvenin hedefleri nelerdir?</h3>
+  <h3 class="altbolum" id="b2-m10"><span class="no">10</span>Bu gazvenin hedefleri nelerdir?</h3>
 
   <ol class="sayili">
     <li><strong>Kureyş'e ekonomik baskı uygulamak:</strong> Kureyş'in ticaret kervanlarını hedef alarak onları ekonomik açıdan baskı altına almak.</li>
@@ -759,7 +844,7 @@
   </ol>
 
 
-  <h3 class="altbolum"><span class="no">11</span>Buvât Gazvesi'nde yaşanan hadiseler</h3>
+  <h3 class="altbolum" id="b2-m11"><span class="no">11</span>Buvât Gazvesi'nde yaşanan hadiseler</h3>
 
   <ol class="sayili">
     <li><strong>Resûlullah'ın <span class="sav">ﷺ</span> Medine'den yola çıkması:</strong> Resûlullah <span class="sav">ﷺ</span>, 200 sahâbe ile birlikte Medine'den yola çıktı ve Buvât bölgesine doğru ilerledi.</li>
@@ -768,14 +853,14 @@
   </ol>
 
 
-  <h3 class="altbolum"><span class="no">12</span>Buvât Gazvesi'nin neticeleri nelerdir?</h3>
+  <h3 class="altbolum" id="b2-m12"><span class="no">12</span>Buvât Gazvesi'nin neticeleri nelerdir?</h3>
 
   <ol class="sayili">
     <li><strong>Herhangi bir savaşın yaşanmaması:</strong> Kureyş'in gözcüleri, Müslümanların hareketinden haberdar olup kervana haber verdiler. Bunun üzerine kervan güzergâhını değiştirdi ve herhangi bir savaş meydana gelmedi.</li>
   </ol>
 
 
-  <h3 class="altbolum"><span class="no">13</span>Buvât Gazvesi'nden alınan dersler</h3>
+  <h3 class="altbolum" id="b2-m13"><span class="no">13</span>Buvât Gazvesi'nden alınan dersler</h3>
 
   <ol class="sayili">
     <li><strong>Resûlullah'ın <span class="sav">ﷺ</span> güzel planlama yapması:</strong> Resûlullah <span class="sav">ﷺ</span>, şer'î sebeplere başvurarak düşmanın üzerine yürümüştür. Bu durum, onun güzel bir planlama yaptığını ve sürekli hareket hâlinde olarak müşrikleri yıprattığını göstermektedir.</li>
@@ -818,7 +903,7 @@
   <div class="bolum-baslik">Bedru'l-Ûlâ Gazvesi</div>
 
 
-  <h3 class="altbolum"><span class="no">1</span>Bu gazvenin isimleri</h3>
+  <h3 class="altbolum" id="b3-m1"><span class="no">1</span>Bu gazvenin isimleri</h3>
 
   <ol class="sayili">
     <li>Bedru'l-Ûlâ (<span class="ar-ic" dir="rtl">غَزْوَةُ بَدْرٍ الْأُولَى</span>) ve Bedr-i Suğrâ (<span class="ar-ic" dir="rtl">بَدْرٌ الصُّغْرَى</span>).</li>
@@ -827,7 +912,7 @@
   </ol>
 
 
-  <h3 class="altbolum"><span class="no">2</span>Neden bu isimleri aldı?</h3>
+  <h3 class="altbolum" id="b3-m2"><span class="no">2</span>Neden bu isimleri aldı?</h3>
 
   <ol class="sayili">
     <li><strong>Bedru'l-Ûlâ:</strong> Bedir bölgesinde gerçekleştiği için Bedir, ardından ikinci Bedir Gazvesi meydana geldiği için de Ûlâ olarak isimlendirilmiştir.</li>
@@ -843,13 +928,13 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">3</span>Bu gazve nerede gerçekleşmiştir?</h3>
+  <h3 class="altbolum" id="b3-m3"><span class="no">3</span>Bu gazve nerede gerçekleşmiştir?</h3>
 
   <p>Bedir yakınlarında bulunan Sefevân Vadisi'nde gerçekleşmiştir. Bu vadi, Medine'nin batı tarafında yaklaşık 73 km uzaklıktadır.</p>
   <p>Günümüzde bu vadinin tam olarak nerede bulunduğu bilinmemektedir. Ancak Sefe Vadisi olduğu tahmin edilmektedir.</p>
 
 
-  <h3 class="altbolum"><span class="no">4</span>Bu gazve ne zaman gerçekleşmiştir?</h3>
+  <h3 class="altbolum" id="b3-m4"><span class="no">4</span>Bu gazve ne zaman gerçekleşmiştir?</h3>
 
   <p>Gazvenin hicretin ikinci yılında gerçekleştiği konusunda ihtilaf bulunmamaktadır. Ancak hangi ayda gerçekleştiği konusunda iki farklı görüş vardır:</p>
   <ol class="sayili">
@@ -873,7 +958,7 @@
   <p>Çoğu âlim, Bedru'l-Ûlâ ile Uşeyre Gazvesi arasında 10 gün olduğunu söylemiştir. Yani ikisinin hemen hemen aynı zamanda olduğunu söyleyebiliriz.</p>
 
 
-  <h3 class="altbolum"><span class="no">5</span>Gazvenin komutanı</h3>
+  <h3 class="altbolum" id="b3-m5"><span class="no">5</span>Gazvenin komutanı</h3>
 
   <ul class="madde">
     <li><strong>Müslümanların komutanı:</strong> Resûlullah <span class="sav">ﷺ</span>.</li>
@@ -887,14 +972,14 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">6</span>Ordunun sayısı</h3>
+  <h3 class="altbolum" id="b3-m6"><span class="no">6</span>Ordunun sayısı</h3>
 
   <ul class="madde">
     <li>Gazveye 70 sahâbe katılmıştır.</li>
   </ul>
 
 
-  <h3 class="altbolum"><span class="no">7</span>Sancağı kim taşıdı?</h3>
+  <h3 class="altbolum" id="b3-m7"><span class="no">7</span>Sancağı kim taşıdı?</h3>
 
   <ul class="madde">
     <li>Sancağı Ali bin Ebî Tâlib radıyallahu anh'ın taşıdığı söylenmektedir.</li>
@@ -907,28 +992,28 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">8</span>Medine'ye kimi vali tayin etti?</h3>
+  <h3 class="altbolum" id="b3-m8"><span class="no">8</span>Medine'ye kimi vali tayin etti?</h3>
 
   <ul class="madde">
     <li>Resûlullah <span class="sav">ﷺ</span>, Zeyd bin Hârise radıyallahu anh'ı Medine'ye vali tayin etmiştir (<a href="https://shamela.ws/book/9351/506" target="_blank" rel="noopener">İbn Sa'd, 2/9</a>; <a href="https://shamela.ws/book/23833/624" target="_blank" rel="noopener">İbn Hişâm, 1/601</a>).</li>
   </ul>
 
 
-  <h3 class="altbolum"><span class="no">9</span>Gazve kaç gün sürdü?</h3>
+  <h3 class="altbolum" id="b3-m9"><span class="no">9</span>Gazve kaç gün sürdü?</h3>
 
   <ul class="madde">
     <li>Bu konuda herhangi bir rivayet bulunmamaktadır.</li>
   </ul>
 
 
-  <h3 class="altbolum"><span class="no">10</span>Gazvenin sebebi</h3>
+  <h3 class="altbolum" id="b3-m10"><span class="no">10</span>Gazvenin sebebi</h3>
 
   <ul class="madde">
     <li>Kurz bin Câbir el-Fihrî'nin Medine'deki otlak hayvanlarını çalmasıdır. Resûlullah <span class="sav">ﷺ</span> bu olayı duyunca 70 sahâbe ile birlikte onun peşine düşmüştür. Bedir'e yakın olan Sefevân Vadisi'ne kadar ilerlemiş ancak kimseyi bulamamıştır (<a href="https://shamela.ws/book/23833/624" target="_blank" rel="noopener">İbn Hişâm, 1/601</a>; metni 2. meselede geçti).</li>
   </ul>
 
 
-  <h3 class="altbolum"><span class="no">11</span>Gazvenin hedefleri</h3>
+  <h3 class="altbolum" id="b3-m11"><span class="no">11</span>Gazvenin hedefleri</h3>
 
   <ol class="sayili">
     <li>Saldırganları cezalandırmak.</li>
@@ -939,7 +1024,7 @@
   </ol>
 
 
-  <h3 class="altbolum"><span class="no">12</span>Gazvenin hadiseleri</h3>
+  <h3 class="altbolum" id="b3-m12"><span class="no">12</span>Gazvenin hadiseleri</h3>
 
   <ol class="sayili">
     <li>Kurz bin Câbir el-Fihrî'nin Medine'deki sürü hayvanlarını çalması.</li>
@@ -950,14 +1035,14 @@
   </ol>
 
 
-  <h3 class="altbolum"><span class="no">13</span>Gazveden alınan neticeler</h3>
+  <h3 class="altbolum" id="b3-m13"><span class="no">13</span>Gazveden alınan neticeler</h3>
 
   <ul class="madde">
     <li>Müşrikler ile Müslümanlar arasında herhangi bir savaş meydana gelmemiştir.</li>
   </ul>
 
 
-  <h3 class="altbolum"><span class="no">14</span>Gazveden alınan dersler</h3>
+  <h3 class="altbolum" id="b3-m14"><span class="no">14</span>Gazveden alınan dersler</h3>
 
   <ol class="sayili">
     <li><strong>Resûlullah'ın <span class="sav">ﷺ</span> sebeplere sarılması:</strong> Resûlullah <span class="sav">ﷺ</span> tevekkül edip sebepleri terk etmemiştir. Çalınan malları geri almak için harekete geçmiştir.</li>
@@ -986,7 +1071,7 @@
   <div class="bolum-baslik">Kıblenin Beytulmakdis'ten Kâbe yönüne çevrilmesi</div>
 
 
-  <h3 class="altbolum"><span class="no">1</span>Şeriatta ilk neshedilen hükümlerden biri</h3>
+  <h3 class="altbolum" id="b4-m1"><span class="no">1</span>Şeriatta ilk neshedilen hükümlerden biri</h3>
 
   <p>Şeriatta ilk neshedilen hükümlerden biri, kıblenin Beytulmakdis'ten Kâbe'ye çevrilmesidir.</p>
 
@@ -1015,7 +1100,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">2</span>Hicretten sonra Beytulmakdis kaç ay Müslümanların kıblesi olarak kaldı?</h3>
+  <h3 class="altbolum" id="b4-m2"><span class="no">2</span>Hicretten sonra Beytulmakdis kaç ay Müslümanların kıblesi olarak kaldı?</h3>
 
   <p>Bu konuda âlimler arasında ihtilaf bulunmaktadır.</p>
   <p class="vurgu">Râcih görüş: 16 veya 17 ay.</p>
@@ -1044,7 +1129,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">3</span>Kıblenin yönü hangi ayda değiştirildi?</h3>
+  <h3 class="altbolum" id="b4-m3"><span class="no">3</span>Kıblenin yönü hangi ayda değiştirildi?</h3>
 
   <p>Kıblenin hicretin ikinci yılında değiştirildiği konusunda hemen hemen hiçbir ihtilaf bulunmamaktadır. Bu olay, büyük Bedir Gazvesi'nden önce gerçekleşmiştir. Ancak hangi ayda meydana geldiği konusunda âlimler arasında ihtilaf bulunmaktadır.</p>
 
@@ -1110,7 +1195,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">4</span>Resûlullah <span class="sav">ﷺ</span> Kâbe'ye yönelerek ilk hangi namazı kıldı?</h3>
+  <h3 class="altbolum" id="b4-m4"><span class="no">4</span>Resûlullah <span class="sav">ﷺ</span> Kâbe'ye yönelerek ilk hangi namazı kıldı?</h3>
 
   <p>Bu konuda âlimler arasında iki farklı görüş bulunmaktadır.</p>
 
@@ -1156,7 +1241,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">5</span>Kıblenin değiştirilmesiyle ilgili vahiy geldiğinde Resûlullah <span class="sav">ﷺ</span> neredeydi?</h3>
+  <h3 class="altbolum" id="b4-m5"><span class="no">5</span>Kıblenin değiştirilmesiyle ilgili vahiy geldiğinde Resûlullah <span class="sav">ﷺ</span> neredeydi?</h3>
 
   <p>Resûlullah <span class="sav">ﷺ</span>, Medine şehrinin içerisindeydi. Ancak tam olarak nerede bulunduğu konusunda ihtilaf vardır.</p>
 
@@ -1190,7 +1275,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">6</span>Kıblenin değiştirildiği haberini namaz esnasında alıp yön değiştirenler kimlerdir?</h3>
+  <h3 class="altbolum" id="b4-m6"><span class="no">6</span>Kıblenin değiştirildiği haberini namaz esnasında alıp yön değiştirenler kimlerdir?</h3>
 
   <h4 class="kisim"><span class="no">1</span><span>Kubâ Mescidi</span></h4>
   <div class="kisim-govde">
@@ -1240,7 +1325,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">7</span>Resûlullah <span class="sav">ﷺ</span> Kâbe'nin yanındayken Beytulmakdis'e nasıl yöneliyordu?</h3>
+  <h3 class="altbolum" id="b4-m7"><span class="no">7</span>Resûlullah <span class="sav">ﷺ</span> Kâbe'nin yanındayken Beytulmakdis'e nasıl yöneliyordu?</h3>
 
   <p>Bu konuda üç farklı görüş bulunmaktadır:</p>
 
@@ -1278,7 +1363,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">8</span>Kıble yönünün değiştirilmesindeki hikmetler ve dersler</h3>
+  <h3 class="altbolum" id="b4-m8"><span class="no">8</span>Kıble yönünün değiştirilmesindeki hikmetler ve dersler</h3>
 
   <ol class="sayili">
     <li><strong>Kıblenin değiştirilmesi bir imtihandı:</strong> Bu olay, Müslümanlar, müşrikler, Yahudiler ve münafıklar için bir imtihandı.
@@ -1304,5 +1389,29 @@
 </section>
 
 </div>
+<script>
+(function(){
+  var b=document.body, perde=document.querySelector('.menu-perde');
+  function ac(){b.classList.add('menu-acik');}
+  function kapat(){b.classList.remove('menu-acik');}
+  document.querySelector('.menu-dugme').addEventListener('click',ac);
+  document.querySelector('.menu-kapat').addEventListener('click',kapat);
+  perde.addEventListener('click',kapat);
+  var linkler=[].slice.call(document.querySelectorAll('.menu a'));
+  linkler.forEach(function(a){a.addEventListener('click',kapat);});
+  var basliklar=linkler.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  function guncelle(){
+    var i=-1;
+    basliklar.forEach(function(h,k){ if(h.getBoundingClientRect().top<=window.innerHeight*0.3) i=k; });
+    linkler.forEach(function(a,k){a.classList.toggle('aktif',k===i);});
+    if(i>=0 && window.innerWidth>1180){
+      var a=linkler[i], m=document.querySelector('.menu'), r=a.getBoundingClientRect(), mr=m.getBoundingClientRect();
+      if(r.top<mr.top||r.bottom>mr.bottom) a.scrollIntoView({block:'nearest'});
+    }
+  }
+  window.addEventListener('scroll',guncelle,{passive:true});
+  guncelle();
+})();
+</script>
 </body>
 </html>
