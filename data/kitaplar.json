@@ -278,6 +278,23 @@
           "dosya": "04-kitabin-mukaddimesi.html"
         }
       ]
+    },
+    {
+      "slug": "usulus-sitte",
+      "baslik": "el-Usûlu's-Sitte",
+      "ar": "الأصول الستة",
+      "yazar": "Muhammed bin Abdilvehhâb",
+      "alt": "Altı Usûl",
+      "renk": "#6B2E2E",
+      "bolumler": [
+        {
+          "id": "1",
+          "etiket": "1",
+          "kisa": "Kitaba Başlamadan Önce",
+          "baslik": "Kitaba Başlamadan Önce Bazı Meseleler",
+          "dosya": "01-kitaba-baslamadan-once.html"
+        }
+      ]
     }
   ]
 }
