@@ -604,10 +604,60 @@
   .kisisel .blok .ar{font-size:1.35rem;line-height:1.9;margin-bottom:8px;}
   .kisisel .blok .kaynak{font-size:.8rem;}
   @media (max-width:620px){.kisisel{padding:14px 14px 6px;}.kisisel .blok .ar{font-size:1.2rem;}}
+  /* ---------- İÇİNDEKİLER MENÜSÜ ---------- */
+  html{scroll-behavior:smooth;}
+  h3.altbolum{scroll-margin-top:24px;}
+  .menu{position:fixed;top:0;left:0;bottom:0;width:290px;background:var(--card);border-right:1px solid var(--rule);
+        overflow-y:auto;padding:26px 18px 40px;z-index:50;font-size:.86rem;line-height:1.5;}
+  .menu-baslik{font-weight:700;color:var(--bordo);letter-spacing:.04em;font-size:.95rem;margin:0 6px 14px;padding-bottom:10px;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;align-items:center;}
+  .menu-kapat{display:none;background:none;border:0;font-size:1.6rem;line-height:1;color:var(--ink-soft);cursor:pointer;padding:0 4px;}
+  .menu ol{list-style:none;margin:0;padding:0;}
+  .menu li{margin:0;}
+  .menu a{display:flex;gap:10px;align-items:flex-start;text-decoration:none;color:var(--ink);padding:8px 8px;border-radius:6px;}
+  .menu a:hover{background:var(--blue-bg);color:var(--navy);}
+  .menu a.aktif{background:var(--blue-bg);color:var(--navy);font-weight:600;}
+  .menu .m-no{flex:0 0 auto;min-width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:.75rem;
+              display:inline-flex;align-items:center;justify-content:center;margin-top:1px;font-weight:600;}
+  .menu-dugme{display:none;position:fixed;bottom:18px;right:18px;z-index:60;background:var(--navy);color:#fff;border:0;border-radius:999px;
+              padding:11px 18px;font:inherit;font-size:.95rem;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.22);cursor:pointer;}
+  .menu-perde{display:none;position:fixed;inset:0;background:rgba(20,26,34,.45);z-index:55;}
+  @media (min-width:1181px){ body{padding-left:290px;} }
+  @media (max-width:1180px){
+    .menu{top:auto;left:0;right:0;width:auto;max-height:78vh;border-right:0;border-top:1px solid var(--rule);
+          border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.18);transform:translateY(105%);transition:transform .25s ease;
+          padding:18px 14px calc(24px + env(safe-area-inset-bottom));font-size:.95rem;z-index:70;}
+    body.menu-acik .menu{transform:none;}
+    body.menu-acik .menu-perde{display:block;}
+    .menu-kapat{display:block;}
+    .menu-dugme{display:block;}
+    .menu a{padding:10px 8px;}
+  }
+  @media print{ .menu,.menu-dugme,.menu-perde{display:none !important;} body{padding-left:0 !important;} }
+  .menu .m-grup{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--bordo);margin:16px 8px 4px;line-height:1.5;}
+  .menu .m-grup:first-child{margin-top:4px;}
 </style>
 <style>.sayfa > section.nakid:first-of-type{margin-top:32px;}</style>
 </head>
 <body>
+<nav class="menu" aria-label="İçindekiler">
+  <div class="menu-baslik"><span>İçindekiler</span><button class="menu-kapat" aria-label="Kapat">×</button></div>
+  <div class="m-grup">Şerh</div>
+  <ol>
+      <li><a href="#b1-m1"><span class="m-no">1</span><span>Bu beyitte kaç hadise vardır?</span></a></li>
+      <li><a href="#b1-m2"><span class="m-no">2</span><span>Beytin detaylı manası</span></a></li>
+  </ol>
+  <div class="m-grup">Bedir Gazvesi ile ilgili meseleler</div>
+  <ol>
+      <li><a href="#b2-m1"><span class="m-no">1</span><span>Bu gazvenin fazileti</span></a></li>
+      <li><a href="#b2-m2"><span class="m-no">2</span><span>Bu gazvenin isimleri</span></a></li>
+      <li><a href="#b2-m3"><span class="m-no">3</span><span>Neden bu ismi aldı?</span></a></li>
+      <li><a href="#b2-m4"><span class="m-no">4</span><span>Bu bölge neden Bedir ismini aldı?</span></a></li>
+      <li><a href="#b2-m5"><span class="m-no">5</span><span>Bedir nerede bulunmaktadır?</span></a></li>
+      <li><a href="#b2-m6"><span class="m-no">6</span><span>Bu gazve ne zaman gerçekleşti?</span></a></li>
+  </ol>
+</nav>
+<div class="menu-perde"></div>
+<button class="menu-dugme">☰ İçindekiler</button>
 <div class="sayfa">
 <section class="nakid">
 
@@ -624,5 +674,252 @@
 
   <div class="serh-ayrac"><span>Şerh</span></div>
 
+  <h3 class="altbolum" id="b1-m1"><span class="no">1</span>Bu beyitte kaç hadise vardır?</h3>
+
+  <p>Bu beyitte yalnızca bir hadise vardır. O da Büyük Bedir Gazvesi'dir.</p>
+
+
+  <h3 class="altbolum" id="b1-m2"><span class="no">2</span>Beytin detaylı manası</h3>
+
+  <h4 class="kisim"><span class="no">1</span><span>Bi-Bedri <span class="lafz-ar" dir="rtl">بِبَدْرِ</span></span></h4>
+  <div class="kisim-govde">
+    <ul class="madde"><li>«Bedr» kelimesinin bâ (<span class="ar-ic" dir="rtl">ب</span>) harfi fetha, dâl (<span class="ar-ic" dir="rtl">د</span>) harfi ise sükûn ile okunur. Bir mekân ismidir.</li></ul>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>Fi's-savmi <span class="lafz-ar" dir="rtl">فِي الصَّوْمِ</span></span></h4>
+  <div class="kisim-govde">
+    <ul class="madde"><li>Yani «Fî şehri Ramadân» (<span class="ar-ic" dir="rtl">فِي شَهْرِ رَمَضَانَ</span>): Ramazan ayında.</li></ul>
+  </div>
+
+  <h4 class="kisim"><span class="no">3</span><span>Fî sâbi'i aşri <span class="lafz-ar" dir="rtl">فِي سَابِعِ عَشْرِ</span></span></h4>
+  <div class="kisim-govde">
+    <ul class="madde">
+      <li>Yani Ramazan ayının 17. gününde. Râcih görüşe göre bu gün cuma günüdür.</li>
+      <li>İbn Asâkir, Târîhu Dımaşk adlı eserinde şu rivayeti nakletmiştir:</li>
+    </ul>
+    <div class="blok alim">
+      <span class="soyleyen">Ebû Ca'fer Muhammed bin Ali (el-Bâkır) rahimehullah şöyle demiştir</span>
+      <p class="ar">«كَانَتْ وَقْعَةُ بَدْرٍ يَوْمَ الْجُمُعَةِ لِسَبْعَ عَشْرَةَ خَلَتْ مِنْ شَهْرِ رَمَضَانَ»</p>
+      <p class="tr">"Bedir Savaşı, Ramazan ayının 17. gününde, cuma günü gerçekleşmiştir."</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/71/17191" target="_blank" rel="noopener">İbn Asâkir, Târîhu Dımaşk</a> (İbn İshâk tarikiyle).</p>
+    </div>
+  </div>
+
+
+  <div class="bolum-baslik">Bedir Gazvesi ile ilgili meseleler</div>
+
+
+  <h3 class="altbolum" id="b2-m1"><span class="no">1</span>Bu gazvenin fazileti</h3>
+
+  <h4 class="kisim"><span class="no">1</span><span>Birinci fazileti</span></h4>
+  <div class="kisim-govde">
+    <ul class="madde">
+      <li>İbn Abdilberr, Büyük Bedir Gazvesi'nin Resûlullah'ın <span class="sav">ﷺ</span> gazveleri arasında en şerefli ve Allah, Resûlü ve Müslümanlar katında en büyük hürmete sahip gazve olduğunu zikretmiş ve şöyle demiştir:</li>
+    </ul>
+    <div class="blok alim">
+      <span class="soyleyen">İbn Abdilberr rahimehullah (v. 463) şöyle demiştir</span>
+      <p class="ar">«وَكَانَتْ أَشْرَفَ غَزَوَاتِهِ وَأَعْظَمَهَا حُرْمَةً عِنْدَ اللَّهِ وَعِنْدَ رَسُولِهِ وَعِنْدَ الْمُسْلِمِينَ غَزْوَةُ بَدْرٍ الْكُبْرَى، حَيْثُ قَتَلَ اللَّهُ صَنَادِيدَ قُرَيْشٍ، وَأَظْهَرَ دِينَهُ وَأَعَزَّهُ اللَّهُ مِنْ يَوْمِئِذٍ، وَكَانَتْ بَدْرٌ فِي السَّنَةِ الثَّانِيَةِ مِنَ الْهِجْرَةِ لِسَبْعَ عَشْرَةَ مِنْ رَمَضَانَ صَبِيحَةَ يَوْمِ الْجُمُعَةِ، وَلَيْسَ فِي غَزَوَاتِهِ مَا يَعْدِلُ بِهَا فِي الْفَضْلِ، وَيَقْرُبُ مِنْهَا إِلَّا غَزْوَةُ الْحُدَيْبِيَةِ، حَيْثُ كَانَتْ بَيْعَةُ الرِّضْوَانِ»</p>
+      <p class="tr">"Resûlullah'ın <span class="sav">ﷺ</span> gazvelerinin en şereflisi ve Allah, Resûlü ve Müslümanlar katında hürmeti en büyük olanı Büyük Bedir Gazvesi'dir. Allah o gün Kureyş'in ileri gelenlerini helâk etmiş, dinini üstün kılmış ve o günden itibaren onu aziz kılmıştır. Bedir, hicretin ikinci yılında, Ramazan'ın on yedinci günü, cuma sabahı gerçekleşmiştir. Resûlullah'ın <span class="sav">ﷺ</span> gazveleri arasında fazilet bakımından Bedir Gazvesi'ne denk olan hiçbir gazve yoktur. Ona fazilet bakımından yaklaşan tek gazve, Rıdvân Biatı'nın gerçekleştiği Hudeybiye Gazvesi'dir."</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/12288/45" target="_blank" rel="noopener">İbn Abdilberr, el-İstî'âb fî Ma'rifeti'l-Ashâb, 1/43</a>.</p>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>İkinci fazilet: Bu gazveye katılan sahâbelerin günahlarının affedilmesi</span></h4>
+  <div class="kisim-govde">
+    <ul class="madde">
+      <li>Hâtıb bin Ebî Beltea radıyallahu anh hakkında Ali bin Ebî Tâlib radıyallahu anh'ın rivayet ettiği hadiste Resûlullah <span class="sav">ﷺ</span> şöyle buyurmuştur:</li>
+    </ul>
+    <div class="blok hadis">
+      <span class="soyleyen">Resûlullah <span class="sav">ﷺ</span> şöyle buyurmuştur</span>
+      <p class="ar">«إِنَّهُ قَدْ شَهِدَ بَدْرًا، وَمَا يُدْرِيكَ لَعَلَّ اللَّهَ أَنْ يَكُونَ قَدِ اطَّلَعَ عَلَى أَهْلِ بَدْرٍ فَقَالَ: اعْمَلُوا مَا شِئْتُمْ فَقَدْ غَفَرْتُ لَكُمْ»</p>
+      <p class="tr">"O, Bedir Gazvesi'ne katılmıştır. Ne biliyorsun, belki de Allah Bedir'e katılanlara bakmış ve onlara şöyle buyurmuştur: Dilediğinizi yapın, ben sizi bağışladım."</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/1681/4764" target="_blank" rel="noopener">Buhârî, no. 3007</a>; <a href="https://shamela.ws/book/1727/6336" target="_blank" rel="noopener">Muslim, no. 2494</a>.</p>
+    </div>
+    <div class="notkutu">
+      <span class="not-etiket">İkaz</span>
+      <p>Bu hadis, Bedir Gazvesi'ne katılan sahâbeler için bir mağfiret müjdesidir. Ancak bu, onların hiçbir zaman hata yapmayacakları veya günah işlemeyecekleri anlamına gelmez.</p>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">3</span><span>Üçüncü fazilet: Bu gazveye katılan Müslümanların ve meleklerin fazileti</span></h4>
+  <div class="kisim-govde">
+    <p>Bedir Gazvesi'ne katılan Müslümanlar, Müslümanların en faziletlilerindendir. Aynı şekilde bu gazveye katılan melekler de meleklerin en faziletlilerindendir.</p>
+    <ul class="madde">
+      <li><strong>Delil:</strong> Rifâa bin Râfi' ez-Zurakî radıyallahu anh'ın hadisi:</li>
+    </ul>
+    <div class="blok hadis">
+      <span class="soyleyen">Rifâa bin Râfi' radıyallahu anh şöyle demiştir</span>
+      <p class="ar">«جَاءَ جِبْرِيلُ إِلَى النَّبِيِّ صَلَّى اللَّهُ عَلَيْهِ وَسَلَّمَ فَقَالَ: مَا تَعُدُّونَ أَهْلَ بَدْرٍ فِيكُمْ؟ قَالَ: مِنْ أَفْضَلِ الْمُسْلِمِينَ، أَوْ كَلِمَةً نَحْوَهَا، قَالَ: وَكَذَلِكَ مَنْ شَهِدَ بَدْرًا مِنَ الْمَلَائِكَةِ»</p>
+      <p class="tr">"Cebrâil aleyhisselâm, Nebî'ye <span class="sav">ﷺ</span> gelerek şöyle sordu: 'Bedir Gazvesi'ne katılanları aranızda nasıl değerlendiriyorsunuz?' Resûlullah <span class="sav">ﷺ</span> şöyle buyurdu: 'Onları Müslümanların en faziletlilerinden sayıyoruz.' Veya buna benzer bir söz söyledi. Cebrâil aleyhisselâm da şöyle dedi: 'Bedir Gazvesi'ne katılan melekler de bizim aramızda aynı konumdadır.'"</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/1681/6000" target="_blank" rel="noopener">Buhârî, no. 3992</a>.</p>
+    </div>
+  </div>
+
+
+  <h3 class="altbolum" id="b2-m2"><span class="no">2</span>Bu gazvenin isimleri</h3>
+
+  <ol class="sayili">
+    <li><strong>Gazvetu Bedri'l-Kubrâ</strong> (<span class="ar-ic" dir="rtl">غَزْوَةُ بَدْرٍ الْكُبْرَى</span>)
+      <ul class="madde"><li>Küçük Bedir Gazvesi'nden (Sefevân Gazvesi) ayırt etmek için bu isim verilmiştir.</li></ul></li>
+    <li><strong>Bedru'l-Kıtâl</strong> (<span class="ar-ic" dir="rtl">بَدْرُ الْقِتَالِ</span>)
+      <ul class="madde"><li>Müslümanlar ile müşrikler arasında kıtâl (savaş) gerçekleştiği için bu isim verilmiştir.</li></ul></li>
+    <li><strong>Yevmu'l-Furkân</strong> (<span class="ar-ic" dir="rtl">يَوْمُ الْفُرْقَانِ</span>)
+      <ul class="madde">
+        <li>Allah Teâlâ, Enfâl sûresinde bu gazveyi bu isimle zikretmiştir. Allah Teâlâ şöyle buyurmuştur:
+          <div class="blok ayet">
+            <span class="soyleyen">Enfâl Sûresi, 41. âyet</span>
+            <p class="ar">﴿وَمَا أَنْزَلْنَا عَلَىٰ عَبْدِنَا يَوْمَ الْفُرْقَانِ يَوْمَ الْتَقَى الْجَمْعَانِ﴾</p>
+            <p class="tr">"Furkân günü, yani iki ordunun karşılaştığı gün kulumuza indirdiğimiz şeye..."</p>
+            <p class="kaynak">📚 Enfâl, 41.</p>
+          </div></li>
+        <li><strong>Furkân:</strong> Bu gazve, hak ile bâtılı, İslâm ile şirki birbirinden ayıran bir gazve olduğu için bu isimle anılmıştır.</li>
+      </ul></li>
+    <li><strong>Bedru'l-Uzmâ</strong> (<span class="ar-ic" dir="rtl">بَدْرٌ الْعُظْمَى</span>)
+      <ul class="madde">
+        <li>Bazı tarih âlimleri bu ismi zikretmişlerdir.</li>
+        <li>Şanı ve kadri büyük olduğu için bu isim verilmiştir.</li>
+      </ul></li>
+    <li><strong>Bedru's-Sâniye</strong> (<span class="ar-ic" dir="rtl">بَدْرٌ الثَّانِيَةُ</span>)
+      <ul class="madde"><li>Sefevân Gazvesi, Bedru'l-Ûlâ olarak isimlendirildiği için bu gazveyi ondan ayırt etmek amacıyla Bedru's-Sâniye denilmiştir.</li></ul></li>
+  </ol>
+
+  <div class="notkutu">
+    <span class="not-etiket">İkaz</span>
+    <p>Allah Teâlâ, Kur'ân'da Bedir ismini açıkça zikretmiştir. Allah Teâlâ şöyle buyurmuştur:</p>
+    <div class="blok ayet">
+      <span class="soyleyen">Âl-i İmrân Sûresi, 123. âyet</span>
+      <p class="ar">﴿وَلَقَدْ نَصَرَكُمُ اللَّهُ بِبَدْرٍ وَأَنْتُمْ أَذِلَّةٌ ۖ فَاتَّقُوا اللَّهَ لَعَلَّكُمْ تَشْكُرُونَ﴾</p>
+      <p class="tr">"Andolsun, siz güçsüz bir hâlde iken Allah size Bedir'de yardım etmişti. Öyleyse Allah'tan korkun ki şükretmiş olasınız."</p>
+      <p class="kaynak">📚 Âl-i İmrân, 123.</p>
+    </div>
+  </div>
+
+
+  <h3 class="altbolum" id="b2-m3"><span class="no">3</span>Neden bu ismi aldı?</h3>
+
+  <p>Savaş, Bedir bölgesinde meydana geldiği için bu isimle anılmıştır. Bedir, Kızıldeniz kıyısındaki ticaret yolu üzerinde bulunan bir bölgedir. Şam'a giden kervanlar bu bölgeden geçiyorlardı.</p>
+
+
+  <h3 class="altbolum" id="b2-m4"><span class="no">4</span>Bu bölge neden Bedir ismini aldı?</h3>
+
+  <ul class="madde">
+    <li>Bu bölge, adını orada bulunan bir kuyudan almıştır. Kuyunun suyu çok berrak olduğu ve dolunayın (bedr) yansıması suda görülebildiği için bu isimle anıldığı söylenmiştir. <span class="kaynak">(📚 <a href="https://shamela.ws/book/26568/766" target="_blank" rel="noopener">Zurkânî, Şerhu'l-Mevâhib, 2/255</a>)</span></li>
+    <li>Diğer bir görüşe göre ise kuyuyu açan kişinin ismi Bedr bin el-Hâris (<span class="ar-ic" dir="rtl">بَدْرُ بْنُ الْحَارِثِ</span>) idi. Bu nedenle kuyu onun ismiyle anılmıştır. <span class="kaynak">(📚 <a href="https://shamela.ws/book/26568/766" target="_blank" rel="noopener">Zurkânî, Şerhu'l-Mevâhib, 2/255</a>; <a href="https://shamela.ws/book/23735/352" target="_blank" rel="noopener">Yâkût el-Hamevî, Mu'cemu'l-Buldân, 1/357</a>)</span></li>
+  </ul>
+
+
+  <h3 class="altbolum" id="b2-m5"><span class="no">5</span>Bedir nerede bulunmaktadır?</h3>
+
+  <p>Bedir, Medine'ye Mekke'den daha yakın bir bölgede bulunmaktadır.</p>
+  <ul class="madde">
+    <li><strong>Medine ile Bedir arasındaki mesafe:</strong> Resûlullah <span class="sav">ﷺ</span> döneminde kullanılan eski kervan yoluyla yaklaşık 257 km idi. Günümüzde ise Medine ile Bedir arasındaki kara yolu mesafesi yaklaşık 155 km'dir.</li>
+    <li><strong>Mekke ile Bedir arasındaki mesafe:</strong> Eski kervan yoluyla 400 km'den fazlaydı. Günümüzde ise Mekke ile Bedir arasındaki kara yolu mesafesi yaklaşık 350 km'dir.</li>
+  </ul>
+
+
+  <h3 class="altbolum" id="b2-m6"><span class="no">6</span>Bu gazve ne zaman gerçekleşti?</h3>
+
+  <h4 class="kisim"><span class="no">1</span><span>Yıl olarak</span></h4>
+  <div class="kisim-govde">
+    <ul class="madde"><li>Büyük Bedir Gazvesi, hicretin ikinci yılında gerçekleşmiştir. Bu konuda ihtilaf bulunmamaktadır. İbn Hacer, siyer âlimleri arasında bu konuda ihtilaf olmadığını belirtmiştir.</li></ul>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>Ay olarak</span></h4>
+  <div class="kisim-govde">
+    <ul class="madde"><li>Ramazan ayında gerçekleşmiştir. Bu konuda da ihtilaf bulunmamaktadır. İbn Hacer, siyer âlimleri arasında bu konuda ihtilaf olmadığını belirtmiştir.</li></ul>
+  </div>
+
+  <h4 class="kisim"><span class="no">3</span><span>Ayın kaçıncı gününde gerçekleştiği konusunda</span></h4>
+  <div class="kisim-govde">
+    <ol class="sayili">
+      <li><strong>Cumhurun görüşü:</strong> Ramazan ayının 17. gününde gerçekleşmiştir. İbn Ebi'l-İzz, İbn Teymiyye, İbn Kesîr, İbnu'l-Kayyim ve İbn Useymîn bu görüştedir.
+        <ul class="madde">
+          <li><strong>Birinci delil:</strong> İbn Mes'ûd radıyallahu anh'ın rivayeti:
+            <div class="blok hadis">
+              <span class="soyleyen">İbn Mes'ûd radıyallahu anh şöyle demiştir</span>
+              <p class="ar">«الْتَمِسُوا لَيْلَةَ الْقَدْرِ لِسَبْعَ عَشْرَةَ خَلَتْ مِنْ رَمَضَانَ، صَبِيحَةَ يَوْمِ بَدْرٍ، يَوْمَ الْفُرْقَانِ يَوْمَ الْتَقَى الْجَمْعَانِ»</p>
+              <p class="tr">"Kadir Gecesi'ni Ramazan ayının 17. gecesinde arayın. Çünkü onun sabahı, Bedir günüdür. O gün, Furkân günü, yani iki ordunun karşılaştığı gündür."</p>
+              <p class="kaynak">📚 <a href="https://shamela.ws/book/1733/11107" target="_blank" rel="noopener">Taberânî, el-Mu'cemu'l-Kebîr, no. 9074</a>.</p>
+            </div></li>
+          <li>Âlimlerin açıklamasına göre İbn Mes'ûd, Bedir Gazvesi'nin Kadir Gecesi'nin ardından gelen günde, yani Ramazan ayının 17. gününde gerçekleştiğini kastetmiştir.</li>
+        </ul>
+        <div class="notkutu">
+          <span class="not-etiket">Not</span>
+          <p>İbn Mes'ûd'dan Bedir Gazvesi'nin Ramazan ayının 19. gününde gerçekleştiğine dair başka bir rivayet de bulunmaktadır.</p>
+        </div>
+        <ul class="madde">
+          <li><strong>İkinci delil:</strong> Hasan bin Ali radıyallahu anhumâ'nın sözü:
+            <div class="blok alim">
+              <span class="soyleyen">Hasan bin Ali radıyallahu anhumâ şöyle demiştir</span>
+              <p class="ar">«كَانَتْ لَيْلَةُ الْفُرْقَانِ يَوْمَ الْتَقَى الْجَمْعَانِ لِسَبْعَ عَشْرَةَ مِنْ شَهْرِ رَمَضَانَ»</p>
+              <p class="tr">"Furkân gecesi, yani iki ordunun karşılaştığı günün gecesi, Ramazan ayının 17. gecesiydi."</p>
+              <p class="kaynak">📚 <a href="https://shamela.ws/book/9783/1045" target="_blank" rel="noopener">Taberî, Târîhu't-Taberî, 2/420</a>.</p>
+            </div></li>
+        </ul></li>
+      <li><strong>İkinci görüş:</strong> Ramazan ayının 12. gününde gerçekleşmiştir.
+        <ul class="madde"><li>İbn Hacer bu görüşü de zikretmiş ve 12. günün gazveye çıkış, 17. günün ise savaşın gerçekleştiği tarih olduğu şeklinde iki görüşün arasını cem etmiştir. Yani ona göre iki görüş arasında gerçekte bir ihtilaf bulunmamaktadır. Farklılık, hangi olayın esas alındığından kaynaklanmaktadır.</li></ul></li>
+      <li><strong>Üçüncü görüş:</strong> Ramazan ayının 19. gününde gerçekleşmiştir.
+        <div class="blok hadis">
+          <span class="soyleyen">İbn Mes'ûd radıyallahu anh'ın rivayeti</span>
+          <p class="ar">«كَانَتْ بَدْرٌ صَبِيحَةَ تِسْعَ عَشْرَةَ مِنْ رَمَضَانَ»</p>
+          <p class="tr">"Bedir Gazvesi, Ramazan ayının 19. gününün sabahında gerçekleşti."</p>
+          <p class="kaynak">📚 <a href="https://shamela.ws/book/9783/1044" target="_blank" rel="noopener">Taberî, Târîhu't-Taberî, 2/419</a>.</p>
+        </div>
+        <ul class="madde"><li>Ancak bu rivayetin sıhhati sabit değildir.</li></ul></li>
+    </ol>
+
+    <div class="notkutu">
+      <span class="not-etiket">Râcih görüş</span>
+      <p>Cumhurun görüşüdür. Yani Büyük Bedir Gazvesi, Ramazan ayının 17. gününde gerçekleşmiştir.</p>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">4</span><span>Haftanın hangi gününde gerçekleştiği konusunda</span></h4>
+  <div class="kisim-govde">
+    <ol class="sayili">
+      <li><strong>Cumhurun görüşü:</strong> Cuma günü gerçekleşmiştir. <a href="https://shamela.ws/book/9783/1045" target="_blank" rel="noopener">Yezîd bin Rûmân</a>, <a href="https://shamela.ws/book/9351/518" target="_blank" rel="noopener">Muhammed bin Sa'd</a>, <a href="https://shamela.ws/book/71/17191" target="_blank" rel="noopener">İbn Asâkir</a> ve İbn Kesîr bu görüştedir. <a href="https://shamela.ws/book/9351/518" target="_blank" rel="noopener">Muhammed bin Ali el-Bâkır</a>'dan da bu görüş nakledilmiştir. Ancak ondan gelen rivayetin sıhhati sabit değildir.</li>
+      <li><strong>Diğer görüş:</strong> Pazartesi günü gerçekleşmiştir.
+        <ul class="madde">
+          <li>Bu görüş, <a href="https://shamela.ws/book/9351/517" target="_blank" rel="noopener">Âmir bin Rebîa el-Bedrî</a> (<span class="ar-ic" dir="rtl">عَامِرُ بْنُ رَبِيعَةَ الْبَدْرِيُّ</span>) radıyallahu anh'dan rivayet edilmiştir.</li>
+          <li>İbn Sa'd, pazartesi gününe dair rivayetin şâz olduğunu, doğru olanın cuma günü olduğunu belirtmiştir:</li>
+        </ul>
+        <div class="blok alim">
+          <span class="soyleyen">İbn Sa'd rahimehullah (v. 230) şöyle demiştir</span>
+          <p class="ar">«وَهَذَا الثَّبْتُ أَنَّهُ يَوْمُ الْجُمُعَةِ، وَحَدِيثُ يَوْمِ الِاثْنَيْنِ شَاذٌّ»</p>
+          <p class="tr">"Sabit olan, Bedir Gazvesi'nin cuma günü gerçekleşmiş olmasıdır. Pazartesi günü gerçekleştiğine dair rivayet ise şâzdır."</p>
+          <p class="kaynak">📚 <a href="https://shamela.ws/book/9351/518" target="_blank" rel="noopener">İbn Sa'd, et-Tabakâtu'l-Kubrâ, 2/21</a>.</p>
+        </div></li>
+    </ol>
+
+    <div class="notkutu">
+      <span class="not-etiket">Râcih görüş</span>
+      <p>Bedir Gazvesi'nin cuma günü gerçekleşmiş olmasıdır. İbn Asâkir ve <a href="https://shamela.ws/book/12288/45" target="_blank" rel="noopener">İbn Abdilberr</a> de bu görüşü tercih etmişlerdir.</p>
+    </div>
+  </div>
+
 </section>
-</div></body></html>
+</div><script>
+(function(){
+  var b=document.body, perde=document.querySelector('.menu-perde');
+  function ac(){b.classList.add('menu-acik');}
+  function kapat(){b.classList.remove('menu-acik');}
+  document.querySelector('.menu-dugme').addEventListener('click',ac);
+  document.querySelector('.menu-kapat').addEventListener('click',kapat);
+  perde.addEventListener('click',kapat);
+  var linkler=[].slice.call(document.querySelectorAll('.menu a'));
+  linkler.forEach(function(a){a.addEventListener('click',kapat);});
+  var basliklar=linkler.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  function guncelle(){
+    var i=-1;
+    basliklar.forEach(function(h,k){ if(h.getBoundingClientRect().top<=window.innerHeight*0.3) i=k; });
+    linkler.forEach(function(a,k){a.classList.toggle('aktif',k===i);});
+    if(i>=0 && window.innerWidth>1180){
+      var a=linkler[i], m=document.querySelector('.menu'), r=a.getBoundingClientRect(), mr=m.getBoundingClientRect();
+      if(r.top<mr.top||r.bottom>mr.bottom) a.scrollIntoView({block:'nearest'});
+    }
+  }
+  window.addEventListener('scroll',guncelle,{passive:true});
+  guncelle();
+})();
+</script>
+</body></html>
