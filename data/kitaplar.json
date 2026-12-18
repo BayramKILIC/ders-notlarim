@@ -317,6 +317,14 @@
           "kisa": "Kitabın Önsözü",
           "baslik": "Kitabın Önsözü",
           "dosya": "02-kitabin-onsozu.html"
+        },
+        {
+          "id": "hadisler",
+          "etiket": "H",
+          "kisa": "Hadisler",
+          "baslik": "Derslerde Geçen Hadisler",
+          "alt": "Derslerde geçen hadislerin tam metinleri",
+          "dosya": "hadisler.html"
         }
       ]
     }

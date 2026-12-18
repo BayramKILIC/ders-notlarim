@@ -285,7 +285,19 @@
     );
 
     cerceve.title = bolumAdi(k, b);
-    cerceve.src = dosyaUrl(k, b);
+    cerceve.src = dosyaUrl(k, b) + (location.hash || '');
+
+    // Si l'on navigue dans le cadre vers un autre chapitre du même livre
+    // (ex. lien vers la page Hadisler), le fil d'Ariane suit.
+    cerceve.addEventListener('load', () => {
+      let yol;
+      try { yol = cerceve.contentWindow.location.pathname; } catch (e) { return; }
+      const dosya = decodeURIComponent(yol.split('/').pop()).replace(/\.html$/, '');
+      const gorunen = hazirlar.find((x) => x.dosya.replace(/\.html$/, '') === dosya) || b;
+      const simdi = ust.querySelector('.konum .simdi');
+      if (simdi) simdi.textContent = kisaAd(gorunen);
+      document.title = bolumAdi(k, gorunen) + ' · ' + k.baslik;
+    });
   }
 
   /* ---------- Hakkında : liste des cours ---------- */
