@@ -1,0 +1,1109 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kitâbu't-Tevhîd — Allah'ın Takdirlerine Sabretmenin İmandan Olması Bâbı</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Scheherazade+New:wght@400;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#123a5f;
+    --navy-soft:#1d5183;
+    --ink:#20262e;
+    --ink-soft:#4a5462;
+    --paper:#fbfaf7;
+    --card:#ffffff;
+    --rule:#e2ddd3;
+
+    --green:#1e6b46;
+    --green-bg:#eef7f1;
+    --green-edge:#a8d3bb;
+
+    --amber:#8a5a12;
+    --amber-bg:#fdf5e6;
+    --amber-edge:#e2c184;
+
+    --blue:#1a4f80;
+    --blue-bg:#eef4fa;
+    --blue-edge:#a9c6e2;
+
+    --bordo:#75194c;
+    --bordo-bg:#fbf2f6;
+    --bordo-edge:#e3c3d4;
+
+    --red:#8d2f2f;
+  }
+
+  *{box-sizing:border-box;}
+
+  body{
+    margin:0;
+    padding:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:"Source Serif 4","Cambria","Georgia",serif;
+    font-size:18px;
+    line-height:1.85;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  .sayfa{
+    max-width:820px;
+    margin:0 auto;
+    padding:0 26px 90px;
+  }
+
+  /* ---------- KAPAK ---------- */
+  header.kapak{
+    color:var(--bordo);
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:56px 0;
+    margin-bottom:60px;
+  }
+  header.kapak .marka{
+    font-size:.95rem;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    color:#d54220;
+    font-weight:600;
+    line-height:1.7;
+    max-width:26ch;
+  }
+  header.kapak .marka-cizgi{
+    width:120px;
+    height:1px;
+    background:var(--rule);
+    margin:26px auto 34px;
+  }
+  header.kapak h1{
+    font-size:clamp(3.3rem,9.5vw,5.8rem);
+    line-height:1.1;
+    color:var(--bordo);
+    margin:0;
+    font-weight:700;
+    letter-spacing:-.015em;
+    max-width:15ch;
+  }
+  header.kapak .altbaslik{
+    font-size:1.16rem;
+    color:var(--bordo);
+    font-style:italic;
+    margin:34px 0 0;
+    max-width:38ch;
+    line-height:1.7;
+  }
+  header.kapak .kunye{
+    margin-top:0;
+    padding-top:72px;
+    font-size:.94rem;
+    color:var(--bordo);
+    letter-spacing:.09em;
+  }
+  header.kapak .kapak-ayet{
+    max-width:540px;
+    margin:0 auto 10px;
+    font-size:1.04rem;
+    line-height:1.75;
+    letter-spacing:0;
+    font-style:italic;
+    color:var(--bordo);
+  }
+  header.kapak .kapak-ayet-kaynak{
+    margin:0;
+    font-size:.86rem;
+    letter-spacing:.12em;
+    text-transform:uppercase;
+    color:var(--ink-soft);
+  }
+  header.kapak .kunye .cizgi{
+    width:56px;
+    height:2px;
+    background:var(--bordo);
+    margin:0 auto 18px;
+  }
+  .besmele{
+    font-family:"Scheherazade New",serif;
+    font-size:2.5rem;
+    color:var(--bordo);
+    direction:rtl;
+    margin:0 0 46px;
+  }
+
+  /* ---------- NÂKID ---------- */
+  section.nakid{margin-bottom:70px;}
+
+  .nakid-baslik{
+    background:var(--navy);
+    color:#fff;
+    border-radius:4px;
+    padding:22px 28px;
+    margin-bottom:34px;
+  }
+  .nakid-baslik .etiket{
+    display:block;
+    font-size:.74rem;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    opacity:.72;
+    margin-bottom:8px;
+  }
+  .nakid-baslik h2{
+    margin:0;
+    font-size:1.42rem;
+    line-height:1.45;
+    font-weight:600;
+  }
+
+  /* ---------- METİN (müellifin sözü) ---------- */
+  .metin{
+    background:var(--bordo-bg);
+    border:1px solid var(--bordo-edge);
+    border-top:5px solid var(--bordo);
+    border-radius:4px;
+    padding:28px 32px 26px;
+    margin:0 0 20px;
+  }
+  .metin .metin-etiket{
+    display:flex;
+    align-items:center;
+    flex-wrap:wrap;
+    gap:8px 12px;
+    font-size:.78rem;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    font-weight:700;
+    color:var(--bordo);
+    margin-bottom:18px;
+  }
+  .metin .metin-etiket .rozet{
+    background:var(--bordo);
+    color:#fff;
+    padding:3px 11px;
+    border-radius:3px;
+    letter-spacing:.2em;
+  }
+  .metin .ar{
+    font-family:"Scheherazade New",serif;
+    font-size:2rem;
+    line-height:2.1;
+    direction:rtl;
+    text-align:right;
+    color:var(--bordo);
+    margin:0 0 18px;
+  }
+  .metin .tr{
+    margin:0;
+    padding-top:16px;
+    border-top:1px dotted var(--bordo-edge);
+    font-size:1.06rem;
+  }
+
+  /* ---------- ŞERH AYRACI ---------- */
+  .serh-ayrac{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin:54px 0 10px;
+    color:var(--navy);
+  }
+  .serh-ayrac::before,.serh-ayrac::after{
+    content:"";
+    flex:1;
+    height:2px;
+    background:var(--navy-soft);
+    opacity:.35;
+  }
+  .serh-ayrac span{
+    font-size:1.05rem;
+    font-weight:700;
+    letter-spacing:.32em;
+    text-transform:uppercase;
+  }
+
+  h3.altbolum{
+    font-size:1.55rem;
+    line-height:1.4;
+    color:var(--navy);
+    margin:60px 0 20px;
+    padding-bottom:12px;
+    border-bottom:3px solid var(--rule);
+    font-weight:700;
+  }
+  h3.altbolum .no{
+    display:inline-block;
+    min-width:38px;
+    height:38px;
+    line-height:38px;
+    text-align:center;
+    background:var(--navy-soft);
+    color:#fff;
+    border-radius:50%;
+    font-size:1rem;
+    margin-right:13px;
+    vertical-align:3px;
+  }
+
+  p{margin:0 0 17px;}
+
+  h4.kisim{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:1.2rem;
+    color:var(--navy-soft);
+    margin:34px 0 12px;
+    font-weight:700;
+  }
+  h4.kisim .no{
+    flex:0 0 auto;
+    width:28px;
+    height:28px;
+    line-height:25px;
+    text-align:center;
+    border-radius:50%;
+    border:2px solid var(--navy-soft);
+    background:var(--card);
+    font-size:.82rem;
+  }
+  .kisim-govde{
+    border-left:2px solid var(--rule);
+    margin-left:13px;
+    padding-left:27px;
+  }
+
+  .delil{
+    display:grid;
+    grid-template-columns:34px 1fr;
+    gap:0 18px;
+    margin:30px 0;
+    padding-bottom:8px;
+    border-bottom:1px dotted var(--rule);
+  }
+  .delil:last-of-type{border-bottom:none;}
+  .delil > .no{
+    width:34px;
+    height:34px;
+    line-height:34px;
+    text-align:center;
+    border-radius:50%;
+    background:var(--navy);
+    color:#fff;
+    font-size:.88rem;
+    font-weight:700;
+    margin-top:2px;
+  }
+  .delil > .govde > .blok:first-child{margin-top:0;}
+  .delil-etiket{
+    font-size:.8rem;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    font-weight:700;
+    color:var(--navy);
+    margin:6px 0 12px;
+  }
+  .delil > .govde > .delil-etiket + .blok{margin-top:0;}
+
+  .ikaz{
+    background:var(--card);
+    border:1px solid var(--rule);
+    border-left:5px solid var(--red);
+    border-radius:4px;
+    padding:20px 26px 6px;
+    margin:28px 0;
+  }
+  .ikaz .ikaz-etiket{
+    display:block;
+    font-size:.8rem;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    font-weight:700;
+    color:var(--red);
+    margin-bottom:10px;
+  }
+  .ikaz ol.sayili{margin:10px 0 14px;}
+  ol.sayili li p.alt-tanim{margin:10px 0 0;padding-left:14px;border-left:2px solid var(--rule);}
+  ol.sayili > li > p{margin:12px 0 0;}
+  ol.sayili li .blok{margin:16px 0 8px;}
+  ul.madde li .blok{margin:14px 0 8px;}
+  ol.sayili > li ul.madde{margin:12px 0 4px;}
+  h4.kisim .baslik-alt{font-weight:400;color:var(--ink);}
+  h4.kisim .lafz-ar{font-family:"Scheherazade New",serif;font-weight:700;font-size:1.08em;line-height:1;color:var(--bordo);margin-left:8px;white-space:nowrap;}
+  .ar-ic{font-family:"Scheherazade New",serif;font-size:1.25em;line-height:1;unicode-bidi:isolate;display:inline-block;white-space:nowrap;}
+  .lafz{margin:22px 0;text-align:center;}
+  .lafz .ar-buyuk{display:block;font-family:"Scheherazade New",serif;font-size:1.7rem;line-height:1.9;color:var(--bordo);}
+  .lafz .lafz-tr{display:block;margin-top:2px;color:var(--ink-soft);}
+  .bolum-baslik{
+    margin:60px 0 28px;
+    padding:15px 18px;
+    text-align:center;
+    font-size:1.3rem;
+    font-weight:700;
+    line-height:1.4;
+    color:var(--navy);
+    background:var(--card);
+    border-top:2px solid var(--navy-soft);
+    border-bottom:2px solid var(--navy-soft);
+  }
+  .notkutu{background:var(--card);border:1px solid var(--rule);border-left:5px solid var(--navy-soft);border-radius:3px;padding:22px 24px 6px;margin:32px 0;}
+  .notkutu .not-etiket{display:block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:var(--navy-soft);margin-bottom:12px;}
+  ul.ikili{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:9px 30px;list-style:none;margin:26px 0;padding:0;}
+  ul.ikili li{position:relative;padding-left:18px;line-height:1.7;}
+  ul.ikili li::before{content:"";position:absolute;left:0;top:11px;width:6px;height:6px;background:var(--navy-soft);transform:rotate(45deg);}
+
+  /* ---------- VURGU ---------- */
+  .vurgu{
+    font-size:1.24rem;
+    line-height:1.7;
+    color:var(--navy);
+    font-weight:600;
+    border-left:4px solid var(--navy-soft);
+    padding:6px 0 6px 20px;
+    margin:30px 0;
+  }
+  .vurgu-buyuk{
+    font-size:1.42rem;
+    line-height:1.6;
+    text-align:center;
+    color:var(--navy);
+    font-weight:700;
+    margin:38px 0;
+    padding:26px 22px;
+    background:var(--card);
+    border-top:2px solid var(--navy-soft);
+    border-bottom:2px solid var(--navy-soft);
+  }
+  strong{color:var(--navy);font-weight:700;}
+  .sav{font-family:"Scheherazade New",serif;font-size:1.2em;line-height:1;font-weight:400;}
+
+  /* ---------- ALINTI BLOKLARI ---------- */
+  .blok{
+    border-radius:4px;
+    padding:22px 26px;
+    margin:26px 0;
+    border-left-width:5px;
+    border-left-style:solid;
+  }
+  .blok .ar{
+    font-family:"Scheherazade New",serif;
+    font-size:1.75rem;
+    line-height:2.05;
+    direction:rtl;
+    text-align:right;
+    margin-bottom:14px;
+  }
+  .blok .tr{margin:0 0 12px;}
+  .blok .kaynak{
+    font-size:.9rem;
+    color:var(--ink-soft);
+    font-style:italic;
+    margin:0;
+    padding-top:10px;
+    border-top:1px dotted currentColor;
+  }
+  .blok .soyleyen{
+    display:block;
+    font-size:.79rem;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    font-weight:600;
+    margin-bottom:13px;
+  }
+
+  .ayet{background:var(--green-bg);border-left-color:var(--green-edge);}
+  .ayet .ar,.ayet .soyleyen{color:var(--green);}
+
+  .alim{background:var(--amber-bg);border-left-color:var(--amber-edge);}
+  .alim .ar,.alim .soyleyen{color:var(--amber);}
+
+  .hadis{background:var(--blue-bg);border-left-color:var(--blue-edge);}
+  .hadis .ar,.hadis .soyleyen{color:var(--blue);}
+
+  /* ---------- LİSTELER ---------- */
+  ul.madde{
+    list-style:none;
+    padding:0;
+    margin:20px 0;
+  }
+  ul.madde li{
+    position:relative;
+    padding:7px 0 7px 26px;
+  }
+  ul.madde li::before{
+    content:"◆";
+    position:absolute;
+    left:2px;
+    color:var(--navy-soft);
+    font-size:.68rem;
+    top:12px;
+  }
+
+  ul.madde.yildiz{margin:22px 0;}
+  ul.madde.yildiz > li{padding:10px 0 10px 28px;}
+  ul.madde.yildiz > li::before{
+    content:"✦";
+    left:0;
+    color:var(--amber);
+    font-size:.85rem;
+    top:9px;
+  }
+  ul.madde.yildiz > li + li{border-top:1px solid var(--rule);}
+  ul.madde.yildiz > li .notkutu{margin:14px 0 4px;}
+
+  ol.sayili{
+    list-style:none;
+    counter-reset:sira;
+    padding:0;
+    margin:22px 0;
+  }
+  ol.sayili > li{
+    counter-increment:sira;
+    position:relative;
+    padding:10px 0 10px 46px;
+    border-bottom:1px dotted var(--rule);
+  }
+  ol.sayili > li:last-child{border-bottom:none;}
+  ol.sayili > li::before{
+    content:counter(sira);
+    position:absolute;
+    left:0;
+    top:13px;
+    width:30px;
+    height:30px;
+    line-height:27px;
+    text-align:center;
+    border-radius:50%;
+    border:2px solid var(--navy-soft);
+    color:var(--navy-soft);
+    background:var(--card);
+    font-size:.84rem;
+    font-weight:700;
+  }
+
+  /* ---------- ÖZET ---------- */
+  .ozet{
+    background:var(--card);
+    border:1px solid var(--rule);
+    border-top:4px solid var(--navy);
+    border-radius:4px;
+    padding:26px 30px;
+    margin-top:34px;
+  }
+  .ozet h4{
+    margin:0 0 16px;
+    color:var(--navy);
+    font-size:1.06rem;
+    letter-spacing:.06em;
+    text-transform:uppercase;
+  }
+  .ozet ul{margin:0;padding-left:22px;}
+  .ozet li{margin-bottom:11px;}
+  .ozet li:last-child{margin-bottom:0;}
+
+  .ayirac{
+    text-align:center;
+    color:var(--rule);
+    letter-spacing:.5em;
+    margin:38px 0;
+    font-size:.8rem;
+  }
+
+  footer{
+    margin-top:70px;
+    padding-top:26px;
+    border-top:3px double var(--rule);
+    text-align:center;
+    color:#d54220;
+    font-size:.9rem;
+  }
+  footer .marka{
+    font-size:1rem;
+    color:#d54220;
+    font-weight:600;
+    letter-spacing:.1em;
+    margin-bottom:6px;
+  }
+
+  @media (max-width:620px){
+    body{font-size:16.5px;}
+    .sayfa{padding:0 16px 60px;}
+    header.kapak h1{font-size:2.8rem;}
+    .besmele{font-size:2rem;}
+    .nakid-baslik h2{font-size:1.16rem;}
+    h3.altbolum{font-size:1.3rem;margin:48px 0 16px;}
+    h3.altbolum .no{min-width:32px;height:32px;line-height:32px;font-size:.9rem;}
+    .metin{padding:22px 18px 20px;}
+    .metin .ar{font-size:1.65rem;line-height:2;}
+    .blok{padding:18px 18px;}
+    .ikaz{padding:18px 18px 4px;}
+    .kisim-govde{margin-left:0;padding-left:14px;}
+    .delil{grid-template-columns:28px 1fr;gap:0 10px;}
+    .delil > .no{width:28px;height:28px;line-height:28px;font-size:.8rem;}
+    .blok .ar{font-size:1.5rem;line-height:1.95;}
+    .vurgu-buyuk{font-size:1.18rem;padding:20px 16px;}
+    .vurgu{font-size:1.1rem;}
+  }
+
+  @media print{
+    @page{margin:18mm 16mm;}
+    body{background:#fff;font-size:11.5pt;}
+    .sayfa{max-width:none;padding:0;}
+    section.nakid{page-break-before:always;}
+    section.nakid:first-of-type{page-break-before:auto;}
+    .ayirac{display:none;}
+    header.kapak{
+      min-height:238mm;
+      page-break-after:always;
+      margin-bottom:0;
+    }
+    header.kapak h1{font-size:54pt;}
+    .besmele{font-size:26pt;}
+    section.nakid{page-break-inside:auto;}
+    .nakid-baslik{page-break-after:avoid;background:var(--navy) !important;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    .metin,.blok,.ozet,.vurgu-buyuk{page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+    h3.altbolum,.serh-ayrac{page-break-after:avoid;}
+  }
+  .kaynak a{color:inherit;text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;}
+  .kaynak a:hover{text-decoration-style:solid;}
+
+  /* ---------- İÇİNDEKİLER ---------- */
+  .toc-btn{position:fixed;right:20px;bottom:20px;z-index:50;background:var(--navy);color:#fff;border:none;border-radius:30px;padding:12px 20px;font:inherit;font-size:.92rem;font-weight:600;letter-spacing:.04em;cursor:pointer;box-shadow:0 6px 18px rgba(18,58,95,.28);}
+  .toc-btn:hover{background:var(--navy-soft);}
+  .toc-panel{position:fixed;top:0;right:0;bottom:0;z-index:60;width:min(380px,88vw);background:var(--card);border-left:1px solid var(--rule);box-shadow:-10px 0 30px rgba(0,0,0,.12);transform:translateX(105%);transition:transform .25s ease;display:flex;flex-direction:column;}
+  .toc-panel.acik{transform:none;}
+  .toc-ust{display:flex;align-items:center;justify-content:space-between;padding:18px 22px;border-bottom:3px solid var(--rule);}
+  .toc-ust strong{font-size:.85rem;letter-spacing:.18em;text-transform:uppercase;}
+  .toc-kapat{background:none;border:none;font-size:1.6rem;line-height:1;color:var(--ink-soft);cursor:pointer;padding:0 4px;}
+  .toc-liste{overflow-y:auto;padding:10px 22px 30px;font-size:.95rem;line-height:1.5;}
+  .toc-liste a{color:var(--ink);text-decoration:none;display:block;}
+  .toc-liste a:hover{color:var(--navy-soft);}
+  .toc-grup{margin-top:16px;}
+  .toc-grup > a{font-weight:700;color:var(--navy);padding:6px 0;border-bottom:1px solid var(--rule);}
+  .toc-grup ul{list-style:none;margin:6px 0 0;padding:0 0 0 12px;}
+  .toc-grup li a{padding:5px 0;color:var(--ink-soft);}
+  .toc-ortu{position:fixed;inset:0;z-index:55;background:rgba(20,30,40,.25);display:none;}
+  .toc-ortu.acik{display:block;}
+  .bolum-baslik,h3.altbolum{scroll-margin-top:16px;}
+  @media print{.toc-btn,.toc-panel,.toc-ortu{display:none !important;}}
+</style>
+<style>.sayfa > section.nakid:first-of-type{margin-top:32px;}</style>
+</head>
+<body>
+<div class="sayfa">
+
+<!-- ================= BÂB ================= -->
+<section class="nakid">
+  <div class="nakid-baslik">
+    <span class="etiket">Kitâbu't-Tevhîd</span>
+    <h2>Allah'ın takdirlerine sabretmenin imandan olması bâbı</h2>
+  </div>
+
+  <!-- ---------- METİN ---------- -->
+  <div class="metin">
+    <div class="metin-etiket"><span class="rozet">Bâb</span>Müellif rahimehullah dedi ki</div>
+    <p class="ar">«بَابُ مِنَ الْإِيمَانِ بِاللَّهِ الصَّبْرُ عَلَى أَقْدَارِ اللَّهِ»</p>
+    <p class="tr">Allah'ın takdirlerine sabretmenin imandan olması bâbı.</p>
+  </div>
+
+  <!-- ---------- ŞERH ---------- -->
+  <div class="serh-ayrac"><span>Şerh</span></div>
+
+  <div class="bolum-baslik">Bâb için önsöz</div>
+
+
+  <h3 class="altbolum"><span class="no">1</span>Bu bâbın Kitâbu't-Tevhîd ile münasebeti</h3>
+
+  <p>Allah'ın takdir ettiği kadere, insanlar için takdir ettiği elemlere, hissî ve manevî acılara karşı sabretmemiz vaciptir. Bunlar karşısında isyan etmek ise tevhidin kemaline münafî olan hususlardandır.</p>
+
+
+  <h3 class="altbolum"><span class="no">2</span>Bu bâbın önceki bâblarla (Tevekkül, Recâ ve Havf) münasebeti</h3>
+
+  <ol class="sayili">
+    <li>Bunların hepsi kalbin amellerindendir. Sabır da bu amellerden biridir. Bu yüzden müellif, kalp amelleriyle devam etmiştir.</li>
+    <li><strong>Bir önceki bâbla münasebeti</strong>
+      <p>Kunût ve Allah'ın tuzağından emin olmak, havf ve recâ ile bağlantılıdır. Havf ve recâ ise ancak sabırla gerçekleşir. Sabreden kişi, havf ve recâ ibadetlerini elde eder.</p>
+    </li>
+  </ol>
+
+
+  <h3 class="altbolum"><span class="no">3</span>Bâbın başlığının manası</h3>
+
+  <p>Allah'ın takdir ettiği musibetlere karşı sabretmek, imanın vaciplerinden biridir.</p>
+
+
+  <h3 class="altbolum"><span class="no">4</span>Başlığın detaylı manası</h3>
+
+  <h4 class="kisim"><span class="no">1</span><span>Mine'l-îmân <span class="lafz-ar" dir="rtl">مِنَ الْإِيمَانِ</span></span></h4>
+  <div class="kisim-govde">
+    <ul class="madde">
+      <li>Buradaki "min" <span class="ar-ic" dir="rtl">(مِنْ)</span>, teb'îdiyye <span class="ar-ic" dir="rtl">(التَّبْعِيضِيَّةُ)</span> içindir. Yani sabır, imanın şubelerinden biridir.</li>
+      <li>Burada imandan maksat, hem İslâm'ı hem de imanı kapsayan manadır.</li>
+      <li>İman; dil ile söylenen söz, kalp ile itikat ve azalarla amel etmektir.</li>
+      <li>Sabreden kişi kalbiyle amel ettiği gibi azalarıyla da sabretmelidir.</li>
+    </ul>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>Es-sabr <span class="lafz-ar" dir="rtl">الصَّبْرُ</span></span></h4>
+  <div class="kisim-govde">
+    <ul class="madde">
+      <li><strong>Lügat manası:</strong> Habs <span class="ar-ic" dir="rtl">(الْحَبْسُ)</span>, yani hapsetmek ve keff <span class="ar-ic" dir="rtl">(الْكَفُّ)</span>, yani men etmektir.</li>
+      <li><strong>Allah'ın kaderine sabretmenin şer'î manası:</strong>
+        <div class="blok alim">
+          <span class="soyleyen">İbnu'l-Kayyim rahimehullah (v. 751)</span>
+          <p class="ar">«حَبْسُ النَّفْسِ عَنِ الْجَزَعِ، وَاللِّسَانِ عَنِ التَّشَكِّي وَالتَّسَخُّطِ، وَالْجَوَارِحِ عَنْ لَطْمِ الْخُدُودِ وَشَقِّ الْجُيُوبِ وَنَحْوِهِمَا»</p>
+          <p class="tr">"Nefsi sabırsızlık ve feryattan, dili şikâyet ve hoşnutsuzluk ifade etmekten, azaları ise yanaklara vurmak ve elbiselerin yakalarını yırtmak gibi davranışlardan alıkoymaktır."</p>
+          <p class="kaynak">📚 <a href="https://shamela.ws/book/252/60" target="_blank" rel="noopener">İbnu'l-Kayyim, 'Uddetu's-Sâbirîn ve Zahîratu'ş-Şâkirîn, s. 15.</a></p>
+        </div>
+      </li>
+    </ul>
+  </div>
+
+  <h4 class="kisim"><span class="no">3</span><span>Alâ akdârillâh <span class="lafz-ar" dir="rtl">عَلَى أَقْدَارِ اللَّهِ</span></span></h4>
+  <div class="kisim-govde">
+    <p>"Akdâr" ifadesinin iki tefsiri vardır:</p>
+    <ol class="sayili">
+      <li>Allah'ın takdir ettiği bütün musibetleri kapsar. Yani yalnızca kevnî kader kastedilmektedir.</li>
+      <li>Allah'ın şer'î ve kevnî takdirlerini kapsar. Bu tefsir, sabrın bütün çeşitlerini içerir. Yani Allah'ın emirlerini yerine getirmeye ve yasaklarından kaçınmaya sabretmek (şer'î kader) ile Allah'ın takdir ettiği musibetlere karşı sabretmek (kevnî kader).</li>
+    </ol>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">5</span>Bazı meseleler</h3>
+
+  <h4 class="kisim"><span class="no">1</span><span>Birinci mesele <span class="baslik-alt">&mdash; Musibetlere karşı sabretmeyip hoşnutsuzluk göstermek, kâfirlerin ahlakındandır</span></span></h4>
+  <div class="kisim-govde">
+    <p>Allah Teâlâ şöyle buyurmuştur:</p>
+
+    <div class="blok ayet">
+      <span class="soyleyen">Hûd Sûresi, 9. âyet</span>
+      <p class="ar">﴿وَلَئِنْ أَذَقْنَا الْإِنْسَانَ مِنَّا رَحْمَةً ثُمَّ نَزَعْنَاهَا مِنْهُ إِنَّهُ لَيَئُوسٌ كَفُورٌ﴾</p>
+      <p class="tr">"Eğer insana katımızdan bir rahmet tattırır, sonra da onu kendisinden çekip alırsak, şüphesiz o, ümitsizliğe düşer ve nankörlük eder."</p>
+      <p class="kaynak">📚 Hûd, 9.</p>
+    </div>
+
+    <p>Katâde rahimehullah, bu âyeti tefsir ederken şöyle demiştir:</p>
+
+    <div class="blok alim">
+      <span class="soyleyen">Katâde rahimehullah (v. 117)</span>
+      <p class="ar">«إِذَا ابْتُلِيَ بِبَلَاءٍ لَمْ يَصْبِرْ عَلَيْهِ»</p>
+      <p class="tr">"Bir musibetle imtihan edildiğinde ona sabretmez."</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/8658/1998" target="_blank" rel="noopener">İbn Ebî Hâtim, Tefsîru'l-Kur'âni'l-Azîm, 6/2008 (Hûd, 9. âyetin tefsiri).</a></p>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>İkinci mesele <span class="baslik-alt">&mdash; Allah'ın takdirine sabretmenin üç rüknü vardır</span></span></h4>
+  <div class="kisim-govde">
+    <p>İbnu'l-Kayyim rahimehullah, <em>el-Vâbilu's-Sayyib</em> ve <em>Medâricu's-Sâlikîn</em> adlı eserlerinde bunu zikretmiştir.</p>
+
+    <ol class="sayili">
+      <li>Nefsi öfkelenmekten ve hoşnutsuzluk göstermekten men etmek.</li>
+      <li>Dili şikâyet ve hoşnutsuzluk ifade etmekten men etmek.</li>
+      <li>Azaları öfkelenerek ağıt yakmak, yanaklara vurmak ve elbiseleri yırtmak gibi günahlardan men etmek.</li>
+    </ol>
+
+    <p class="kaynak">📚 <a href="https://shamela.ws/book/216/1" target="_blank" rel="noopener">İbnu'l-Kayyim, el-Vâbilu's-Sayyib, s. 5.</a> <a href="https://shamela.ws/book/8370/649" target="_blank" rel="noopener">İbnu'l-Kayyim, Medâricu's-Sâlikîn, 2/155.</a></p>
+
+    <div class="ozet">
+      <p>Bu üç rükünden biri ortadan kalkarsa kişinin sabrı bozulmuş olur ve kişi günahkâr sayılır.</p>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">3</span><span>Üçüncü mesele <span class="baslik-alt">&mdash; Müellif neden sabrı zikredip rızayı zikretmemiştir?</span></span></h4>
+  <div class="kisim-govde">
+    <p>Müellif, bâbın başlığında "Mine'l-îmâni billâhi es-sabru" demiş, ancak rızayı zikretmemiştir.</p>
+    <p>Bunun sebebi, rıza ile sabır arasında fark olmasıdır. Allah'ın takdirine sabretmek mutlak olarak vaciptir. Ancak Allah'ın takdirine rıza göstermek her zaman vacip değildir. Bu, tafsilat gerektiren bir konudur.</p>
+    <p>Rıza, bazı durumlarda vaciptir (Allah'ın emirlerine rıza göstermek gibi), bazı durumlarda ise müstehaptır.</p>
+  </div>
+
+
+  <div class="bolum-baslik">Teğâbün, 11</div>
+
+  <div class="blok ayet">
+    <span class="soyleyen">Teğâbün Sûresi, 11. âyet</span>
+    <p class="ar">﴿مَا أَصَابَ مِنْ مُصِيبَةٍ إِلَّا بِإِذْنِ اللَّهِ﴾</p>
+    <p class="tr">"Allah'ın izni olmadan hiçbir musibet isabet etmez."</p>
+    <p class="kaynak">📚 Teğâbün, 11.</p>
+  </div>
+
+  <div class="notkutu"><span class="not-etiket">Not</span>
+    <p>Âyetin tamamı şöyledir:</p>
+    <div class="blok ayet">
+      <span class="soyleyen">Teğâbün Sûresi, 11. âyet</span>
+      <p class="ar">﴿مَا أَصَابَ مِنْ مُصِيبَةٍ إِلَّا بِإِذْنِ اللَّهِ ۗ وَمَنْ يُؤْمِنْ بِاللَّهِ يَهْدِ قَلْبَهُ ۚ وَاللَّهُ بِكُلِّ شَيْءٍ عَلِيمٌ﴾</p>
+      <p class="tr">"Allah'ın izni olmadan hiçbir musibet isabet etmez. Kim Allah'a iman ederse, Allah onun kalbini hidayete erdirir. Allah her şeyi hakkıyla bilendir."</p>
+      <p class="kaynak">📚 Teğâbün, 11.</p>
+    </div>
+  </div>
+
+
+  <h3 class="altbolum"><span class="no">1</span>Âyetin genel manası</h3>
+
+  <p>Allah bu âyette, bütün musibetlerin (nefse, mala isabet edenler gibi) O'nun takdirinden, yani kaza ve kaderinden olduğunu haber veriyor. Bunu bilen kul, sabır ve rızaya muvaffak olur ve kalbi Allah'ın takdirine karşı mutmain olur. Allah da bundan dolayı kulunun imanını kuvvetlendirir.</p>
+
+
+  <h3 class="altbolum"><span class="no">2</span>Âyetin Kitâbu't-Tevhîd ile münasebeti</h3>
+
+  <p>Allah'ın takdir ettiği musibetlere karşı sabretmemek, tevhidin kemaline münafîdir. Sabretmek ise tevhidin kemalindendir.</p>
+
+
+  <h3 class="altbolum"><span class="no">3</span>Âyetin bâbla münasebeti</h3>
+
+  <p>Allah'ın takdir ettiği musibetlere karşı sabretmek, imanın vaciplerinden biridir.</p>
+
+
+  <h3 class="altbolum"><span class="no">4</span>Âyetin detaylı manası</h3>
+
+  <h4 class="kisim"><span class="no">1</span><span>Mâ esâbe min musîbetin <span class="lafz-ar" dir="rtl">مَا أَصَابَ مِنْ مُصِيبَةٍ</span></span></h4>
+  <div class="kisim-govde">
+    <p>"Musîbet" kelimesi nekiradır (belirsiz). Nefiy edatı olan "mâ"dan <span class="ar-ic" dir="rtl">(مَا)</span> sonra geldiği için umum ifade eder. Yani bütün musibetleri kapsar.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>İllâ biiznillâh <span class="lafz-ar" dir="rtl">إِلَّا بِإِذْنِ اللَّهِ</span></span></h4>
+  <div class="kisim-govde">
+    <p>Yani musibetler ancak Allah'ın kevnî kaderiyle isabet eder.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">3</span><span>Ve men yu'min billâhi <span class="lafz-ar" dir="rtl">وَمَنْ يُؤْمِنْ بِاللَّهِ</span></span></h4>
+  <div class="kisim-govde">
+    <p>Yani kim bu musibetlerin Allah'tan geldiğini bilir ve buna itikat ederse...</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">4</span><span>Yehdi kalbehû <span class="lafz-ar" dir="rtl">يَهْدِ قَلْبَهُ</span></span></h4>
+  <div class="kisim-govde">
+    <p>Bu ifadenin farklı tefsirleri vardır. Bunlardan dört tanesini zikredeceğiz:</p>
+    <ol class="sayili">
+      <li><strong>Ali bin Ebî Talha'nın İbn Abbâs'tan rivayeti ve Alkame'nin tefsiri:</strong>
+        <p>Allah, onun kalbine yakîn verir. Kişinin kalbi ferah, mutmain ve huzurlu olur. Çünkü Allah'ın kaderine teslim olmuştur. İmanı zayıf olan kişinin ise tam aksine kalbi sürekli huzursuz olur.</p>
+      </li>
+      <li><strong>Mukâtil'in tefsiri:</strong>
+        <p>"Bi'l-istircâ" <span class="ar-ic" dir="rtl">(بِالِاسْتِرْجَاعِ)</span>, yani kişi şöyle der:</p>
+        <div class="lafz">
+          <span class="ar-buyuk" dir="rtl">إِنَّا لِلَّهِ وَإِنَّا إِلَيْهِ رَاجِعُونَ</span>
+          <span class="lafz-tr"><em>İnnâ lillâhi ve innâ ileyhi râci'ûn.</em><br>"Şüphesiz biz Allah'a aidiz ve O'na döneceğiz."</span>
+        </div>
+      </li>
+      <li><strong>İbn Sâib ve İbn Kuteybe'nin tefsiri:</strong>
+        <p>Kişi imtihan edildiğinde sabreder, kendisine nimet verildiğinde şükreder ve zulme uğradığında affeder.</p>
+      </li>
+      <li><strong>Zeccâc'ın tefsiri:</strong>
+        <p>"Onu hidayete ermiş kılar." <span class="ar-ic" dir="rtl">(يَجْعَلُهُ مُهْتَدِيًا)</span> Yani Allah, onun kalbini hidayete erdirir ve doğru yol üzere olmasını sağlar.</p>
+      </li>
+    </ol>
+    <p class="kaynak">📚 <a href="https://shamela.ws/book/23619/2055" target="_blank" rel="noopener">İbnu'l-Cevzî, Zâdu'l-Mesîr fî İlmi't-Tefsîr, 4/293.</a></p>
+
+    <p>Bu dört tefsir arasında zıtlık bulunmadığı için hepsi doğru olabilir. Çünkü tefsirde şöyle bir kaide vardır:</p>
+    <div class="lafz">
+      <span class="ar-buyuk" dir="rtl">إِذَا تَعَدَّدَتْ أَقْوَالُ الْمُفَسِّرِينَ وَلَمْ يَكُنْ بَيْنَهَا تَعَارُضٌ، أَمْكَنَ حَمْلُ الْآيَةِ عَلَيْهَا جَمِيعًا</span>
+      <span class="lafz-tr">"Müfessirlerin görüşleri birden fazla olur ve aralarında bir çelişki bulunmazsa âyet, bu manaların hepsini kapsayacak şekilde tefsir edilebilir."</span>
+    </div>
+  </div>
+
+  <h3 class="altbolum"><span class="no">5</span>Bazı meseleler</h3>
+
+  <h4 class="kisim"><span class="no">1</span><span>Birinci mesele <span class="baslik-alt">&mdash; Sabrın hükmü nedir?</span></span></h4>
+  <div class="kisim-govde">
+    <ul class="madde">
+      <li>İbn Teymiyye rahimehullah'ın belirttiği gibi, asıl olarak sabrın üç çeşidi de vaciptir. Nitekim Allah Teâlâ bu konuda şöyle buyurmuştur:</li>
+    </ul>
+
+    <div class="blok ayet">
+      <span class="soyleyen">Âl-i İmrân Sûresi, 200. âyet</span>
+      <p class="ar">﴿يَا أَيُّهَا الَّذِينَ آمَنُوا اصْبِرُوا وَصَابِرُوا وَرَابِطُوا وَاتَّقُوا اللَّهَ لَعَلَّكُمْ تُفْلِحُونَ﴾</p>
+      <p class="tr">"Ey iman edenler! Sabredin, sabırda direnç gösterin, hazırlıklı ve kararlı olun ve Allah'tan korkun ki kurtuluşa eresiniz."</p>
+      <p class="kaynak">📚 Âl-i İmrân, 200.</p>
+    </div>
+
+    <p class="kaynak">📚 <a href="https://shamela.ws/book/21499/132" target="_blank" rel="noopener">İbn Teymiyye, el-Furkân beyne Evliyâi'r-Rahmân ve Evliyâi'ş-Şeytân, s. 136.</a></p>
+
+    <ul class="madde">
+      <li>Ancak bazı durumlarda sabrın hükmü bu asıldan farklı olabilir.
+        <ul class="madde">
+          <li>Örneğin, müstehap ibadetleri yerine getirmekte sabretmek müstehaptır.</li>
+          <li>Mekruhlardan kaçınmak için sabretmek de müstehaptır.</li>
+          <li>Mekruh olan hususların terkinde sabretmemek ise mekruhtur.</li>
+        </ul>
+      </li>
+    </ul>
+
+    <p class="kaynak">📚 <a href="https://shamela.ws/book/252/99" target="_blank" rel="noopener">İbnu'l-Kayyim, 'Uddetu's-Sâbirîn ve Zahîratu'ş-Şâkirîn, s. 54.</a></p>
+  </div>
+
+  <h4 class="kisim"><span class="no">2</span><span>İkinci mesele <span class="baslik-alt">&mdash; Sabır üç kısma ayrılır</span></span></h4>
+  <div class="kisim-govde">
+    <ol class="sayili">
+      <li><strong>Sabr ale'l-me'mûr</strong> <span class="ar-ic" dir="rtl">(الصَّبْرُ عَلَى الْمَأْمُورِ)</span>, Allah'a itaat üzere sabretmek: Allah'ın emirlerini yerine getirmeye gayret etmek ve bu konuda sabırlı olmak.</li>
+      <li><strong>Sabr ani'l-mahzûr</strong> <span class="ar-ic" dir="rtl">(الصَّبْرُ عَنِ الْمَحْظُورِ)</span>, Allah'ın yasaklarına karşı sabretmek: Günah işlemekten kaçınmak ve bu konuda sabırlı olmak.</li>
+      <li><strong>Sabr ale'l-makdûr</strong> <span class="ar-ic" dir="rtl">(الصَّبْرُ عَلَى الْمَقْدُورِ)</span>, Allah'ın takdir ettiği musibetlere karşı sabretmek.
+        <p>Bu da iki kısma ayrılır:</p>
+        <ul class="madde">
+          <li>İnsanların hiçbir müdahalesinin olmadığı musibetler: Hastalık gibi.</li>
+          <li>İnsanların fiilleriyle kulun malına, ırzına veya canına isabet eden musibetler: Bunlara karşı sabretmek daha zordur. Çünkü insanın nefsinde intikam alma duygusu vardır. Bu sabır mertebesine ancak nebiler ve sıddıklar ulaşabilir.</li>
+        </ul>
+        <p class="kaynak">📚 <a href="https://shamela.ws/book/145376/139" target="_blank" rel="noopener">İbn Teymiyye, Câmi'u'l-Mesâil (Kâide fi's-Sabr), 1/166–167.</a></p>
+      </li>
+    </ol>
+
+    <p class="kaynak">📚 <a href="https://shamela.ws/book/252/98" target="_blank" rel="noopener">İbnu'l-Kayyim, 'Uddetu's-Sâbirîn ve Zahîratu'ş-Şâkirîn, s. 53–54.</a></p>
+
+    <p><strong>İnsanlar tarafından gelen musibetlere sabretmeye yardımcı olan bazı hususlar:</strong></p>
+    <ul class="madde">
+      <li>Kulların fiillerini Allah'ın yarattığını düşünmek. Kulların fiillerine değil, onları yaratan Allah'a bakmak. Allah dilerse bu fiilleri yaptırır, dilerse yaptırmaz.</li>
+      <li>Bu musibetlerin günahlardan dolayı olduğunu unutmamak ve intikam duygusu beslemek yerine istiğfar ile meşgul olmak.</li>
+      <li>Sabrettiği takdirde Allah'ın vereceği sevabı düşünmek. Allah Teâlâ şöyle buyurmuştur:
+        <p><strong>"Bir kötülüğün karşılığı, onun gibi bir kötülüktür. Ama kim affeder ve barışı sağlarsa, onun mükâfatı Allah'a aittir. Şüphesiz O, zalimleri sevmez." (Şûrâ, 40)</strong></p>
+      </li>
+      <li>Nefsinde intikam duygusu besleyen kişiyi Allah zelil kılar. Ancak affeden kişiyi Allah izzetli kılar. Nitekim Resûlullah ﷺ şöyle buyurmuştur:
+        <p><strong>"Allah, affetmesi sebebiyle bir kulun ancak izzetini artırır." (Müslim, 2588)</strong></p>
+      </li>
+      <li>İbn Teymiyye rahimehullah, toplam 20 husus zikretmiştir. Bizler bunlardan dördüyle yetiniyoruz.</li>
+    </ul>
+
+    <p class="kaynak">📚 <a href="https://shamela.ws/book/145376/141" target="_blank" rel="noopener">İbn Teymiyye, Câmi'u'l-Mesâil (Kâide fi's-Sabr), 1/168–174.</a></p>
+  </div>
+
+  <h4 class="kisim"><span class="no">3</span><span>Üçüncü mesele <span class="baslik-alt">&mdash; Sabrın faziletleri</span></span></h4>
+  <div class="kisim-govde">
+    <p>İmam Ahmed rahimehullah, Kur'an'da sabrın yaklaşık doksan yerde zikredildiğini söylemiştir.</p>
+    <p class="kaynak">📚 <a href="https://shamela.ws/book/11274/77" target="_blank" rel="noopener">İbnu'l-Kayyim, 'Uddetu's-Sâbirîn ve Zahîratu'ş-Şâkirîn, s. 71.</a></p>
+
+    <ol class="sayili">
+      <li>Resûlullah ﷺ şöyle buyurmuştur:
+        <div class="blok hadis">
+          <span class="soyleyen">Resûlullah ﷺ</span>
+          <p class="ar">«الطُّهُورُ شَطْرُ الْإِيمَانِ، وَالْحَمْدُ لِلَّهِ تَمْلَأُ الْمِيزَانَ، وَسُبْحَانَ اللَّهِ وَالْحَمْدُ لِلَّهِ تَمْلَآنِ أَوْ تَمْلَأُ مَا بَيْنَ السَّمَاوَاتِ وَالْأَرْضِ، وَالصَّلَاةُ نُورٌ، وَالصَّدَقَةُ بُرْهَانٌ، وَالصَّبْرُ ضِيَاءٌ، وَالْقُرْآنُ حُجَّةٌ لَكَ أَوْ عَلَيْكَ، كُلُّ النَّاسِ يَغْدُو فَبَائِعٌ نَفْسَهُ فَمُعْتِقُهَا أَوْ مُوبِقُهَا»</p>
+          <p class="tr">"Temizlik imanın yarısıdır. Elhamdülillah sözü teraziyi doldurur. Sübhanallah ve elhamdülillah sözleri göklerle yer arasını doldurur. Namaz bir nurdur, sadaka bir delildir, <strong>sabır bir ışıktır.</strong> Kur'an senin lehine veya aleyhine bir delildir. Her insan sabahleyin çıkar ve nefsini satar. Böylece ya onu azat eder ya da helak eder."</p>
+          <p class="kaynak">📚 <a href="https://shamela.ws/book/1727/482" target="_blank" rel="noopener">Müslim, 223.</a> Ebû Mâlik el-Eş'arî radıyallâhu anh rivayet etmiştir.</p>
+        </div>
+      </li>
+
+      <li>Sabır, kula verilen en büyük hayırlardan biridir. Resûlullah ﷺ şöyle buyurmuştur:
+        <div class="blok hadis">
+          <span class="soyleyen">Resûlullah ﷺ</span>
+          <p class="ar">«وَمَنْ يَتَصَبَّرْ يُصَبِّرْهُ اللَّهُ، وَمَا أُعْطِيَ أَحَدٌ عَطَاءً خَيْرًا وَأَوْسَعَ مِنَ الصَّبْرِ»</p>
+          <p class="tr">"Kim sabretmeye çalışırsa Allah ona sabır verir. <strong>Hiç kimseye sabırdan daha hayırlı ve daha geniş bir nimet verilmemiştir.</strong>"</p>
+          <p class="kaynak">📚 <a href="https://shamela.ws/book/1681/2367" target="_blank" rel="noopener">Buhârî, 1469.</a> Ebû Saîd el-Hudrî radıyallâhu anh rivayet etmiştir.</p>
+        </div>
+      </li>
+
+      <li>Sabreden kişi, Allah'ın yardımına (nasrına) kavuşacaktır. Resûlullah ﷺ şöyle buyurmuştur:
+        <div class="blok hadis">
+          <span class="soyleyen">Resûlullah ﷺ</span>
+          <p class="ar">«وَاعْلَمْ أَنَّ النَّصْرَ مَعَ الصَّبْرِ، وَأَنَّ الْفَرَجَ مَعَ الْكَرْبِ، وَأَنَّ مَعَ الْعُسْرِ يُسْرًا»</p>
+          <p class="tr">"<strong>Bil ki yardım sabırla,</strong> ferahlık sıkıntıyla beraberdir ve şüphesiz zorlukla beraber bir kolaylık vardır."</p>
+          <p class="kaynak">📚 <a href="https://shamela.ws/book/25794/2025" target="_blank" rel="noopener">Ahmed bin Hanbel, el-Musned, 2803.</a> İbn Abbâs radıyallâhu anhumâ rivayet etmiştir.</p>
+        </div>
+      </li>
+
+      <li>Ömer bin Hattâb radıyallâhu anh şöyle demiştir:
+        <div class="blok alim">
+          <span class="soyleyen">Ömer bin Hattâb radıyallâhu anh</span>
+          <p class="ar">«وَجَدْنَا خَيْرَ عَيْشِنَا بِالصَّبْرِ»</p>
+          <p class="tr">"Hayatımızın en hayırlı dönemlerini sabır sayesinde yaşadık."</p>
+          <p class="kaynak">📚 <a href="https://shamela.ws/book/1681/9701" target="_blank" rel="noopener">Buhârî, Kitâbu'r-Rikâk, Bâbu's-sabri an mehârimillâh (ta'lîkan), 8/99.</a></p>
+        </div>
+
+        <p>İbn Mes'ûd radıyallâhu anh şöyle demiştir:</p>
+        <div class="blok alim">
+          <span class="soyleyen">Abdullah bin Mes'ûd radıyallâhu anh</span>
+          <p class="ar">«الصَّبْرُ نِصْفُ الْإِيمَانِ، وَالْيَقِينُ الْإِيمَانُ كُلُّهُ»</p>
+          <p class="tr">"<strong>Sabır, imanın yarısıdır.</strong> Yakîn ise imanın tamamıdır."</p>
+          <p class="kaynak">📚 <a href="https://shamela.ws/book/10660/148" target="_blank" rel="noopener">el-Beyhakî, Şu'abu'l-Îmân, 1/151.</a> <a href="https://shamela.ws/book/1733/10588" target="_blank" rel="noopener">et-Taberânî, el-Mu'cemu'l-Kebîr, 9/104.</a></p>
+        </div>
+
+        <p>Sabır neden imanın yarısıdır? Çünkü şeriat, emredilen işler ve yasaklardan oluşur. Emirleri yerine getirmek ve yasaklardan kaçınmak için sabır gerekir.</p>
+      </li>
+
+      <li>İbn Teymiyye rahimehullah, sabır ve yakîn sayesinde kişinin dinde imamlık mertebesine ulaşacağını belirtmiştir. Nitekim Allah Teâlâ şöyle buyurmuştur:
+        <div class="blok ayet">
+          <span class="soyleyen">Secde Sûresi, 24. âyet</span>
+          <p class="ar">﴿وَجَعَلْنَا مِنْهُمْ أَئِمَّةً يَهْدُونَ بِأَمْرِنَا لَمَّا صَبَرُوا وَكَانُوا بِآيَاتِنَا يُوقِنُونَ﴾</p>
+          <p class="tr">"Sabrettikleri ve âyetlerimize kesin olarak inandıkları zaman, onların içinden emrimizle doğru yolu gösteren imamlar kıldık."</p>
+          <p class="kaynak">📚 Secde, 24.</p>
+        </div>
+
+        <p>İbn Teymiyye rahimehullah şöyle demiştir:</p>
+        <div class="blok alim">
+          <span class="soyleyen">İbn Teymiyye rahimehullah (v. 728)</span>
+          <p class="ar">«وَجَعَلَ الْإِمَامَةَ فِي الدِّينِ مَوْرُوثَةً عَنِ الصَّبْرِ وَالْيَقِينِ»</p>
+          <p class="tr">"Allah, dinde imamlık mertebesini sabır ve yakînin neticesi kılmıştır."</p>
+          <p class="kaynak">📚 <a href="https://shamela.ws/book/7289/4619" target="_blank" rel="noopener">İbn Teymiyye, Mecmû'u'l-Fetâvâ, 10/39.</a></p>
+        </div>
+      </li>
+    </ol>
+  </div>
+
+  <h4 class="kisim"><span class="no">4</span><span>Dördüncü mesele <span class="baslik-alt">&mdash; Sabrın çeşitlerinden hangisi daha faziletlidir?</span></span></h4>
+  <div class="kisim-govde">
+    <p>İbn Teymiyye ve İbnu'l-Kayyim rahimehumallah'a göre sıralama şu şekildedir:</p>
+    <ol class="sayili">
+      <li>Allah'a itaat üzere sabretmek.</li>
+      <li>Günahlardan kaçınmaya sabretmek.</li>
+      <li>Allah'ın takdir ettiği musibetlere karşı sabretmek.</li>
+    </ol>
+
+    <p><strong>Neden bu şekilde sıralanmıştır?</strong></p>
+    <p>Çünkü Allah'ın emirlerini yerine getirmek, <em>maksûd li-zâtihî</em> <span class="ar-ic" dir="rtl">(مَقْصُودٌ لِذَاتِهِ)</span>, yani bizzat kendisi için istenilen bir şeydir.</p>
+    <p>Yasakları terk etmek ise <em>maksûd li-gayrihî</em> <span class="ar-ic" dir="rtl">(مَقْصُودٌ لِغَيْرِهِ)</span>, yani başka bir gaye için istenilen bir şeydir. Bu gaye de taatleri daha iyi yerine getirmektir.</p>
+
+    <div class="notkutu">
+      <span class="not-etiket">İkaz</span>
+      <ul class="madde">
+        <li>Kişilerin hâllerine göre bu sıralama değişebilir. Örneğin bir kişi, gece kalkıp ibadet etmeye kolayca sabredebilir ancak bazı günahlardan kaçınmakta zorlanabilir. Bu kişi için söz konusu günahlardan kaçınmaya sabretmek daha faziletlidir.
+          <p>İbnu'l-Kayyim rahimehullah şu örneği vermiştir: Çok malı olmasına rağmen cimrilik yapan bir zenginin, nefsine karşı koyarak sadaka vermesi, onun için gece namazı kılmaktan ve nafile oruç tutmaktan daha faziletlidir. (<em>'Uddetu's-Sâbirîn</em>)</p>
+        </li>
+        <li>Sabrın çeşidine göre de bu sıralama değişebilir. Örneğin bir musibet çok büyükse, üç çocuğu aynı anda vefat eden bir kişinin bu musibete sabretmesi, bazı taatleri yerine getirmeye sabretmesinden daha faziletli olabilir.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h4 class="kisim"><span class="no">5</span><span>Beşinci mesele <span class="baslik-alt">&mdash; İnsanların musibet anındaki mertebeleri</span></span></h4>
+  <div class="kisim-govde">
+    <ol class="sayili">
+      <li><strong>Sabır göstermeyenler, isyan edenler:</strong> İttifakla haramdır.</li>
+      <li><strong>Sabır gösterenler:</strong> İttifakla vaciptir.</li>
+      <li><strong>Rıza gösterenler:</strong> Bunun vacip veya müstehap olduğu söylenmiştir. Râcih olan görüşe göre müstehaptır. Çünkü herkes bu mertebeye ulaşamaz ve bu konuda bir emir gelmemiştir.</li>
+      <li><strong>Şükür gösterenler:</strong> Bu da ittifakla müstehaptır.</li>
+    </ol>
+  </div>
+
+  <h4 class="kisim"><span class="no">6</span><span>Altıncı mesele <span class="baslik-alt">&mdash; Sabır lafzı mutlak ve takyitli olarak kullanıldığında ne ifade eder?</span></span></h4>
+  <div class="kisim-govde">
+    <p>Sabır lafzı kayıtsız (mutlak) olarak zikredildiğinde, sabrın üç çeşidini de kapsar.</p>
+    <p>Ancak sabır, takva ile birlikte zikredildiğinde durum değişir. Nitekim Allah Teâlâ Yûsuf Sûresi'nde şöyle buyurmuştur:</p>
+
+    <div class="blok ayet">
+      <span class="soyleyen">Yûsuf Sûresi, 90. âyet</span>
+      <p class="ar">﴿إِنَّهُ مَنْ يَتَّقِ وَيَصْبِرْ فَإِنَّ اللَّهَ لَا يُضِيعُ أَجْرَ الْمُحْسِنِينَ﴾</p>
+      <p class="tr">"Şüphesiz kim Allah'tan sakınır ve sabrederse, Allah muhsinlerin mükâfatını zayi etmez."</p>
+      <p class="kaynak">📚 Yûsuf, 90.</p>
+    </div>
+
+    <p>Bu durumda:</p>
+    <ul class="madde">
+      <li><strong>Takva:</strong> Allah'ın emirlerini yerine getirmeyi ve yasaklarından kaçınmayı kapsar.</li>
+      <li><strong>Sabır:</strong> Allah'ın takdir ettiği musibetlere karşı sabretmeyi ifade eder.</li>
+    </ul>
+
+    <p>İbn Teymiyye rahimehullah da sabır ve takvanın birlikte zikredildiği yerlerde sabrın, Allah'ın takdir ettiklerine sabretmeyi; takvanın ise Allah'ın emirlerini yerine getirmeyi kapsadığını açıklamıştır.</p>
+    <p class="kaynak">📚 <a href="https://shamela.ws/book/7289/5036" target="_blank" rel="noopener">İbn Teymiyye, Mecmû'u'l-Fetâvâ, 10/456.</a> <a href="https://shamela.ws/book/7289/5087" target="_blank" rel="noopener">İbn Teymiyye, Mecmû'u'l-Fetâvâ, 10/507.</a></p>
+
+    <div class="lafz">
+      <span class="ar-buyuk" dir="rtl">أَنَّ دَلَالَةَ اللَّفْظِ فِي الشَّرْعِ تَتَنَوَّعُ بِحَسَبِ الْإِفْرَادِ وَالِاقْتِرَانِ</span>
+      <span class="lafz-tr">"Şeriatta bir lafzın delalet ettiği mana, tek başına veya başka bir lafızla birlikte kullanılmasına göre değişiklik gösterir."</span>
+    </div>
+    <p class="kaynak">📚 Bkz. <a href="https://shamela.ws/book/7289/4854" target="_blank" rel="noopener">İbn Teymiyye, Mecmû'u'l-Fetâvâ, 10/274.</a></p>
+
+    <p><strong>Örnek:</strong> Sabır lafzı tek başına zikredildiğinde sabrın üç çeşidini de kapsar. Ancak takva ile birlikte zikredildiğinde sabır, Allah'ın takdirlerine sabretmeyi; takva ise emirleri yerine getirmeyi ve yasaklardan kaçınmayı ifade eder.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">7</span><span>Yedinci mesele <span class="baslik-alt">&mdash; Masiyetlere karşı sabretmek iki kısma ayrılır</span></span></h4>
+  <div class="kisim-govde">
+    <ol class="sayili">
+      <li>Allah korkusundan dolayı kendini günah işlemekten men etmek. Nitekim Allah Teâlâ şöyle buyurmuştur:
+        <div class="blok ayet">
+          <span class="soyleyen">Nâziât Sûresi, 40-41. âyetler</span>
+          <p class="ar">﴿وَأَمَّا مَنْ خَافَ مَقَامَ رَبِّهِ وَنَهَى النَّفْسَ عَنِ الْهَوَىٰ ۝ فَإِنَّ الْجَنَّةَ هِيَ الْمَأْوَىٰ﴾</p>
+          <p class="tr">"Kim Rabbinin huzurunda durmaktan korkar ve nefsini hevâsından alıkoyarsa, şüphesiz onun varacağı yer cennettir."</p>
+          <p class="kaynak">📚 Nâziât, 40-41.</p>
+        </div>
+      </li>
+      <li>Allah korkusuyla birlikte, O'ndan utanarak masiyet işlemekten kaçınmak. Bu da ihsanın derecelerinden biridir.</li>
+    </ol>
+    <p>İkinci mertebe, birincisinden daha üstündür.</p>
+  </div>
+
+  <h4 class="kisim"><span class="no">8</span><span>Sekizinci mesele <span class="baslik-alt">&mdash; Allah, sevdiği kullarını neden ibtilâya uğratır?</span></span></h4>
+  <div class="kisim-govde">
+    <p>Şeyh Süleyman bin Abdullah rahimehullah, bunun iki sebebini zikretmiştir:</p>
+    <ol class="sayili">
+      <li>Kulunun günahlarını silmek için.</li>
+      <li>Kulunu tövbeye yöneltmek için. Çünkü tövbe, kulda tezellül (Allah karşısında zillet ve tevazu) meydana getirir ve onu kibirden korur.</li>
+    </ol>
+
+    <div class="blok alim">
+      <span class="soyleyen">Süleyman bin Abdullah rahimehullah (v. 1233)</span>
+      <p class="ar">«فَإِنْ قُلْتَ: كَيْفَ يَبْتَلِي اللَّهُ أَحْبَابَهُ؟! قِيلَ: لَمَّا كَانَ أَحَدٌ لَا يَخْلُو مِنْ ذَنْبٍ كَانَ الِابْتِلَاءُ تَطْهِيرًا لَهُمْ ... وَلِأَنَّ ذَلِكَ يَدْعُو إِلَى التَّوْبَةِ، فَإِنَّ اللَّهَ تَعَالَى يَبْتَلِي الْعِبَادَ بِعَذَابِ الدُّنْيَا لِيَتُوبُوا مِنَ الذُّنُوبِ»</p>
+      <p class="tr">"Eğer: Allah sevdiklerini nasıl ibtilâya uğratır? dersen, şöyle denir: Hiç kimse günahtan uzak olmadığı için ibtilâ onlar için bir temizlenmedir... Ayrıca bu, tövbeye çağırır. Çünkü Allah Teâlâ, kulları günahlardan tövbe etsinler diye onları dünya azabıyla imtihan eder."</p>
+      <p class="kaynak">📚 <a href="https://shamela.ws/book/2378/476" target="_blank" rel="noopener">Süleyman bin Abdullah, Teysîru'l-Azîzi'l-Hamîd, s. 449–450.</a></p>
+    </div>
+  </div>
+
+  <h3 class="altbolum"><span class="no">6</span>Âyetten çıkarılan faydalar</h3>
+
+  <ol class="sayili">
+    <li>Hayır Allah katında takdir edildiği gibi, şer de Allah katında takdir edilmiştir.</li>
+    <li>Bu âyette Allah, imanın büyük bir nimet olduğunu açıklıyor. İman, kalplerin hidayete ermesine vesiledir.</li>
+    <li>Allah'ın ilmi her şeyi kuşatır.</li>
+    <li>İyiliğin karşılığı iyiliktir.</li>
+    <li>Tevfîk hidayeti Allah'a hastır. Kişi istediği kadar çabalasın, bir başkasının kalbine hidayeti yerleştiremez.</li>
+    <li>Allah'ın takdir ettiği musibetlere karşı sabretmenin fazileti.</li>
+    <li>Amel, imanın cüzlerindendir.</li>
+    <li>Sabrın sonuçlarından biri de hidayettir. Sabır, kalbin hidayetine sebeptir.</li>
+  </ol>
+
+  <h3 class="altbolum"><span class="no">7</span>El-Hilye'de zikredilen bir kıssa</h3>
+
+  <p>Ebû Ali er-Râzî şöyle demiştir:</p>
+  <p>"Fudayl bin İyâd ile otuz yıl beraber bulundum. Oğlu Ali'nin vefat ettiği gün dışında onun güldüğünü veya tebessüm ettiğini hiç görmedim. Bunun sebebini kendisine sorduğumda şöyle dedi:"</p>
+
+  <div class="blok alim">
+    <span class="soyleyen">Fudayl bin İyâd rahimehullah (v. 187)</span>
+    <p class="ar">«إِنَّ اللَّهَ عَزَّ وَجَلَّ أَحَبَّ أَمْرًا، فَأَحْبَبْتُ مَا أَحَبَّ اللَّهُ»</p>
+    <p class="tr">"Şüphesiz Allah azze ve celle bir şeyi sevdi, ben de Allah'ın sevdiği şeyi sevdim."</p>
+    <p class="kaynak">📚 <a href="https://shamela.ws/book/10495/2800" target="_blank" rel="noopener">Ebû Nuaym, Hilyetu'l-Evliyâ, 8/100.</a></p>
+  </div>
+
+  <p><strong>Bunun sabır ve rızadan kaynaklandığını söyleyebilir miyiz?</strong></p>
+  <p>Hayır, söyleyemeyiz. Çünkü Resûlullah ﷺ, kendi çocuğu vefat ettiğinde gözyaşı dökmüştür.</p>
+  <p>Bu yüzden İbn Teymiyye rahimehullah, bu kıssa hakkında bazı açıklamalarda bulunmuştur.</p>
+  <p class="kaynak">📚 Bkz. <a href="https://shamela.ws/book/7289/4627" target="_blank" rel="noopener">İbn Teymiyye, Mecmû'u'l-Fetâvâ, 10/47.</a></p>
+
+</section>
+
+<footer>
+  <div class="marka">İlim Dersleri</div>
+  <div>Kitâbu't-Tevhîd</div>
+</footer>
+
+</div>
+<button class="toc-btn" type="button" aria-controls="toc-panel" aria-expanded="false">☰ İçindekiler</button>
+<div class="toc-ortu"></div>
+<nav class="toc-panel" id="toc-panel" aria-label="İçindekiler">
+  <div class="toc-ust"><strong>İçindekiler</strong><button class="toc-kapat" type="button" aria-label="Kapat">×</button></div>
+  <div class="toc-liste"></div>
+</nav>
+<script>
+(function(){
+  var liste=document.querySelector('.toc-liste'),panel=document.querySelector('.toc-panel'),ortu=document.querySelector('.toc-ortu'),btn=document.querySelector('.toc-btn');
+  function metin(el){var c=el.cloneNode(true);c.querySelectorAll('.no').forEach(function(n){n.remove();});c.querySelectorAll('br').forEach(function(b){b.replaceWith(' · ');});return c.textContent.replace(/\s+/g,' ').trim();}
+  var grup=null,ul=null,n=0;
+  var bas=document.createElement('div');bas.className='toc-grup';
+  var ba=document.createElement('a');ba.href='#';ba.textContent='Başa dön';ba.onclick=function(e){e.preventDefault();window.scrollTo({top:0,behavior:'smooth'});kapat();};
+  bas.appendChild(ba);liste.appendChild(bas);
+  document.querySelectorAll('.bolum-baslik, h3.altbolum').forEach(function(el){
+    n++;if(!el.id)el.id='b'+n;
+    var a=document.createElement('a');a.href='#'+el.id;a.onclick=kapat;
+    if(el.classList.contains('bolum-baslik')){
+      grup=document.createElement('div');grup.className='toc-grup';
+      a.textContent=metin(el);grup.appendChild(a);ul=document.createElement('ul');grup.appendChild(ul);liste.appendChild(grup);
+    }else{
+      var no=el.querySelector('.no');a.textContent=(no?no.textContent+'. ':'')+metin(el);
+      var li=document.createElement('li');li.appendChild(a);
+      if(!ul){grup=document.createElement('div');grup.className='toc-grup';ul=document.createElement('ul');grup.appendChild(ul);liste.appendChild(grup);}
+      ul.appendChild(li);
+    }
+  });
+  function ac(){panel.classList.add('acik');ortu.classList.add('acik');btn.setAttribute('aria-expanded','true');}
+  function kapat(){panel.classList.remove('acik');ortu.classList.remove('acik');btn.setAttribute('aria-expanded','false');}
+  btn.onclick=ac;ortu.onclick=kapat;document.querySelector('.toc-kapat').onclick=kapat;
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')kapat();});
+})();
+</script>
+</body>
+</html>
