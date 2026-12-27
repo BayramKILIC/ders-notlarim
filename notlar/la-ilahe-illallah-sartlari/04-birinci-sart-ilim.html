@@ -534,10 +534,62 @@
     .metin,.blok,.ozet,.vurgu-buyuk{page-break-inside:avoid;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
     h3.altbolum,.serh-ayrac{page-break-after:avoid;}
   }
+  /* ---------- İÇİNDEKİLER MENÜSÜ ---------- */
+  html{scroll-behavior:smooth;}
+  h3.altbolum{scroll-margin-top:24px;}
+  .menu{position:fixed;top:0;left:0;bottom:0;width:290px;background:var(--card);border-right:1px solid var(--rule);
+        overflow-y:auto;padding:26px 18px 40px;z-index:50;font-size:.86rem;line-height:1.5;}
+  .menu-baslik{font-weight:700;color:var(--bordo);letter-spacing:.04em;font-size:.95rem;margin:0 6px 14px;padding-bottom:10px;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;align-items:center;}
+  .menu-kapat{display:none;background:none;border:0;font-size:1.6rem;line-height:1;color:var(--ink-soft);cursor:pointer;padding:0 4px;}
+  .menu ol{list-style:none;margin:0;padding:0;}
+  .menu li{margin:0;}
+  .menu a{display:flex;gap:10px;align-items:flex-start;text-decoration:none;color:var(--ink);padding:8px 8px;border-radius:6px;}
+  .menu a:hover{background:var(--blue-bg);color:var(--navy);}
+  .menu a.aktif{background:var(--blue-bg);color:var(--navy);font-weight:600;}
+  .menu .m-no{flex:0 0 auto;min-width:24px;height:24px;border-radius:50%;background:var(--navy);color:#fff;font-size:.75rem;
+              display:inline-flex;align-items:center;justify-content:center;margin-top:1px;font-weight:600;}
+  .menu-dugme{display:none;position:fixed;bottom:18px;right:18px;z-index:60;background:var(--navy);color:#fff;border:0;border-radius:999px;
+              padding:11px 18px;font:inherit;font-size:.95rem;font-weight:600;box-shadow:0 4px 14px rgba(0,0,0,.22);cursor:pointer;}
+  .menu-perde{display:none;position:fixed;inset:0;background:rgba(20,26,34,.45);z-index:55;}
+  @media (min-width:1181px){ body{padding-left:290px;} }
+  @media (max-width:1180px){
+    .menu{top:auto;left:0;right:0;width:auto;max-height:78vh;border-right:0;border-top:1px solid var(--rule);
+          border-radius:16px 16px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.18);transform:translateY(105%);transition:transform .25s ease;
+          padding:18px 14px calc(24px + env(safe-area-inset-bottom));font-size:.95rem;z-index:70;}
+    body.menu-acik .menu{transform:none;}
+    body.menu-acik .menu-perde{display:block;}
+    .menu-kapat{display:block;}
+    .menu-dugme{display:block;}
+    .menu a{padding:10px 8px;}
+  }
+  @media print{ .menu,.menu-dugme,.menu-perde{display:none !important;} body{padding-left:0 !important;} }
+  .menu .m-grup{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:var(--bordo);margin:16px 8px 4px;line-height:1.5;}
+  .menu .m-grup:first-child{margin-top:4px;}
 </style>
 <style>.sayfa > section.nakid:first-of-type{margin-top:32px;}</style>
 </head>
 <body>
+<nav class="menu" aria-label="İçindekiler">
+  <div class="menu-baslik"><span>İçindekiler</span><button class="menu-kapat" aria-label="Kapat">×</button></div>
+  <div class="m-grup">Birinci Şart · İlim</div>
+  <ol>
+      <li><a href="#m1"><span class="m-no">1</span><span>Lâ ilâhe illallah için ilim neden şart koşulmuştur?</span></a></li>
+      <li><a href="#m2"><span class="m-no">2</span><span>İlim kelimesinin lügat manası</span></a></li>
+      <li><a href="#m3"><span class="m-no">3</span><span>İlmin şer‘î manası nedir?</span></a></li>
+      <li><a href="#m4"><span class="m-no">4</span><span>İlim şartı, âlimler tarafından farklı ibarelerle ifade edilmiştir</span></a></li>
+      <li><a href="#m5"><span class="m-no">5</span><span>Lâ ilâhe illallah'ın ilim şartı dört hususu kapsamaktadır</span></a></li>
+      <li><a href="#m6"><span class="m-no">6</span><span>Lâ ilâhe illallah'ın ilim şartını yerine getirmek isteyen kişinin ne yapması gerekir?</span></a></li>
+      <li><a href="#m7"><span class="m-no">7</span><span>İdrak etmenin (ilmin) dereceleri</span></a></li>
+      <li><a href="#m8"><span class="m-no">8</span><span>İlim şartıyla neyi izale ediyoruz?</span></a></li>
+      <li><a href="#m9"><span class="m-no">9</span><span>Cehaletin hâlleri nelerdir?</span></a></li>
+      <li><a href="#m10"><span class="m-no">10</span><span>Lâ ilâhe illallah'ın ilim şartının delilleri nelerdir?</span></a></li>
+      <li><a href="#m11"><span class="m-no">11</span><span>Lâ ilâhe illallah'ın ilim şartı hakkında âlimlerden nakiller</span></a></li>
+      <li><a href="#m12"><span class="m-no">12</span><span>İnsanların tevhidi tanıma ve bilme bakımından farklı seviyelerde olmaları ve birbirlerinden üstünlük göstermeleri</span></a></li>
+      <li><a href="#m13"><span class="m-no">13</span><span>Lâ ilâhe illallah konusunda bazı cehalet türleri ve tevhidin bazı meselelerini bilmemek, Lâ ilâhe illallah'ın ilim şartını ortadan kaldırmaz</span></a></li>
+  </ol>
+</nav>
+<div class="menu-perde"></div>
+<button class="menu-dugme">☰ İçindekiler</button>
 <div class="sayfa">
 
 <!-- ================= BİRİNCİ ŞART: İLİM ================= -->
@@ -549,7 +601,7 @@
   </div>
 
 
-  <h3 class="altbolum"><span class="no">1</span>Lâ ilâhe illallah için ilim neden şart koşulmuştur?</h3>
+  <h3 class="altbolum" id="m1"><span class="no">1</span>Lâ ilâhe illallah için ilim neden şart koşulmuştur?</h3>
 
   <p>Lâ ilâhe illallah bir şehadettir. Şehadet ise cehaletle olmaz. Çünkü kişi, manasını bilmeden bir sözü söylerse buna şehadet denilmez ve bu sözün kendisine hiçbir faydası olmaz.</p>
 
@@ -564,7 +616,7 @@
     <p class="kaynak">📚 İbn Hubeyre, el-İfsâh. Nakleden: <a href="https://shamela.ws/book/2378/52" target="_blank" rel="noopener">Süleyman bin Abdullah, Teysîru'l-Azîzi'l-Hamîd, s. 53</a>.</p>
   </div>
 
-  <h3 class="altbolum"><span class="no">2</span>İlim kelimesinin lügat manası</h3>
+  <h3 class="altbolum" id="m2"><span class="no">2</span>İlim kelimesinin lügat manası</h3>
 
   <h4 class="kisim"><span class="no">1</span><span>İbn Fâris</span></h4>
   <div class="kisim-govde">
@@ -621,7 +673,7 @@
     <p>İlim; idrak, ma‘rifet, temyiz ve cehaletin giderilmesiyle gerçekleşir. Bu, ilmin sözlükteki genel manasıdır ve hem dünyevî hem de şer‘î bütün ilimleri kapsar.</p>
   </div>
 
-  <h3 class="altbolum"><span class="no">3</span>İlmin şer‘î manası nedir?</h3>
+  <h3 class="altbolum" id="m3"><span class="no">3</span>İlmin şer‘î manası nedir?</h3>
 
   <p>Hâfız İbn Hacer rahimehullah, <em>Fethu'l-Bârî</em> adlı eserinde şöyle demiştir:</p>
 
@@ -652,7 +704,7 @@
     </ul>
   </div>
 
-  <h3 class="altbolum"><span class="no">4</span>İlim şartı, âlimler tarafından farklı ibarelerle ifade edilmiştir</h3>
+  <h3 class="altbolum" id="m4"><span class="no">4</span>İlim şartı, âlimler tarafından farklı ibarelerle ifade edilmiştir</h3>
 
   <p>Bazı âlimler, ilim şartını ifade etmek için şu ibareleri kullanmışlardır:</p>
 
@@ -664,7 +716,7 @@
     <li>İdrâk <span class="ar-ic" dir="rtl">(الْإِدْرَاك)</span></li>
   </ul>
 
-  <h3 class="altbolum"><span class="no">5</span>Lâ ilâhe illallah'ın ilim şartı dört hususu kapsamaktadır</h3>
+  <h3 class="altbolum" id="m5"><span class="no">5</span>Lâ ilâhe illallah'ın ilim şartı dört hususu kapsamaktadır</h3>
 
   <h4 class="kisim"><span class="no">1</span><span>Rubûbiyet tevhidini ve esmâ ve sıfât tevhidini bilmek</span></h4>
   <div class="kisim-govde">
@@ -696,7 +748,7 @@
     <p><strong>Özet olarak:</strong> Şehadetin aslında cahil olmakla şehadetin tafsilatlı konularında cahil olmak arasında fark vardır.</p>
   </div>
 
-  <h3 class="altbolum"><span class="no">6</span>Lâ ilâhe illallah'ın ilim şartını yerine getirmek isteyen kişinin ne yapması gerekir?</h3>
+  <h3 class="altbolum" id="m6"><span class="no">6</span>Lâ ilâhe illallah'ın ilim şartını yerine getirmek isteyen kişinin ne yapması gerekir?</h3>
 
   <ol class="sayili">
     <li>Lâ ilâhe illallah'ın manasını bilmesi gerekir. Bunun için de ilah kelimesinin gerçek manasını bilmesi gerekir. Çünkü bu manayı bilmezse kelimeye yanlış manalar verebilir.</li>
@@ -714,7 +766,7 @@
     </ul>
   </div>
 
-  <h3 class="altbolum"><span class="no">7</span>İdrak etmenin (ilmin) dereceleri</h3>
+  <h3 class="altbolum" id="m7"><span class="no">7</span>İdrak etmenin (ilmin) dereceleri</h3>
 
   <h4 class="kisim"><span class="no">1</span><span>Yakîn <span class="lafz-ar" dir="rtl">الْيَقِينُ</span></span></h4>
   <div class="kisim-govde">
@@ -757,7 +809,7 @@
     <p>Yanlış bilmektir.</p>
   </div>
 
-  <h3 class="altbolum"><span class="no">8</span>İlim şartıyla neyi izale ediyoruz?</h3>
+  <h3 class="altbolum" id="m8"><span class="no">8</span>İlim şartıyla neyi izale ediyoruz?</h3>
 
   <ul class="madde">
     <li><strong>Cehl-i basîti</strong> <span class="ar-ic" dir="rtl">(الْجَهْلُ الْبَسِيطُ)</span>: Lâ ilâhe illallah'ın manasını bilmemek.</li>
@@ -766,7 +818,7 @@
 
   <p>Dolayısıyla ilim şartıyla hem cehl-i basît hem de cehl-i mürekkeb dışarıda bırakılmış olur.</p>
 
-  <h3 class="altbolum"><span class="no">9</span>Cehaletin hâlleri nelerdir?</h3>
+  <h3 class="altbolum" id="m9"><span class="no">9</span>Cehaletin hâlleri nelerdir?</h3>
 
   <p>Râgıb el-İsfahânî rahimehullah, cehaletin üç hâli olduğunu zikretmiştir. <em>el-Mufredât fî Garîbi'l-Kur'ân</em> adlı eserinde şöyle demiştir:</p>
 
@@ -803,7 +855,7 @@
     <p class="kaynak">📚 <a href="https://shamela.ws/book/7798/4345" target="_blank" rel="noopener">Taberî, Câmiu'l-Beyân, 6/507-508 (Nisâ 17. âyetin tefsiri)</a>.</p>
   </div>
 
-  <h3 class="altbolum"><span class="no">10</span>Lâ ilâhe illallah'ın ilim şartının delilleri nelerdir?</h3>
+  <h3 class="altbolum" id="m10"><span class="no">10</span>Lâ ilâhe illallah'ın ilim şartının delilleri nelerdir?</h3>
 
   <h4 class="kisim"><span class="no">1</span><span>Kur'an'dan deliller</span></h4>
   <div class="kisim-govde">
@@ -898,7 +950,7 @@
     </ol>
   </div>
 
-  <h3 class="altbolum"><span class="no">11</span>Lâ ilâhe illallah'ın ilim şartı hakkında âlimlerden nakiller</h3>
+  <h3 class="altbolum" id="m11"><span class="no">11</span>Lâ ilâhe illallah'ın ilim şartı hakkında âlimlerden nakiller</h3>
 
   <h4 class="kisim"><span class="no">1</span><span>Birinci söz</span></h4>
   <div class="kisim-govde">
@@ -960,7 +1012,7 @@
     </div>
   </div>
 
-  <h3 class="altbolum"><span class="no">12</span>İnsanların tevhidi tanıma ve bilme bakımından farklı seviyelerde olmaları ve birbirlerinden üstünlük göstermeleri</h3>
+  <h3 class="altbolum" id="m12"><span class="no">12</span>İnsanların tevhidi tanıma ve bilme bakımından farklı seviyelerde olmaları ve birbirlerinden üstünlük göstermeleri</h3>
 
   <h4 class="kisim"><span class="no">1</span><span>Birinci adım <span class="baslik-alt">&mdash; Tevhid ilmini bilmenin kısımları</span></span></h4>
   <div class="kisim-govde">
@@ -1027,7 +1079,7 @@
     <p>Bu deliller, insanların Allah'ı tanıma, ilim ve haşyet bakımından farklı seviyelerde olduklarını göstermektedir.</p>
   </div>
 
-  <h3 class="altbolum"><span class="no">13</span>Lâ ilâhe illallah konusunda bazı cehalet türleri ve tevhidin bazı meselelerini bilmemek, Lâ ilâhe illallah'ın ilim şartını ortadan kaldırmaz</h3>
+  <h3 class="altbolum" id="m13"><span class="no">13</span>Lâ ilâhe illallah konusunda bazı cehalet türleri ve tevhidin bazı meselelerini bilmemek, Lâ ilâhe illallah'ın ilim şartını ortadan kaldırmaz</h3>
 
   <h4 class="kisim"><span class="no">1</span><span>Birinci hâl</span></h4>
   <div class="kisim-govde">
@@ -1057,5 +1109,29 @@
 </footer>
 
 </div>
+<script>
+(function(){
+  var b=document.body, perde=document.querySelector('.menu-perde');
+  function ac(){b.classList.add('menu-acik');}
+  function kapat(){b.classList.remove('menu-acik');}
+  document.querySelector('.menu-dugme').addEventListener('click',ac);
+  document.querySelector('.menu-kapat').addEventListener('click',kapat);
+  perde.addEventListener('click',kapat);
+  var linkler=[].slice.call(document.querySelectorAll('.menu a'));
+  linkler.forEach(function(a){a.addEventListener('click',kapat);});
+  var basliklar=linkler.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  function guncelle(){
+    var i=-1;
+    basliklar.forEach(function(h,k){ if(h.getBoundingClientRect().top<=window.innerHeight*0.3) i=k; });
+    linkler.forEach(function(a,k){a.classList.toggle('aktif',k===i);});
+    if(i>=0 && window.innerWidth>1180){
+      var a=linkler[i], m=document.querySelector('.menu'), r=a.getBoundingClientRect(), mr=m.getBoundingClientRect();
+      if(r.top<mr.top||r.bottom>mr.bottom) a.scrollIntoView({block:'nearest'});
+    }
+  }
+  window.addEventListener('scroll',guncelle,{passive:true});
+  guncelle();
+})();
+</script>
 </body>
 </html>
