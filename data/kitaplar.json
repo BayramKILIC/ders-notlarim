@@ -328,6 +328,13 @@
           "dosya": "02-kitabin-onsozu.html"
         },
         {
+          "id": "3",
+          "etiket": "3",
+          "kisa": "Birinci Temel Esas",
+          "baslik": "Birinci Temel Esas",
+          "dosya": "03-birinci-temel-esas.html"
+        },
+        {
           "id": "hadisler",
           "etiket": "H",
           "kisa": "Hadisler",
